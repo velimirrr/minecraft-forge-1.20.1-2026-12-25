@@ -1,0 +1,280 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_other_crops"
+	group: ""
+	icon: "immersiveengineering:hemp"
+	id: "3061B5C899BF624C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Построй устойчивую ферму и используй урожай с умом."
+				"Начни с простых культур, затем расширяй хозяйство."
+			]
+			icon: "immersiveengineering:hemp"
+			id: "2B2D94007C796FC4"
+			rewards: [{
+				id: "6C07574546051B98"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "2332CC7FFB8402B5"
+				title: "Открыть главу"
+				type: "checkmark"
+			}]
+			title: "С чего начать"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Найди семена IE и посади коноплю."]
+			id: "412C68814E59EA31"
+			rewards: [
+				{
+					id: "1616EBA16ACDF70A"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "6CDB1F7E4119A84D"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "46D9814EFCE78141"
+				item: "immersiveengineering:seed"
+				title: "Семена конопли"
+				type: "item"
+			}]
+			title: "Техническая конопля"
+			x: 0.0d
+			y: -1.55d
+		}
+		{
+			description: ["Собери волокно с созревшей конопли."]
+			id: "2DF3F008FA2FBF84"
+			rewards: [
+				{
+					id: "387E4049AD9C8E35"
+					type: "xp"
+					xp: 6
+				}
+				{
+					count: 2
+					id: "549615D32042789E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "0747D98BC9F36054"
+				item: "immersiveengineering:hemp"
+				title: "Техническая конопля"
+				type: "item"
+			}]
+			title: "Волокно"
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			description: ["Размножай клубнику семенами Neapolitan."]
+			id: "1AB7A4E536CA1B6F"
+			rewards: [
+				{
+					id: "446B26B31C2AFBD1"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 2
+					id: "6326482CBE3DE6C4"
+					item: "minecraft:sweet_berries"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "1541C3B53D672B9B"
+				item: "neapolitan:strawberry_pips"
+				title: "Клубничные семена"
+				type: "item"
+			}]
+			title: "Клубника"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Собери бананы с тропических растений."]
+			id: "6F6ECD059CFBC441"
+			rewards: [
+				{
+					id: "5E814151AE9BBAB8"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4B02B9D02A75804B"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "654949CB40177D79"
+				item: "neapolitan:banana"
+				title: "Банан"
+				type: "item"
+			}]
+			title: "Бананы"
+			x: 1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Выращивай огурцы Slavic Delight."]
+			id: "0FD69DC65B3F1D41"
+			rewards: [
+				{
+					id: "48E1B9A03FA1C3D2"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 2
+					id: "54E79B618A6447E3"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "33221966CB54E621"
+				item: "slavic_delight:cucumber"
+				title: "Огурец"
+				type: "item"
+			}]
+			title: "Огурцы"
+			x: 0.0d
+			y: 1.55d
+		}
+		{
+			description: ["Добавь редис в огород."]
+			id: "4D1153600A7350C8"
+			rewards: [
+				{
+					id: "4A1F8DA8316972D7"
+					type: "xp"
+					xp: 14
+				}
+				{
+					count: 2
+					id: "0DDAB41AA3D2476E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "045B24A08DD3868F"
+				item: "slavic_delight:radish"
+				title: "Редис"
+				type: "item"
+			}]
+			title: "Редис"
+			x: -1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Ищи кусты и собирай необычные ягоды."]
+			id: "137D568B3C01613C"
+			rewards: [
+				{
+					id: "0854210A4FE35C28"
+					type: "xp"
+					xp: 16
+				}
+				{
+					id: "1C6D1C77DC8404CA"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "0B2C358D1087DE0D"
+					item: "delightful:salmonberries"
+					title: "Лососевые ягоды"
+					type: "item"
+				}
+				{
+					id: "78D809F867BF2994"
+					item: "delightful:blueberry_sack"
+					title: "Мешочек черники"
+					type: "item"
+				}
+			]
+			title: "Ягоды Delightful"
+			x: -1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Собери урожай из разных модов."]
+			id: "552271B7CE3FC7AF"
+			rewards: [
+				{
+					id: "7689CDAE674DA7D9"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 2
+					id: "02B57B4C68141618"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "2F387CD9A39D4A99"
+					item: "immersiveengineering:hemp_fiber"
+					title: "Волокно конопли"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6082AF06BD13F156"
+					item: "slavic_delight:cucumber"
+					title: "Огурец"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "689A6581BC0DFCB4"
+					item: "neapolitan:banana"
+					title: "Банан"
+					type: "item"
+				}
+			]
+			title: "Смешанный огород"
+			x: -1.1d
+			y: -1.1d
+		}
+	]
+	title: "Прочие культуры"
+}

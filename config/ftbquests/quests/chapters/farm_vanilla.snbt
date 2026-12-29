@@ -1,0 +1,644 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_vanilla"
+	group: "0912297E69851A74"
+	icon: "minecraft:wheat"
+	id: "552FA469C8795410"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&eРазметь освещённые грядки&r у воды и оставь проходы. Урожай и семена храни отдельно: так проще расширять поле."]
+			icon: "minecraft:wheat"
+			id: "7147B5BA91C90CA6"
+			rewards: [
+				{
+					id: "267C2E90CEFD4E50"
+					type: "xp"
+					xp: 3
+				}
+				{
+					count: 2
+					id: "43F3E7000C2F6FCA"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "26205D80B6E97814"
+				title: "Подготовить место для фермы"
+				type: "checkmark"
+			}]
+			title: "&a&lПлан фермы&r"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7147B5BA91C90CA6"]
+			description: ["Семена падают из травы. Пшеница растёт на увлажнённой пашне и кормит коров и овец; оставляй часть урожая на разведение."]
+			icon: "minecraft:wheat"
+			id: "2B4804ED2C6A4D9E"
+			rewards: [
+				{
+					id: "2A808B20E738B08E"
+					type: "xp"
+					xp: 6
+				}
+				{
+					count: 8
+					id: "7A6929DA80717643"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 16L
+				id: "5A7ACA83054C2796"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			title: "&a&lПшеница&r"
+			x: -1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B4804ED2C6A4D9E"]
+			description: ["Морковь можно найти в деревнях. Сажай сам корнеплод и сохраняй запас для свиней и кроликов."]
+			icon: "minecraft:carrot"
+			id: "71EE5E970E0DCB7A"
+			rewards: [
+				{
+					id: "285987E880EA5FC8"
+					type: "xp"
+					xp: 7
+				}
+				{
+					count: 2
+					id: "2D28A13279AEDFB0"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "2AF8AFD0D78B9A6F"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			title: "&a&lМорковь&r"
+			x: -2.36d
+			y: -1.18d
+		}
+		{
+			dependencies: ["2B4804ED2C6A4D9E"]
+			description: ["Картофель сажают целиком. Запекай часть урожая: это дешёвый и удобный походный запас."]
+			icon: "minecraft:potato"
+			id: "366D840F8DD0C62E"
+			rewards: [
+				{
+					id: "52A6259B18E71C52"
+					type: "xp"
+					xp: 7
+				}
+				{
+					count: 2
+					id: "312BE7C7A82E43A4"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "6A194AE4EE6C7F44"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			title: "&a&lКартофель&r"
+			x: -2.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B4804ED2C6A4D9E"]
+			description: ["Свёкла встречается в деревенских грядках. В отличие от моркови, её размножают семенами."]
+			icon: "minecraft:beetroot"
+			id: "3C6FEAC1EC6B0443"
+			rewards: [
+				{
+					id: "3000101B7E901AA4"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 3
+					id: "5FE37EE285D5D9E7"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 12L
+					id: "14FC283B4C4251DF"
+					item: "minecraft:beetroot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4C9BC484C738F9D8"
+					item: "minecraft:beetroot_seeds"
+					type: "item"
+				}
+			]
+			title: "&a&lСвёкла&r"
+			x: -2.36d
+			y: 1.18d
+		}
+		{
+			dependencies: ["2B4804ED2C6A4D9E"]
+			description: ["Стебель растёт на пашне, а плод появляется на соседнем свободном блоке. Не засаживай все стороны стебля."]
+			icon: "minecraft:pumpkin"
+			id: "1CFF5EE752DB8225"
+			rewards: [
+				{
+					id: "6BA642AA389262F9"
+					type: "xp"
+					xp: 9
+				}
+				{
+					count: 4
+					id: "66DAAF1EC7E7DAFA"
+					item: "minecraft:pumpkin_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "3DA9238ACA0B6136"
+				item: "minecraft:pumpkin"
+				type: "item"
+			}]
+			title: "&a&lТыква&r"
+			x: -3.54d
+			y: -1.18d
+		}
+		{
+			dependencies: ["1CFF5EE752DB8225"]
+			description: ["Арбузу тоже нужен свободный блок рядом со стеблем. Ломтики пригодятся для еды и семян."]
+			icon: "minecraft:melon_slice"
+			id: "51FA0B83032AB224"
+			rewards: [
+				{
+					id: "30D0061DAA6D3F6C"
+					type: "xp"
+					xp: 9
+				}
+				{
+					count: 4
+					id: "1FC8A3DD5D926A6F"
+					item: "minecraft:melon_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 16L
+				id: "255E7AF93DECA401"
+				item: "minecraft:melon_slice"
+				type: "item"
+			}]
+			title: "&a&lАрбуз&r"
+			x: -3.54d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7147B5BA91C90CA6"]
+			description: ["Кусты растут в тайге. Собирай спелые ягоды без разрушения куста и пересаживай часть урожая."]
+			icon: "minecraft:sweet_berries"
+			id: "680420C56F2BA763"
+			rewards: [
+				{
+					id: "7F076D87AA074A82"
+					type: "xp"
+					xp: 7
+				}
+				{
+					count: 2
+					id: "6A6FF4EA10BF637E"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 16L
+				id: "36FB01148A228090"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			title: "&a&lСладкие ягоды&r"
+			x: 0.0d
+			y: -1.18d
+		}
+		{
+			dependencies: ["680420C56F2BA763"]
+			description: ["Лианы со светящимися ягодами свисают в пышных пещерах. Собирай плоды и выращивай лианы над безопасным проходом."]
+			icon: "minecraft:glow_berries"
+			id: "78E9083B2956ADF1"
+			rewards: [
+				{
+					id: "52B5AD0B7353CC5A"
+					type: "xp"
+					xp: 9
+				}
+				{
+					count: 8
+					id: "2C394898A5968C45"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "1E724AD2715E84DD"
+				item: "minecraft:glow_berries"
+				type: "item"
+			}]
+			title: "&a&lСветящиеся ягоды&r"
+			x: -1.18d
+			y: -2.36d
+		}
+		{
+			dependencies: ["680420C56F2BA763"]
+			description: ["Яблоки выпадают из листвы дуба и тёмного дуба. Небольшой сад даст плоды и древесину одновременно."]
+			icon: "minecraft:apple"
+			id: "281519DA7CEFB723"
+			rewards: [
+				{
+					id: "3D257E997C435468"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 2
+					id: "17CC109CA12DB9C3"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 6L
+				id: "2A7CAAA28ACD9DF2"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			title: "&a&lЯблоки&r"
+			x: 0.0d
+			y: -2.36d
+		}
+		{
+			dependencies: ["281519DA7CEFB723"]
+			description: ["Какао закрепляется на боках тропических брёвен. Посади компактную стену из древесины и собирай созревшие стручки."]
+			icon: "minecraft:cocoa_beans"
+			id: "773E8270464DDC55"
+			rewards: [
+				{
+					id: "2822BBC665F18D5F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "24FBA32AF607AA7B"
+					item: "minecraft:jungle_log"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "5EE86BADA81C6BE4"
+				item: "minecraft:cocoa_beans"
+				type: "item"
+			}]
+			title: "&a&lКакао-бобы&r"
+			x: 1.18d
+			y: -2.36d
+		}
+		{
+			dependencies: ["7147B5BA91C90CA6"]
+			description: ["Тростник сажают рядом с водой. Срезай верх, оставляя нижний блок для следующего урожая."]
+			icon: "minecraft:sugar_cane"
+			id: "62BDD0400E7C8E55"
+			rewards: [
+				{
+					id: "35A559DE91A21CAE"
+					type: "xp"
+					xp: 7
+				}
+				{
+					count: 4
+					id: "75B0CDFAE15552C3"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 16L
+				id: "5D8D5EB2A90A5CC7"
+				item: "minecraft:sugar_cane"
+				type: "item"
+			}]
+			title: "&a&lСахарный тростник&r"
+			x: 1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62BDD0400E7C8E55"]
+			description: ["Песок и свободные боковые стороны нужны для роста кактуса. Поставь сборщик так, чтобы выпавшие предметы не сгорали."]
+			icon: "minecraft:cactus"
+			id: "54D7758C54D948B6"
+			rewards: [
+				{
+					id: "0207605BF77D954F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "27E094BE26E97A39"
+					item: "minecraft:sand"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "65F3A87FC06BE2B8"
+				item: "minecraft:cactus"
+				type: "item"
+			}]
+			title: "&a&lКактус&r"
+			x: 2.36d
+			y: -1.18d
+		}
+		{
+			dependencies: ["62BDD0400E7C8E55"]
+			description: ["Бамбук растёт быстро. Оставь один нижний сегмент и собирай верхние для топлива и строительства."]
+			icon: "minecraft:bamboo"
+			id: "6F429591350A0933"
+			rewards: [
+				{
+					id: "0F0A671BA521F5BC"
+					type: "xp"
+					xp: 9
+				}
+				{
+					count: 3
+					id: "73443CB4C130B65A"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 24L
+				id: "516D8A0BE062B437"
+				item: "minecraft:bamboo"
+				type: "item"
+			}]
+			title: "&a&lБамбук&r"
+			x: 2.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62BDD0400E7C8E55"]
+			description: ["Подводные стебли растут вверх в воде. Сушёная ламинария даёт еду, а блоки из неё удобно хранить и жечь."]
+			icon: "minecraft:kelp"
+			id: "3E8E3424E85686E1"
+			rewards: [
+				{
+					id: "6319EE4E9C5050C1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 3
+					id: "65BAC3A0C195CB3C"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 20L
+				id: "46CB00289A14EB49"
+				item: "minecraft:kelp"
+				type: "item"
+			}]
+			title: "&a&lЛаминария&r"
+			x: 2.36d
+			y: 1.18d
+		}
+		{
+			dependencies: ["3E8E3424E85686E1"]
+			description: ["Морские огурцы размножаются костной мукой под водой на кораллах. Это удобный источник света для подводной фермы."]
+			icon: "minecraft:sea_pickle"
+			id: "6DF16C973F68755B"
+			rewards: [
+				{
+					id: "44E9BC0E63DBC48D"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "62970A6C44C16D99"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "37AACCF9EC9054D4"
+				item: "minecraft:sea_pickle"
+				type: "item"
+			}]
+			title: "&a&lМорские огурцы&r"
+			x: 3.54d
+			y: 2.36d
+		}
+		{
+			dependencies: ["7147B5BA91C90CA6"]
+			description: ["Красные и коричневые грибы растут без солнца на подходящей поверхности. Держи оба вида для супов и кухонных рецептов."]
+			icon: "minecraft:red_mushroom"
+			id: "22D631AEF892026D"
+			rewards: [
+				{
+					id: "535D72C0080177FB"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 4
+					id: "0D369990AC302017"
+					item: "minecraft:bowl"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 6L
+					id: "07621E0526BF9B0D"
+					item: "minecraft:red_mushroom"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "7BD2F31CB5AB3F75"
+					item: "minecraft:brown_mushroom"
+					type: "item"
+				}
+			]
+			title: "&a&lГрибы&r"
+			x: 0.0d
+			y: 1.18d
+		}
+		{
+			dependencies: ["22D631AEF892026D"]
+			description: ["Багровые грибы растут на багровом нилии. Большой гриб даст древесину Незера, а малые экземпляры можно разводить."]
+			icon: "minecraft:crimson_fungus"
+			id: "79182F93FB8BD24D"
+			rewards: [
+				{
+					id: "4B670047CE6F2CF8"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 3
+					id: "2F115C7B8BF43A40"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "4E88111B85805EF7"
+				item: "minecraft:crimson_fungus"
+				type: "item"
+			}]
+			title: "&a&lБагровый гриб&r"
+			x: 1.18d
+			y: 2.36d
+		}
+		{
+			dependencies: ["79182F93FB8BD24D"]
+			description: ["Искажённые грибы выращивают на искажённом нилии. Это второй источник незерской древесины."]
+			icon: "minecraft:warped_fungus"
+			id: "03E8A69C560B2C2A"
+			rewards: [
+				{
+					id: "3E8A6E092F5F3AA3"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 3
+					id: "63B0CE49AE5FF61D"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "18CB0DC8631DBAED"
+				item: "minecraft:warped_fungus"
+				type: "item"
+			}]
+			title: "&a&lИскажённый гриб&r"
+			x: 2.36d
+			y: 2.36d
+		}
+		{
+			dependencies: ["22D631AEF892026D"]
+			description: ["Ищи нарост в крепости Незера. Для посадки нужен песок душ; свет и вода ему не требуются."]
+			icon: "minecraft:nether_wart"
+			id: "34151D5F35F8055B"
+			rewards: [
+				{
+					id: "7379D08431410245"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "1997FA2E1F70296A"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "2DCA9D4C9B12345D"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "&a&lАдский нарост&r"
+			x: -1.18d
+			y: 2.36d
+		}
+		{
+			dependencies: ["34151D5F35F8055B"]
+			description: ["Цветки хоруса можно пересаживать на эндерняк. Оставь место для ветвления и собирай плоды зрелого растения."]
+			icon: "minecraft:chorus_fruit"
+			id: "0651A6B9B945EA81"
+			rewards: [
+				{
+					id: "7CB72C1E7F6ACF31"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "2DFF9F0E07FFBF32"
+					item: "minecraft:end_stone"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 12L
+					id: "21666C63ADB7F13A"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "23AD99D450F448C4"
+					item: "minecraft:chorus_flower"
+					type: "item"
+				}
+			]
+			title: "&a&lПлод хоруса&r"
+			x: -1.18d
+			y: 3.54d
+		}
+	]
+	title: "&a&lКультуры из ваниллы&r"
+}

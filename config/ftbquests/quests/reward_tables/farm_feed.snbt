@@ -1,0 +1,16 @@
+{
+	icon: "minecraft:wheat"
+	id: "004B8D47C02BE64B"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ count: 10, item: "minecraft:wheat" }
+		{ count: 10, item: "minecraft:carrot" }
+		{ count: 12, item: "minecraft:wheat_seeds" }
+		{ count: 2, item: "minecraft:hay_block" }
+		{ count: 8, item: "environmental:duckweed" }
+		{ item: "minecraft:lead" }
+	]
+	title: "Корм для фермы"
+	use_title: true
+}

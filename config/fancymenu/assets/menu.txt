@@ -1,0 +1,4 @@
+Моя личная сборка
+{"placeholder":"loadedmods"} модов
+{"placeholder":"usedram"} МБ оперативки сожрано
+Minecraft {"placeholder":"mcversion"}

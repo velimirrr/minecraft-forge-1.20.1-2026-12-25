@@ -1,0 +1,16 @@
+{
+	icon: "farmersdelight:cooking_pot"
+	id: "5FE709BD97C5A0AD"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ count: 8, item: "minecraft:bowl" }
+		{ count: 8, item: "minecraft:coal" }
+		{ count: 4, item: "farmersdelight:wheat_dough" }
+		{ count: 6, item: "farmersdelight:tomato" }
+		{ count: 6, item: "farmersdelight:onion" }
+		{ count: 6, item: "minecraft:bread" }
+	]
+	title: "Кухонный запас"
+	use_title: true
+}

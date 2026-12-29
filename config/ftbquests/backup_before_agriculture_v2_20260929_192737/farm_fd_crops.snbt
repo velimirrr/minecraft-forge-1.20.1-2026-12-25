@@ -1,0 +1,459 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_fd_crops"
+	group: "0912297E69851A74"
+	icon: "farmersdelight:cabbage"
+	id: "0AF3F17A4F494DCC"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [
+				"На равнинах и у воды ищи &eдикие растения&r Farmers Delight. Они помогают собрать первые семена без деревни."
+			]
+			icon: "farmersdelight:cabbage"
+			id: "023838423180D119"
+			rewards: [
+				{
+					id: "73E1C897D9F3AF7F"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "5B3D9DCB7A2D44AC"
+					item: "minecraft:bread"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "1D4C65D0BF065731"
+					type: "checkmark"
+					title: "Найти дикие культуры"
+				}
+			]
+			title: "&a&lПоиск диких культур&r"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"023838423180D119"
+			]
+			description: [
+				"Собери семена с дикой капусты и посади их на грядке. Один кочан даст листья для многих блюд."
+			]
+			icon: "farmersdelight:cabbage_seeds"
+			id: "12C42DBDBC532FC9"
+			rewards: [
+				{
+					id: "1CB4072EB4BDDB85"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "306E9C512699AE79"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "2A89CFBE79437F63"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:cabbage_seeds"
+				}
+			]
+			title: "&a&lСемена капусты&r"
+			x: -1.18d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"12C42DBDBC532FC9"
+			]
+			description: [
+				"Собирай зрелые кочаны и сохраняй семена для новой посадки. Листья пригодятся для салатов и рулетов."
+			]
+			icon: "farmersdelight:cabbage"
+			id: "6CE86AD9D37A0BDE"
+			rewards: [
+				{
+					id: "0B689AFD9399A020"
+					type: "xp"
+					xp: 9
+				}
+				{
+					id: "10F25FC1E758B434"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "70A9AA8AB840A345"
+					type: "item"
+					count: 12L
+					item: "farmersdelight:cabbage"
+				}
+			]
+			title: "&a&lКапуста&r"
+			x: -2.36d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"023838423180D119"
+			]
+			description: [
+				"Томаты размножают семенами. Найди дикие кусты и подготовь отдельную длинную грядку."
+			]
+			icon: "farmersdelight:tomato_seeds"
+			id: "29DF8C8831A5F2F1"
+			rewards: [
+				{
+					id: "5670AA1D512F26C6"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "3DC1B9F908CC7F9D"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "50AD24D696BEDF0F"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:tomato_seeds"
+				}
+			]
+			title: "&a&lСемена томата&r"
+			x: 0d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"29DF8C8831A5F2F1"
+			]
+			description: [
+				"Созревшие томаты собирай с куста; затем они пригодятся для соуса, рагу и бутербродов."
+			]
+			icon: "farmersdelight:tomato"
+			id: "5AB7E7F29A275E96"
+			rewards: [
+				{
+					id: "30B26AE315BE70FA"
+					type: "xp"
+					xp: 9
+				}
+				{
+					id: "2FCCDD235B114320"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "18FF57B8F768DB41"
+					type: "item"
+					count: 12L
+					item: "farmersdelight:tomato"
+				}
+			]
+			title: "&a&lТоматы&r"
+			x: 0d
+			y: -2.36d
+		}
+		{
+			dependencies: [
+				"023838423180D119"
+			]
+			description: [
+				"Дикий лук встречается в мире. Сажай саму луковицу на пашню и оставляй часть урожая для следующего посева."
+			]
+			icon: "farmersdelight:onion"
+			id: "5C20C54D06B97B9A"
+			rewards: [
+				{
+					id: "23B6CA87E4DDCF65"
+					type: "xp"
+					xp: 9
+				}
+				{
+					id: "1D35799D2BDFD714"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "05D66FCCAB4694A1"
+					type: "item"
+					count: 12L
+					item: "farmersdelight:onion"
+				}
+			]
+			title: "&a&lЛук&r"
+			x: 1.18d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"023838423180D119"
+			]
+			description: [
+				"Дикий рис ищи у воды. Сажай рис в мелководье и перерабатывай метёлки, когда накопится урожай."
+			]
+			icon: "farmersdelight:rice_panicle"
+			id: "32843DB36F0388E1"
+			rewards: [
+				{
+					id: "2F79626F92A2A625"
+					type: "xp"
+					xp: 11
+				}
+				{
+					id: "553A82F143EEBF8F"
+					item: "minecraft:clay_ball"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "3A2227AE86BC6816"
+					type: "item"
+					count: 12L
+					item: "farmersdelight:rice_panicle"
+				}
+				{
+					id: "79C1DBF6441E2994"
+					type: "item"
+					count: 8L
+					item: "farmersdelight:rice"
+				}
+			]
+			title: "&a&lРис&r"
+			x: 0d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"12C42DBDBC532FC9"
+			]
+			description: [
+				"Используй нож при срезании травы и культур. Солома нужна для компоста, матов и других полезных вещей."
+			]
+			icon: "farmersdelight:straw"
+			id: "712BE6ED8F03A156"
+			rewards: [
+				{
+					id: "6AC04F7E1CB03895"
+					type: "xp"
+					xp: 9
+				}
+				{
+					id: "4784B66A2FCC9D2E"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "799677F8096A7E7B"
+					type: "item"
+					count: 12L
+					item: "farmersdelight:straw"
+				}
+			]
+			title: "&a&lСолома&r"
+			x: -2.36d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"712BE6ED8F03A156"
+			]
+			description: [
+				"Смешай землю, солому, костную муку и органику. Размещённый компост со временем превращается в плодородную почву."
+			]
+			icon: "farmersdelight:organic_compost"
+			id: "29BA425B5EB1E66C"
+			rewards: [
+				{
+					id: "193BECFA5635676F"
+					type: "xp"
+					xp: 14
+				}
+				{
+					id: "741579B8EB907A42"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "13406C166866DB91"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:organic_compost"
+				}
+			]
+			title: "&a&lОрганический компост&r"
+			x: -3.54d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"29BA425B5EB1E66C"
+			]
+			description: [
+				"Преврати компост в &aбогатую почву&r. Вспаханная версия улучшает участок, а сама почва помогает соседним растениям."
+			]
+			icon: "farmersdelight:rich_soil"
+			id: "76EEE09C0561AA05"
+			rewards: [
+				{
+					id: "48487C4EBA8F197E"
+					type: "xp"
+					xp: 18
+				}
+				{
+					id: "01C43F414AA8458B"
+					item: "farmersdelight:organic_compost"
+					type: "item"
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "25C75E2076167D9B"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:rich_soil"
+				}
+			]
+			title: "&a&lПлодородная почва&r"
+			x: -3.54d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"76EEE09C0561AA05"
+			]
+			description: [
+				"Ножом срезай грибы на плодородной почве: так можно развести колонии и получать стабильный урожай."
+			]
+			icon: "farmersdelight:red_mushroom_colony"
+			id: "4600C5003CA28197"
+			rewards: [
+				{
+					id: "48CC4B3DB843203C"
+					type: "xp"
+					xp: 18
+				}
+				{
+					id: "7C244F0DA1C4ED7A"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "0E8989487B92E2EE"
+					type: "item"
+					item: "farmersdelight:red_mushroom_colony"
+				}
+				{
+					id: "2521576C6F57910D"
+					type: "item"
+					item: "farmersdelight:brown_mushroom_colony"
+				}
+			]
+			title: "&a&lГрибные колонии&r"
+			x: -3.54d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"6CE86AD9D37A0BDE"
+				"5AB7E7F29A275E96"
+				"5C20C54D06B97B9A"
+				"32843DB36F0388E1"
+			]
+			description: [
+				"Собери капусту, томаты, лук и рис. Такой набор откроет большинство повседневных рецептов."
+			]
+			icon: "farmersdelight:cabbage"
+			id: "72843273C87D8989"
+			rewards: [
+				{
+					id: "60415E6DC1E28BD7"
+					type: "xp"
+					xp: 24
+				}
+				{
+					id: "707D98C533CF2041"
+					table_id: 8518759339022655646L
+					type: "random"
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "286DDF1B3E3EC18A"
+					type: "item"
+					count: 8L
+					item: "farmersdelight:cabbage"
+				}
+				{
+					id: "065CC5CF97838155"
+					type: "item"
+					count: 8L
+					item: "farmersdelight:tomato"
+				}
+				{
+					id: "3938E8E4F54A17AA"
+					type: "item"
+					count: 8L
+					item: "farmersdelight:onion"
+				}
+				{
+					id: "3AD0D71595C81324"
+					type: "item"
+					count: 8L
+					item: "farmersdelight:rice"
+				}
+			]
+			title: "&a&lЗапас для кухни&r"
+			x: 1.18d
+			y: 1.18d
+		}
+	]
+	title: "&a&lКультуры из Farmers Delight&r"
+}

@@ -1,0 +1,17 @@
+{
+	id: "ba0beb6a-4f7b-318a-a38d-5c9beb8dc72d"
+	type: "player"
+	player_name: "Hanlee189"
+	ranks: {
+		ba0beb6a-4f7b-318a-a38d-5c9beb8dc72d: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Hanlee189"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FF9F"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

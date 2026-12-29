@@ -1,0 +1,53 @@
+{
+  "iceandfire:iceandfire/root": {
+    "criteria": {
+      "tick": "2026-09-27 22:10:44 +0300"
+    },
+    "done": true
+  },
+  "idas:idas_root": {
+    "criteria": {
+      "always": "2026-09-27 22:10:44 +0300"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-09-27 22:10:43 +0300"
+    },
+    "done": true
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-09-27 22:10:43 +0300"
+    },
+    "done": true
+  },
+  "mekanism:root": {
+    "criteria": {
+      "automatic": "2026-09-27 22:10:43 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:badlands": "2026-09-27 22:11:08 +0300",
+      "minecraft:desert": "2026-09-27 22:10:58 +0300",
+      "minecraft:savanna": "2026-09-27 22:11:37 +0300"
+    },
+    "done": false
+  },
+  "born_in_chaos_v1:bornin_chaos": {
+    "criteria": {
+      "bornin_chaos_0": "2026-09-27 22:10:44 +0300"
+    },
+    "done": true
+  },
+  "cataclysm:root": {
+    "criteria": {
+      "custom_test_name": "2026-09-27 22:10:44 +0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

@@ -1,0 +1,296 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_animals"
+	group: ""
+	icon: "minecraft:cooked_beef"
+	id: "4C0C27987730FDB8"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Построй устойчивую ферму и используй урожай с умом."
+				"Начни с простых культур, затем расширяй хозяйство."
+			]
+			icon: "minecraft:cooked_beef"
+			id: "35D0DB2C6E12C3A8"
+			rewards: [{
+				id: "01E7D0F52E35FBE4"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "759C8969F44C397B"
+				title: "Открыть главу"
+				type: "checkmark"
+			}]
+			title: "С чего начать"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Заведи пару коров, овец или свиней."]
+			id: "201F96BC5D18BE8C"
+			rewards: [
+				{
+					id: "3EF4F317B435FD10"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "47732EE93B1501EB"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "639AB2B1A2E3E1E6"
+					item: "minecraft:wheat"
+					title: "Пшеница для коров"
+					type: "item"
+				}
+				{
+					id: "0C088974E4769302"
+					title: "Посели пару животных"
+					type: "checkmark"
+				}
+			]
+			title: "Первые животные"
+			x: 0.0d
+			y: -1.55d
+		}
+		{
+			description: ["Разведи животных едой и расширь стадо."]
+			id: "29EB48DEFF419D87"
+			rewards: [
+				{
+					id: "6FA71AC24F4F0A9F"
+					type: "xp"
+					xp: 6
+				}
+				{
+					count: 2
+					id: "2ED43164BD2A7D0E"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "78534BAE24FBD5BA"
+					item: "minecraft:carrot"
+					title: "Морковь для свиней"
+					type: "item"
+				}
+				{
+					id: "7973E6CEBD669A5E"
+					title: "Развести животных"
+					type: "checkmark"
+				}
+			]
+			title: "Разведение"
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			description: ["Собери молоко и яйца."]
+			id: "149E6B02C507117C"
+			rewards: [
+				{
+					id: "46EB6AF50FC03FE6"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 2
+					id: "6BE5537E09D47D31"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6EE47E7AAAF95BAD"
+					item: "minecraft:milk_bucket"
+					title: "Ведро молока"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "30BBD02CF9F9FB61"
+					item: "minecraft:egg"
+					title: "Яйца"
+					type: "item"
+				}
+			]
+			title: "Молоко и яйца"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Заготовь мясо и приготовь его."]
+			id: "0E1B30A535F13D24"
+			rewards: [
+				{
+					id: "54425910277D4A00"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5F005141E6FD1C1D"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "03D7742BAB48FEDB"
+				item: "minecraft:cooked_beef"
+				title: "Стейк"
+				type: "item"
+			}]
+			title: "Говядина"
+			x: 1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Попробуй свиноводство."]
+			id: "74D389DD901524C5"
+			rewards: [
+				{
+					id: "46268139D622CDD3"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 2
+					id: "7617AD5B6673E97E"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "1CF0421B18132EF8"
+				item: "minecraft:cooked_porkchop"
+				title: "Жареная свинина"
+				type: "item"
+			}]
+			title: "Свинина"
+			x: 0.0d
+			y: 1.55d
+		}
+		{
+			description: ["Разводи кур и готовь мясо."]
+			id: "43588B0F9863E448"
+			rewards: [
+				{
+					id: "18FAC2F867C4D3C5"
+					type: "xp"
+					xp: 14
+				}
+				{
+					count: 2
+					id: "7F20B8F5B673DF29"
+					item: "minecraft:cooked_chicken"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "51AB68DCFCD2EA4A"
+				item: "minecraft:cooked_chicken"
+				title: "Жареная курица"
+				type: "item"
+			}]
+			title: "Курица"
+			x: -1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Получай шерсть и баранину."]
+			id: "1413727874DB9B13"
+			rewards: [
+				{
+					id: "1B3F8218DC117D31"
+					type: "xp"
+					xp: 16
+				}
+				{
+					id: "694AF5985791A71F"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "6621B32E269A00F5"
+					item: "minecraft:white_wool"
+					title: "Белая шерсть"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0A1F4718630ABCB5"
+					item: "minecraft:cooked_mutton"
+					title: "Жареная баранина"
+					type: "item"
+				}
+			]
+			title: "Овцы"
+			x: -1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Лови рыбу как дополнительный источник пищи."]
+			id: "5D014F86752443FD"
+			rewards: [
+				{
+					id: "7DE3236F724FE831"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 2
+					id: "128983F4D65966D8"
+					item: "minecraft:cooked_cod"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "73181138ABD2BF8E"
+					item: "minecraft:cooked_cod"
+					title: "Жареная треска"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1CD92AF5C4D673BA"
+					item: "minecraft:cooked_salmon"
+					title: "Жареный лосось"
+					type: "item"
+				}
+			]
+			title: "Рыбный рацион"
+			x: -1.1d
+			y: -1.1d
+		}
+	]
+	title: "Мясо и животноводство"
+}

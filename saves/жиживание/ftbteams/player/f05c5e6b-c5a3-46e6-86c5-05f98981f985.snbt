@@ -1,0 +1,17 @@
+{
+	id: "f05c5e6b-c5a3-46e6-86c5-05f98981f985"
+	type: "player"
+	player_name: "lncstr366"
+	ranks: {
+		f05c5e6b-c5a3-46e6-86c5-05f98981f985: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "lncstr366"
+		"ftbteams:description": ""
+		"ftbteams:color": "#B9FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

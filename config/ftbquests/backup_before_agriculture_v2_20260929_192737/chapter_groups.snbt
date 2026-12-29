@@ -1,0 +1,14 @@
+{
+	chapter_groups: [
+		{
+			icon: "minecraft:lead"
+			id: "6EACA12000000001"
+			title: "&a&lПитомцы"
+		}
+		{
+			icon: "minecraft:golden_hoe"
+			id: "0912297E69851A74"
+			title: "&2&lСельское хозяйство"
+		}
+	]
+}

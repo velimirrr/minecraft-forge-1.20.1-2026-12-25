@@ -1,0 +1,306 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_vanilla"
+	group: ""
+	icon: "minecraft:sweet_berries"
+	id: "552FA469C8795410"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Построй устойчивую ферму и используй урожай с умом."
+				"Начни с простых культур, затем расширяй хозяйство."
+			]
+			icon: "minecraft:sweet_berries"
+			id: "008823D24D4EE519"
+			rewards: [{
+				id: "76D097E92B085D23"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "53417074AF5BC9B6"
+				title: "Открыть главу"
+				type: "checkmark"
+			}]
+			title: "С чего начать"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Собери семена и заложи поле."]
+			id: "5EF6A5C7D5B4D8F8"
+			rewards: [
+				{
+					id: "3296F8EF3FC21340"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "4AC4C60DA2E74400"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "496D0A41BFD8C2F2"
+				item: "minecraft:wheat_seeds"
+				title: "Семена пшеницы"
+				type: "item"
+			}]
+			title: "Посевная"
+			x: 0.0d
+			y: -1.55d
+		}
+		{
+			description: ["Выращивай картофель, морковь и свёклу."]
+			id: "0A3B3E8D5B9F3E40"
+			rewards: [
+				{
+					id: "17DD6AF7212452A1"
+					type: "xp"
+					xp: 6
+				}
+				{
+					count: 2
+					id: "2B2614398635DF10"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "20B255BC29A96786"
+					item: "minecraft:carrot"
+					title: "Морковь"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7DEAF8007EA8FDC2"
+					item: "minecraft:potato"
+					title: "Картофель"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6087890E36D4E086"
+					item: "minecraft:beetroot"
+					title: "Свёкла"
+					type: "item"
+				}
+			]
+			title: "Корнеплоды"
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			description: ["Собери урожай зерна."]
+			id: "53F7E6BE2FE91ABF"
+			rewards: [
+				{
+					id: "5CCC996191DAE81D"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 2
+					id: "3D0AD8FB0C9FBDCA"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 16L
+				id: "325C7F9084EE89CF"
+				item: "minecraft:wheat"
+				title: "Пшеница"
+				type: "item"
+			}]
+			title: "Пшеница"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Разведи сладкие кусты и собери ягоды."]
+			id: "53AE3740696583A1"
+			rewards: [
+				{
+					id: "6CA421469DA7AB36"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "62E43E84FA6CEB72"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 12L
+					id: "2ACE727DF26818E8"
+					item: "minecraft:sweet_berries"
+					title: "Сладкие ягоды"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "625C5B1520B4A4A6"
+					item: "minecraft:glow_berries"
+					title: "Светящиеся ягоды"
+					type: "item"
+				}
+			]
+			title: "Ягоды"
+			x: 1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Выращивай бахчевые."]
+			id: "60ADE131BB40A009"
+			rewards: [
+				{
+					id: "010784DBB320ACFC"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 2
+					id: "05581B1A528FA3EA"
+					item: "minecraft:apple"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "4C600E207F8FC9E5"
+					item: "minecraft:pumpkin"
+					title: "Тыква"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "506CDE3CE0B5FA0B"
+					item: "minecraft:melon_slice"
+					title: "Ломтик арбуза"
+					type: "item"
+				}
+			]
+			title: "Тыквы и дыни"
+			x: 0.0d
+			y: 1.55d
+		}
+		{
+			description: ["Посади тростник у воды."]
+			id: "76983DB9E54848F0"
+			rewards: [
+				{
+					id: "361B54313A061E55"
+					type: "xp"
+					xp: 14
+				}
+				{
+					count: 2
+					id: "0F351031286ADE20"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "5AEA33770591833D"
+				item: "minecraft:sugar_cane"
+				title: "Сахарный тростник"
+				type: "item"
+			}]
+			title: "Сахар и тростник"
+			x: -1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Выращивай адские наросты."]
+			id: "632E2DF1A429FBF1"
+			rewards: [
+				{
+					id: "658990C6048C25D7"
+					type: "xp"
+					xp: 16
+				}
+				{
+					id: "534B417A9BD31B1C"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "4AA083B1947412A8"
+				item: "minecraft:nether_wart"
+				title: "Адский нарост"
+				type: "item"
+			}]
+			title: "Подземный урожай"
+			x: -1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Используй тропические стволы и грибницы."]
+			id: "0D04D33B8C7679EC"
+			rewards: [
+				{
+					id: "52C95836E075CD10"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 2
+					id: "06B5D173BCA83E70"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "20FC279955A83223"
+					item: "minecraft:cocoa_beans"
+					title: "Какао-бобы"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4CBCEA0125285E4F"
+					item: "minecraft:red_mushroom"
+					title: "Красный гриб"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "272D2C4FDC6419B8"
+					item: "minecraft:brown_mushroom"
+					title: "Коричневый гриб"
+					type: "item"
+				}
+			]
+			title: "Какао и грибы"
+			x: -1.1d
+			y: -1.1d
+		}
+	]
+	title: "Культуры из ваниллы"
+}

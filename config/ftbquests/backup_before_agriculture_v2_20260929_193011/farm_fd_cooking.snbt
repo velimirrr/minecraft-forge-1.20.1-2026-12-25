@@ -1,0 +1,814 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_fd_cooking"
+	group: "0912297E69851A74"
+	icon: "farmersdelight:cooking_pot"
+	id: "68B0A5F7AD2DC441"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [
+				"Поставь кухню рядом со складом урожая. &eJEI&r покажет точные рецепты; здесь путь от простых инструментов к сытным блюдам."
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "68E096FDA7EC4444"
+			rewards: [
+				{
+					id: "2E3C0DA4167FF4F1"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "3385005E53A72238"
+					item: "minecraft:bowl"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "5D7CB42045245288"
+					type: "checkmark"
+					title: "Подготовить кухню"
+				}
+			]
+			title: "&6&lПлан кухни&r"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"68E096FDA7EC4444"
+			]
+			description: [
+				"Нож нужен для разделки на доске и сбора соломы. Кремнёвый подойдёт сначала; железный служит дольше."
+			]
+			icon: "farmersdelight:flint_knife"
+			id: "39C814978A54F0DC"
+			rewards: [
+				{
+					id: "57EB6678D111733D"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "441DC7967B86E9E8"
+					item: "minecraft:flint"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "16C3B93C64B6A752"
+					type: "item"
+					item: "farmersdelight:flint_knife"
+				}
+			]
+			title: "&6&lНож&r"
+			x: 1.18d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"39C814978A54F0DC"
+			]
+			description: [
+				"Положи продукт на доску и обработай подходящим инструментом. Нож даёт кусочки мяса, листья капусты и другие заготовки."
+			]
+			icon: "farmersdelight:cutting_board"
+			id: "47D1647E4E9012EA"
+			rewards: [
+				{
+					id: "23F67306A053300B"
+					type: "xp"
+					xp: 9
+				}
+				{
+					id: "6EBB0B59D2BBB335"
+					item: "minecraft:stick"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "5DC9798ABA40F616"
+					type: "item"
+					item: "farmersdelight:cutting_board"
+				}
+			]
+			title: "&6&lРазделочная доска&r"
+			x: 2.36d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"47D1647E4E9012EA"
+			]
+			description: [
+				"Нарежь курицу и говядину на доске. Заготовки входят в бутерброды, рагу и сложные блюда."
+			]
+			icon: "farmersdelight:chicken_cuts"
+			id: "34E2ED7722E44A8D"
+			rewards: [
+				{
+					id: "1B1D5575D7A4DAD7"
+					type: "xp"
+					xp: 12
+				}
+				{
+					id: "6E54E3418F13E257"
+					item: "minecraft:bread"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "02268A336D88739F"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:chicken_cuts"
+				}
+				{
+					id: "48DE6784F59FD478"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:minced_beef"
+				}
+			]
+			title: "&6&lРазделка мяса&r"
+			x: 3.54d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"47D1647E4E9012EA"
+			]
+			description: [
+				"Три пшеницы и яйцо дают три порции теста; есть и вариант с водой. Тесто станет основой хлеба и пасты."
+			]
+			icon: "farmersdelight:wheat_dough"
+			id: "1905B2A52B5B2170"
+			rewards: [
+				{
+					id: "2EC51F375D71F52B"
+					type: "xp"
+					xp: 11
+				}
+				{
+					id: "107C10A5126BC3CA"
+					item: "minecraft:wheat"
+					type: "item"
+					count: 6
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "14EDAF0A63721CA3"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:wheat_dough"
+				}
+			]
+			title: "&6&lТесто&r"
+			x: 3.54d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"47D1647E4E9012EA"
+			]
+			description: [
+				"Томаты перерабатываются в соус. Держи несколько банок для лапши, пасты и мясных блюд."
+			]
+			icon: "farmersdelight:tomato_sauce"
+			id: "2158249AB98E4C15"
+			rewards: [
+				{
+					id: "70F0293F0B62E562"
+					type: "xp"
+					xp: 12
+				}
+				{
+					id: "3CD1ED74E0A731E8"
+					item: "farmersdelight:tomato"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "718B811CE68E621A"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:tomato_sauce"
+				}
+			]
+			title: "&6&lТоматный соус&r"
+			x: 3.54d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"47D1647E4E9012EA"
+			]
+			description: [
+				"Кастрюлю ставь над источником жара: сначала хватит костра. В неё складывают ингредиенты, а готовое блюдо часто вынимают миской."
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "52F199C73083A440"
+			rewards: [
+				{
+					id: "1FA48CE0B3110296"
+					type: "xp"
+					xp: 13
+				}
+				{
+					id: "77C2237A212309EC"
+					item: "minecraft:bowl"
+					type: "item"
+					count: 8
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "698BC607A51F201D"
+					type: "item"
+					item: "farmersdelight:cooking_pot"
+				}
+			]
+			title: "&6&lКастрюля&r"
+			x: 4.72d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"52F199C73083A440"
+			]
+			description: [
+				"Плита удобнее костра для постоянной кухни. Поставь на неё кастрюлю и продумай запас топлива рядом."
+			]
+			icon: "farmersdelight:stove"
+			id: "51FBB0E92E3D7D7C"
+			rewards: [
+				{
+					id: "18930F9BE8CA28FD"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "49D2B2738F23A9D7"
+					item: "minecraft:coal"
+					type: "item"
+					count: 8
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "1830A0084D53BB29"
+					type: "item"
+					item: "farmersdelight:stove"
+				}
+			]
+			title: "&6&lПлита&r"
+			x: 5.9d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"52F199C73083A440"
+			]
+			description: [
+				"Морковь, картофель, свёкла и салатный ингредиент превращаются в суп. Начни готовить его на костре ещё до постройки плиты."
+			]
+			icon: "farmersdelight:vegetable_soup"
+			id: "4B51A686B8BA6414"
+			rewards: [
+				{
+					id: "445E625E016E48CF"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4EF00E865BA36CAD"
+					item: "minecraft:bowl"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "377035741E95C6C9"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:vegetable_soup"
+				}
+			]
+			title: "&6&lОвощной суп&r"
+			x: 7.08d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"51FBB0E92E3D7D7C"
+				"34E2ED7722E44A8D"
+			]
+			description: [
+				"Сложи в кастрюлю мясо и овощи. Сытное рагу хорошо подходит для длительных вылазок."
+			]
+			icon: "farmersdelight:beef_stew"
+			id: "1A0C7FAC619E2146"
+			rewards: [
+				{
+					id: "0658F704034400E9"
+					type: "xp"
+					xp: 16
+				}
+				{
+					id: "07AA25B5A7444E67"
+					item: "minecraft:bread"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "7AED252541E84FEC"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:beef_stew"
+				}
+			]
+			title: "&6&lГовяжье рагу&r"
+			x: 7.08d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"52F199C73083A440"
+			]
+			description: [
+				"Для рецепта нужны рис, яйцо, морковь и лук. Он показывает, зачем выращивать несколько культур параллельно."
+			]
+			icon: "farmersdelight:fried_rice"
+			id: "266A7C4AE6292575"
+			rewards: [
+				{
+					id: "0A62666F9B2EA372"
+					type: "xp"
+					xp: 17
+				}
+				{
+					id: "605F2DA5452CDB4B"
+					item: "farmersdelight:rice"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "650E946414D8E5BC"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:fried_rice"
+				}
+			]
+			title: "&6&lЖареный рис&r"
+			x: 7.08d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"4B51A686B8BA6414"
+				"1905B2A52B5B2170"
+			]
+			description: [
+				"Проверь рецепт в JEI и соединяй урожай с тестом. Лапша — следующий шаг после простого супа."
+			]
+			icon: "farmersdelight:vegetable_noodles"
+			id: "6185DEF1C82AB8FD"
+			rewards: [
+				{
+					id: "390FD16CD0640CAB"
+					type: "xp"
+					xp: 18
+				}
+				{
+					id: "228573F75A16ED6B"
+					item: "minecraft:bread"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "152927584E8C93F7"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:vegetable_noodles"
+				}
+			]
+			title: "&6&lОвощная лапша&r"
+			x: 8.26d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"1A0C7FAC619E2146"
+				"1905B2A52B5B2170"
+				"2158249AB98E4C15"
+			]
+			description: [
+				"Сделай сырую пасту, затем приготовь блюдо с мясом и соусом. Заготовки удобно хранить заранее."
+			]
+			icon: "farmersdelight:raw_pasta"
+			id: "558D699AA7170D24"
+			rewards: [
+				{
+					id: "5BDDBC2849ED13DA"
+					type: "xp"
+					xp: 22
+				}
+				{
+					id: "0ADC85D282253AC9"
+					table_id: 6910502863123095725L
+					type: "random"
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "6B6722B49E2528F2"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:raw_pasta"
+				}
+				{
+					id: "1C12A09DA7581007"
+					type: "item"
+					item: "farmersdelight:pasta_with_meatballs"
+				}
+			]
+			title: "&6&lПаста с мясом&r"
+			x: 8.26d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"266A7C4AE6292575"
+				"34E2ED7722E44A8D"
+			]
+			description: [
+				"Большое блюдо собирают как блок, затем подают порции. Готовь его, когда налажены птица, овощи и кухня."
+			]
+			icon: "farmersdelight:roast_chicken_block"
+			id: "46D978A716E84602"
+			rewards: [
+				{
+					id: "40C108E6DDCEED9D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CF73855BD4ED34B"
+					table_id: 6910502863123095725L
+					type: "random"
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "54A118C2531284D0"
+					type: "item"
+					item: "farmersdelight:roast_chicken_block"
+				}
+				{
+					id: "0781A2FE7713971B"
+					type: "item"
+					item: "farmersdelight:roast_chicken"
+				}
+			]
+			title: "&6&lЗапечённая курица&r"
+			x: 8.26d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"4B51A686B8BA6414"
+			]
+			description: [
+				"Рыбный улов тоже можно превратить в горячее блюдо. Оно делает рыбацкую ветку полезной для общего запаса еды."
+			]
+			icon: "farmersdelight:fish_stew"
+			id: "3E51BBE973BF7675"
+			rewards: [
+				{
+					id: "307F3D2945F45E2E"
+					type: "xp"
+					xp: 18
+				}
+				{
+					id: "0616A68A7A700F80"
+					item: "minecraft:coal"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "2D4A93ABDB0B2DBB"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:fish_stew"
+				}
+			]
+			title: "&6&lРыбное рагу&r"
+			x: 7.08d
+			y: -2.36d
+		}
+		{
+			dependencies: [
+				"39C814978A54F0DC"
+			]
+			description: [
+				"Сковорода готовит отдельные продукты на жару. Она дополняет кастрюлю, когда нужен быстрый перекус."
+			]
+			icon: "farmersdelight:skillet"
+			id: "59E73972D9EED165"
+			rewards: [
+				{
+					id: "26622988E3EE4C31"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5D07CEA986097658"
+					item: "minecraft:coal"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "2BA7CA725F8F3EB4"
+					type: "item"
+					item: "farmersdelight:skillet"
+				}
+			]
+			title: "&6&lСковорода&r"
+			x: 1.18d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"59E73972D9EED165"
+			]
+			description: [
+				"Начни со скорой еды на сковороде. Куриная ферма обеспечит постоянный поток яиц."
+			]
+			icon: "farmersdelight:fried_egg"
+			id: "4FC6937EBB9B754A"
+			rewards: [
+				{
+					id: "4A7A2FC0106482FA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4B87787C29BCB183"
+					item: "minecraft:bread"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "1AB2C3434F2A5E45"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:fried_egg"
+				}
+			]
+			title: "&6&lЖареные яйца&r"
+			x: 2.36d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"4FC6937EBB9B754A"
+				"34E2ED7722E44A8D"
+			]
+			description: [
+				"Совмести продукцию кур и свиней. Это простой полный завтрак без редких ингредиентов."
+			]
+			icon: "farmersdelight:bacon_and_eggs"
+			id: "0091D7DA85488536"
+			rewards: [
+				{
+					id: "0B22808AC9CC4097"
+					type: "xp"
+					xp: 14
+				}
+				{
+					id: "3017580FC8CA3905"
+					item: "minecraft:bread"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "7E3F9B410E3035FE"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:bacon_and_eggs"
+				}
+			]
+			title: "&6&lБекон и яйца&r"
+			x: 3.54d
+			y: 2.36d
+		}
+		{
+			dependencies: [
+				"47D1647E4E9012EA"
+			]
+			description: [
+				"Салаты используют свежие овощи без долгой варки. Держи их как лёгкий походный запас."
+			]
+			icon: "farmersdelight:mixed_salad"
+			id: "24B024EA34F31865"
+			rewards: [
+				{
+					id: "776439A89501FD3F"
+					type: "xp"
+					xp: 12
+				}
+				{
+					id: "60482386C4B3C482"
+					item: "minecraft:bowl"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "4EAAD750DD627E6E"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:mixed_salad"
+				}
+			]
+			title: "&6&lСалат&r"
+			x: 4.72d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"1905B2A52B5B2170"
+			]
+			description: [
+				"Яблоки из сада можно превратить в пирог. Раздели готовую выпечку на порции для команды."
+			]
+			icon: "farmersdelight:apple_pie"
+			id: "680575F1927ADD72"
+			rewards: [
+				{
+					id: "2B76779D810E84B9"
+					type: "xp"
+					xp: 17
+				}
+				{
+					id: "47E63458D27D6042"
+					item: "minecraft:sugar"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "1EB9EAC39F109064"
+					type: "item"
+					item: "farmersdelight:apple_pie"
+				}
+				{
+					id: "706CB76322631F83"
+					type: "item"
+					item: "farmersdelight:apple_pie_slice"
+				}
+			]
+			title: "&6&lЯблочный пирог&r"
+			x: 3.54d
+			y: -2.36d
+		}
+		{
+			dependencies: [
+				"680575F1927ADD72"
+			]
+			description: [
+				"Сладкие ягоды пригодятся и после сбора первой фермы. Приготовь десерт и подай порцию с помощью ножа."
+			]
+			icon: "farmersdelight:sweet_berry_cheesecake"
+			id: "640136816CF445F7"
+			rewards: [
+				{
+					id: "7053963014968F84"
+					type: "xp"
+					xp: 19
+				}
+				{
+					id: "2855E88A58B80160"
+					item: "minecraft:sugar"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "1E301B38BFD448D6"
+					type: "item"
+					item: "farmersdelight:sweet_berry_cheesecake"
+				}
+				{
+					id: "7C5FD6A4A7A0013C"
+					type: "item"
+					item: "farmersdelight:sweet_berry_cheesecake_slice"
+				}
+			]
+			title: "&6&lЯгодный чизкейк&r"
+			x: 4.72d
+			y: -2.36d
+		}
+		{
+			dependencies: [
+				"6185DEF1C82AB8FD"
+				"558D699AA7170D24"
+				"46D978A716E84602"
+			]
+			description: [
+				"Приготовь несколько разных блюд и разложи их по ящикам. Теперь кухня использует урожай, мясо и рыбу без простоев."
+			]
+			icon: "farmersdelight:vegetable_soup"
+			id: "3475183E4BC49728"
+			rewards: [
+				{
+					id: "526AF35D09590E28"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "37E0AF832A0FEE80"
+					table_id: 6910502863123095725L
+					type: "random"
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "416D9ECE58EC870A"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:vegetable_soup"
+				}
+				{
+					id: "62797AADFEF5A2EC"
+					type: "item"
+					count: 2L
+					item: "farmersdelight:fried_rice"
+				}
+				{
+					id: "4B11CB083A7A39B1"
+					type: "item"
+					item: "farmersdelight:roast_chicken"
+				}
+			]
+			title: "&6&lСытный запас&r"
+			x: 9.44d
+			y: 0d
+		}
+	]
+	title: "&6&lГотовка Farmers Delight&r"
+}

@@ -1,0 +1,803 @@
+[
+  {
+    "pet": "Волк",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "cooked_beef",
+        6
+      ],
+      [
+        "@weapons_stone",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Кошка",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "name_tag",
+        1
+      ],
+      [
+        "string",
+        4
+      ],
+      [
+        "farmersdelight:cod_roll",
+        3
+      ]
+    ]
+  },
+  {
+    "pet": "Попугай",
+    "optional": false,
+    "xp": 25,
+    "gifts": [
+      [
+        "music_disc_cat",
+        1
+      ],
+      [
+        "melon_seeds",
+        8
+      ],
+      [
+        "pumpkin_pie",
+        2
+      ]
+    ]
+  },
+  {
+    "pet": "Лошадь",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "saddle",
+        1
+      ],
+      [
+        "apple",
+        6
+      ]
+    ]
+  },
+  {
+    "pet": "Осёл",
+    "optional": false,
+    "xp": 35,
+    "gifts": [
+      [
+        "saddle",
+        1
+      ],
+      [
+        "chest",
+        1
+      ],
+      [
+        "bread",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Мул",
+    "optional": false,
+    "xp": 45,
+    "gifts": [
+      [
+        "chest",
+        1
+      ],
+      [
+        "name_tag",
+        1
+      ],
+      [
+        "@trail_food",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Лама",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "white_carpet",
+        8
+      ],
+      [
+        "chest",
+        1
+      ],
+      [
+        "wheat",
+        12
+      ]
+    ]
+  },
+  {
+    "pet": "Лиса",
+    "optional": true,
+    "xp": 20,
+    "gifts": [
+      [
+        "lead",
+        1
+      ],
+      [
+        "sweet_berries",
+        8
+      ]
+    ]
+  },
+  {
+    "pet": "Аксолотль",
+    "optional": true,
+    "xp": 25,
+    "gifts": [
+      [
+        "potion:water_breathing",
+        1
+      ],
+      [
+        "@water",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Эллей",
+    "optional": true,
+    "xp": 25,
+    "gifts": [
+      [
+        "note_block",
+        1
+      ],
+      [
+        "hopper",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Верблюд",
+    "optional": true,
+    "xp": 20,
+    "gifts": [
+      [
+        "cactus",
+        8
+      ],
+      [
+        "@trail_food",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Оцелот",
+    "optional": true,
+    "xp": 20,
+    "gifts": [
+      [
+        "farmersdelight:cod_roll",
+        3
+      ],
+      [
+        "leather",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Хорёк",
+    "optional": false,
+    "xp": 35,
+    "gifts": [
+      [
+        "rabbit",
+        4
+      ],
+      [
+        "leather",
+        4
+      ],
+      [
+        "@forager",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Стрекоза",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "crittersandcompanions:iron_dragonfly_armor",
+        1
+      ],
+      [
+        "@trail_food",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Красная панда",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "bamboo",
+        16
+      ],
+      [
+        "farmersdelight:fruit_salad",
+        3
+      ],
+      [
+        "@garden",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Сима-энага",
+    "optional": false,
+    "xp": 25,
+    "gifts": [
+      [
+        "wheat_seeds",
+        8
+      ],
+      [
+        "white_wool",
+        4
+      ],
+      [
+        "@trail_food",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Паук-скакунчик",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "crittersandcompanions:silk_lead",
+        1
+      ],
+      [
+        "crittersandcompanions:silk",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Долгоносик",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "crittersandcompanions:acorn_hat",
+        1
+      ],
+      [
+        "bone_meal",
+        8
+      ]
+    ]
+  },
+  {
+    "pet": "Жук-олень",
+    "optional": false,
+    "xp": 35,
+    "gifts": [
+      [
+        "@weapons_stone",
+        1
+      ],
+      [
+        "apple",
+        6
+      ]
+    ]
+  },
+  {
+    "pet": "Мокрица",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "chest",
+        1
+      ],
+      [
+        "barrel",
+        1
+      ],
+      [
+        "farmersdelight:cooked_rice",
+        3
+      ]
+    ]
+  },
+  {
+    "pet": "Улитка",
+    "optional": false,
+    "xp": 30,
+    "gifts": [
+      [
+        "glass_bottle",
+        4
+      ],
+      [
+        "honey_bottle",
+        2
+      ],
+      [
+        "carrot",
+        8
+      ]
+    ]
+  },
+  {
+    "pet": "Божья коровка",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "golden_apple",
+        1
+      ],
+      [
+        "honey_bottle",
+        2
+      ]
+    ]
+  },
+  {
+    "pet": "Палочник",
+    "optional": false,
+    "xp": 25,
+    "gifts": [
+      [
+        "music_disc_blocks",
+        1
+      ],
+      [
+        "bamboo",
+        8
+      ]
+    ]
+  },
+  {
+    "pet": "Карп кои",
+    "optional": true,
+    "xp": 20,
+    "gifts": [
+      [
+        "lily_pad",
+        8
+      ],
+      [
+        "@water",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Осьминог Дамбо",
+    "optional": true,
+    "xp": 25,
+    "gifts": [
+      [
+        "potion:water_breathing",
+        1
+      ],
+      [
+        "kelp",
+        16
+      ]
+    ]
+  },
+  {
+    "pet": "Морской зайчик",
+    "optional": true,
+    "xp": 20,
+    "gifts": [
+      [
+        "glass_bottle",
+        4
+      ],
+      [
+        "@water",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Выдра",
+    "optional": true,
+    "xp": 25,
+    "gifts": [
+      [
+        "gold_nugget",
+        8
+      ],
+      [
+        "farmersdelight:salmon_roll",
+        3
+      ]
+    ]
+  },
+  {
+    "pet": "Листотел",
+    "optional": true,
+    "xp": 20,
+    "gifts": [
+      [
+        "oak_sapling",
+        4
+      ],
+      [
+        "@garden",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Гризли",
+    "optional": false,
+    "xp": 55,
+    "gifts": [
+      [
+        "honey_bottle",
+        2
+      ],
+      [
+        "farmersdelight:salmon_roll",
+        4
+      ],
+      [
+        "@weapons_iron",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Капуцин",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "jaams_weaponry:stone_slingshot",
+        1
+      ],
+      [
+        "egg",
+        4
+      ],
+      [
+        "@trail_food",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Горилла",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "alexsmobs:banana",
+        8
+      ],
+      [
+        "farmersdelight:fruit_salad",
+        3
+      ],
+      [
+        "leather",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Ворона",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "hopper",
+        1
+      ],
+      [
+        "item_frame",
+        4
+      ],
+      [
+        "hay_block",
+        2
+      ]
+    ]
+  },
+  {
+    "pet": "Слон",
+    "optional": false,
+    "xp": 45,
+    "gifts": [
+      [
+        "chest",
+        2
+      ],
+      [
+        "wheat",
+        16
+      ],
+      [
+        "white_carpet",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Енот",
+    "optional": false,
+    "xp": 35,
+    "gifts": [
+      [
+        "barrel",
+        1
+      ],
+      [
+        "bread",
+        8
+      ],
+      [
+        "red_carpet",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Кенгуру",
+    "optional": false,
+    "xp": 45,
+    "gifts": [
+      [
+        "@weapons_iron",
+        1
+      ],
+      [
+        "leather_helmet",
+        1
+      ],
+      [
+        "farmersdelight:hamburger",
+        2
+      ]
+    ]
+  },
+  {
+    "pet": "Белоголовый орлан",
+    "optional": false,
+    "xp": 50,
+    "gifts": [
+      [
+        "alexsmobs:falconry_glove",
+        1
+      ],
+      [
+        "feather",
+        8
+      ]
+    ]
+  },
+  {
+    "pet": "Комодский варан",
+    "optional": false,
+    "xp": 60,
+    "gifts": [
+      [
+        "saddle",
+        1
+      ],
+      [
+        "farmersdelight:beef_stew",
+        3
+      ]
+    ]
+  },
+  {
+    "pet": "Сахарный поссум",
+    "optional": false,
+    "xp": 35,
+    "gifts": [
+      [
+        "farmersdelight:sweet_berry_cheesecake_slice",
+        4
+      ],
+      [
+        "oak_leaves",
+        16
+      ]
+    ]
+  },
+  {
+    "pet": "Оса-помпил",
+    "optional": false,
+    "xp": 55,
+    "gifts": [
+      [
+        "fermented_spider_eye",
+        2
+      ],
+      [
+        "poppy",
+        8
+      ],
+      [
+        "@trail_food",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Рак-богомол",
+    "optional": false,
+    "xp": 60,
+    "gifts": [
+      [
+        "iron_pickaxe",
+        1
+      ],
+      [
+        "water_bucket",
+        1
+      ],
+      [
+        "alexsmobs:lobster_tail",
+        2
+      ]
+    ]
+  },
+  {
+    "pet": "Осьминог-мимик",
+    "optional": false,
+    "xp": 60,
+    "gifts": [
+      [
+        "prismarine_shard",
+        8
+      ],
+      [
+        "ink_sac",
+        4
+      ],
+      [
+        "slime_ball",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Илистый прыгун",
+    "optional": false,
+    "xp": 40,
+    "gifts": [
+      [
+        "mud",
+        16
+      ],
+      [
+        "farmersdelight:cod_roll",
+        4
+      ],
+      [
+        "lead",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Флаттер",
+    "optional": false,
+    "xp": 45,
+    "gifts": [
+      [
+        "flower_pot",
+        1
+      ],
+      [
+        "bone_meal",
+        12
+      ],
+      [
+        "farmersdelight:mixed_salad",
+        3
+      ]
+    ]
+  },
+  {
+    "pet": "Крокодил",
+    "optional": false,
+    "xp": 65,
+    "gifts": [
+      [
+        "shield",
+        1
+      ],
+      [
+        "iron_chestplate",
+        1
+      ]
+    ]
+  },
+  {
+    "pet": "Кайман",
+    "optional": false,
+    "xp": 55,
+    "gifts": [
+      [
+        "iron_axe",
+        1
+      ],
+      [
+        "farmersdelight:salmon_roll",
+        4
+      ]
+    ]
+  },
+  {
+    "pet": "Искажённая жаба",
+    "optional": false,
+    "xp": 65,
+    "gifts": [
+      [
+        "potion:fire_resistance",
+        1
+      ],
+      [
+        "lead",
+        1
+      ],
+      [
+        "farmersdelight:nether_salad",
+        3
+      ]
+    ]
+  },
+  {
+    "pet": "Космопасть",
+    "optional": false,
+    "xp": 75,
+    "gifts": [
+      [
+        "ender_pearl",
+        2
+      ],
+      [
+        "chorus_fruit",
+        12
+      ],
+      [
+        "farmersdelight:glow_berry_custard",
+        3
+      ]
+    ]
+  }
+]

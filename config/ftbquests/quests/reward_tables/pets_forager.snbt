@@ -1,0 +1,15 @@
+{
+	icon: "minecraft:leather"
+	id: "7EACA12100000003"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ count: 4, item: "minecraft:leather" }
+		{ count: 8, item: "minecraft:flint" }
+		{ count: 8, item: "minecraft:string" }
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{ count: 8, item: "minecraft:feather" }
+	]
+	title: "Находки лесного спутника"
+	use_title: true
+}

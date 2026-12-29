@@ -1,0 +1,22 @@
+#Marmots spawn strictly above this Y.
+#Range: -64 ~ 320
+marmotMinY = 84
+#Maximum squirrels of any age in one 32x32 colony.
+#Range: 4 ~ 20
+squirrelColonyLimit = 20
+#Minimum ticks between crop-assisted births per adult (20 ticks = 1 second).
+#Range: 1200 ~ 72000
+squirrelReproductionTicks = 6000
+#Minimum ticks between crop/grass bites.
+#Range: 100 ~ 24000
+cropBiteTicks = 600
+#Ticks of satiety after grass, a harvested crop or a meal. 6000 = five minutes.
+#Range: 1200 ~ 72000
+mealSatietyTicks = 6000
+#Create entrances when rodents spawn and dig new exits. Also respects mobGriefing.
+digBurrows = true
+#Allow squirrels to uproot ripe crops and carry produce to a burrow. Also respects mobGriefing.
+eatCrops = true
+#Show burrow residents, occupants and colored squirrel colony bounds.
+debugMode = false
+

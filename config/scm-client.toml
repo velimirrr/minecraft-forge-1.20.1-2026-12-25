@@ -1,0 +1,17 @@
+#Range: 100 ~ 2000
+emergency_lights_speed = 500
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_blocks = true
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_shops = true
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_cars = true
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_npc = true
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_letters = true
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_signs = true
+#Show the contents of this creative tab. Placed blocks stay registered.
+enable_road = true
+

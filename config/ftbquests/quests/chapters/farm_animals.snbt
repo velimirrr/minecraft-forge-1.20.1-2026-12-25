@@ -1,0 +1,744 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_animals"
+	group: "0912297E69851A74"
+	icon: "minecraft:hay_block"
+	id: "4C0C27987730FDB8"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Сделай освещённые загоны с воротами. Разводи пары животных до забоя и держи запас их любимого корма."]
+			icon: "minecraft:hay_block"
+			id: "5BAD62B75B35B704"
+			rewards: [
+				{
+					id: "6691ED02EA7DEA11"
+					type: "xp"
+					xp: 4
+				}
+				{
+					count: 8
+					id: "2ECEE1AFC0FD5687"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "56DE530F18E47D5E"
+				title: "Подготовить загон"
+				type: "checkmark"
+			}]
+			title: "&6&lЗагон и запас корма&r"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BAD62B75B35B704"]
+			description: ["Покорми двух взрослых животных подходящей пищей. Одноразовое достижение подтверждает, что ферма начала восполнять поголовье."]
+			icon: "minecraft:hay_block"
+			id: "17C058FD7A76844B"
+			rewards: [
+				{
+					id: "5DA3BF9CFF12AF83"
+					type: "xp"
+					xp: 8
+				}
+				{
+					id: "2E37A0C57948A6BF"
+					table_id: 21265962559596107L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:husbandry/breed_an_animal"
+				criterion: ""
+				id: "183BC629EA46D9FA"
+				title: "Развести животное"
+				type: "advancement"
+			}]
+			title: "&6&lПервое потомство&r"
+			x: 1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17C058FD7A76844B"]
+			description: ["Коров разводят пшеницей. Они дают говядину, кожу и молоко; держи отдельную молочную пару."]
+			icon: "minecraft:beef"
+			id: "04E734832C03AF45"
+			rewards: [
+				{
+					id: "5120B06723E880AA"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 8
+					id: "3E53565E05E7C070"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "71FA8F77AC615F1B"
+					item: "minecraft:beef"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1F5E78F26176690C"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "55EAF16580AA16F1"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+			]
+			title: "&6&lКоровы&r"
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17C058FD7A76844B"]
+			description: ["Овцы тоже едят пшеницу. Стриги шерсть до забоя и сохраняй маточное стадо для следующего цикла."]
+			icon: "minecraft:white_wool"
+			id: "76A72138BA02D21B"
+			rewards: [
+				{
+					id: "7FC11BC53995CA6F"
+					type: "xp"
+					xp: 12
+				}
+				{
+					id: "320D9633F5D3F5C1"
+					item: {
+						Count: 1
+						id: "minecraft:shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "457454A0BBE18BF8"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "77254463F93232A4"
+					item: "minecraft:mutton"
+					type: "item"
+				}
+			]
+			title: "&6&lОвцы&r"
+			x: 2.36d
+			y: -1.18d
+		}
+		{
+			dependencies: ["17C058FD7A76844B"]
+			description: ["Свиней разводят морковью, картофелем или свёклой. Сначала наладь огород, затем собирай свинину."]
+			icon: "minecraft:porkchop"
+			id: "09B24EA1BC5FB37D"
+			rewards: [
+				{
+					id: "7AEF19FE0FA18806"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 8
+					id: "10C808082A9DFC4B"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "628207EE80603546"
+				item: "minecraft:porkchop"
+				type: "item"
+			}]
+			title: "&6&lСвиньи&r"
+			x: 2.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17C058FD7A76844B"]
+			description: ["Куры следуют за семенами. Яйца дают новое поголовье, перья пригодятся для стрел, а мясо — для кухни."]
+			icon: "minecraft:egg"
+			id: "6055394023DE47C9"
+			rewards: [
+				{
+					id: "3CAA775F7AAA52D4"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 8
+					id: "0C43DF5B7DAF1A29"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "6C996215A996F764"
+					item: "minecraft:egg"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "32C52770133ECAE7"
+					item: "minecraft:chicken"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7E54B3B8ACD4B416"
+					item: "minecraft:feather"
+					type: "item"
+				}
+			]
+			title: "&6&lКуры&r"
+			x: 2.36d
+			y: 1.18d
+		}
+		{
+			dependencies: ["17C058FD7A76844B"]
+			description: ["Кроликов удобно приманивать морковью. Разводи их осторожно: они быстро убегают из открытого загона."]
+			icon: "minecraft:rabbit"
+			id: "777DB6498799E7B4"
+			rewards: [
+				{
+					id: "30C2EFEC5B7F2FD0"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 8
+					id: "74A6590E7E81E2EC"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "43409B7856536198"
+					item: "minecraft:rabbit"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "63F85ECF6EDA054E"
+					item: "minecraft:rabbit_hide"
+					type: "item"
+				}
+			]
+			title: "&6&lКролики&r"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["04E734832C03AF45"]
+			description: ["Козы едят пшеницу и дают молоко. Delightful добавляет козлятину; получай мясо только после пополнения стада."]
+			icon: "delightful:raw_goat"
+			id: "3173A0EDE3F91B8E"
+			rewards: [
+				{
+					id: "5B16AD9611B95039"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "7523850A925E34AE"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "253DEDE1B8FB00FB"
+					item: "delightful:raw_goat"
+					type: "item"
+				}
+				{
+					id: "0576A2617D1581B8"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+			]
+			title: "&6&lКозы и козлятина&r"
+			x: 3.54d
+			y: -2.36d
+		}
+		{
+			dependencies: ["6055394023DE47C9"]
+			description: ["Уток можно кормить ряской и рисом. Собирай утиные яйца, затем готовь мясо из избыточного поголовья."]
+			icon: "environmental:duck_egg"
+			id: "70A21DD86121BB77"
+			rewards: [
+				{
+					id: "23A2DADA371EABF4"
+					type: "xp"
+					xp: 16
+				}
+				{
+					count: 8
+					id: "38A781813B3475C6"
+					item: "environmental:duckweed"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 6L
+					id: "53A8FF48EA1ACF2B"
+					item: "environmental:duck_egg"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "44673197CA54956A"
+					item: "environmental:cooked_duck"
+					type: "item"
+				}
+			]
+			title: "&6&lУтки Environmental&r"
+			x: 3.54d
+			y: 1.18d
+		}
+		{
+			dependencies: ["04E734832C03AF45"]
+			description: ["Яки размножаются на пшенице. Они полезны прежде всего шерстью яка; держи стадо рядом с зерновым полем."]
+			icon: "environmental:yak_hair"
+			id: "0EEEBF35FF011D21"
+			rewards: [
+				{
+					id: "654885D1463410FC"
+					type: "xp"
+					xp: 16
+				}
+				{
+					count: 8
+					id: "1A9D47115DD66032"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 6L
+					id: "7BF36C84BB5F3489"
+					item: "environmental:yak_hair"
+					type: "item"
+				}
+				{
+					id: "0DF07A723C77372A"
+					title: "Развести яков"
+					type: "checkmark"
+				}
+			]
+			title: "&6&lЯки Environmental&r"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3173A0EDE3F91B8E"]
+			description: ["Олени дают оленину, а Delightful добавляет отбивные. Это боковая ветка для более разнообразной кухни."]
+			icon: "environmental:venison"
+			id: "724A6B2F6CF80999"
+			rewards: [
+				{
+					id: "4BA1CC27440FB63E"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 4
+					id: "5886F02AF9D4C7A5"
+					item: "minecraft:sweet_berries"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "775B44C387A77BFA"
+					item: "environmental:venison"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0514B28E5A6AEFA4"
+					item: "delightful:venison_chops"
+					type: "item"
+				}
+			]
+			title: "&6&lОленина Environmental&r"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0EEEBF35FF011D21"]
+			description: ["Бизоны размножаются пшеницей. Построй крепкий просторный загон и собирай их мех."]
+			icon: "alexsmobs:bison_fur"
+			id: "7E165DB1156B8DEB"
+			rewards: [
+				{
+					id: "05C6C24DB66D6EEB"
+					type: "xp"
+					xp: 19
+				}
+				{
+					count: 8
+					id: "7B399158C5A362AC"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "62B8CA9D7B3F97FF"
+					item: "alexsmobs:bison_fur"
+					type: "item"
+				}
+				{
+					id: "7AA47B0BAF95C1D8"
+					title: "Развести бизонов"
+					type: "checkmark"
+				}
+			]
+			title: "&6&lБизоны Alex’s Mobs&r"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["70A21DD86121BB77"]
+			description: ["Эму тоже принимают пшеницу для разведения. Сохраняй яйца для пополнения стада и готовки."]
+			icon: "alexsmobs:emu_egg"
+			id: "496E2EFF904DCF35"
+			rewards: [
+				{
+					id: "5738A2B86EEC7A75"
+					type: "xp"
+					xp: 19
+				}
+				{
+					count: 8
+					id: "405F3DFD1995B575"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "61208095886735C2"
+					item: "alexsmobs:emu_egg"
+					type: "item"
+				}
+				{
+					id: "6C2071876F39B1A4"
+					title: "Развести эму"
+					type: "checkmark"
+				}
+			]
+			title: "&6&lЭму Alex’s Mobs&r"
+			x: 4.72d
+			y: 1.18d
+		}
+		{
+			dependencies: ["777DB6498799E7B4"]
+			description: ["Кенгуру можно разводить травой или сухими кустами. Это редкое мясо оставь необязательной веткой."]
+			icon: "alexsmobs:kangaroo_meat"
+			id: "1BD391E9DA56C611"
+			rewards: [
+				{
+					id: "07BA65DCDFBF6F2C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 3
+					id: "278BEC12AE801D7C"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "1C986D09DF941B1D"
+					item: "alexsmobs:kangaroo_meat"
+					type: "item"
+				}
+				{
+					id: "14B250DA99FF4BCC"
+					title: "Развести кенгуру"
+					type: "checkmark"
+				}
+			]
+			title: "&6&lКенгурятина Alex’s Mobs&r"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["724A6B2F6CF80999"]
+			description: ["Лосей разводят одуванчиками. При большом стаде можно попробовать лосиные рёбрышки."]
+			icon: "alexsmobs:cooked_moose_ribs"
+			id: "3C3BDD1E3930EC29"
+			rewards: [
+				{
+					id: "07F490FE5E835E3B"
+					type: "xp"
+					xp: 22
+				}
+				{
+					count: 4
+					id: "2E5DC361E8322A25"
+					item: "minecraft:dandelion"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "12CA00D5BC69BE16"
+				item: "alexsmobs:cooked_moose_ribs"
+				type: "item"
+			}]
+			title: "&6&lЛось Alex’s Mobs&r"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6055394023DE47C9"]
+			description: ["Треска и лосось дают надёжную пищу без загона. Рыбу выгодно готовить или разделывать на доске Farmers Delight."]
+			icon: "minecraft:cod"
+			id: "644E80A843B5F246"
+			rewards: [
+				{
+					id: "7B4923EE861968B2"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 4
+					id: "57769A6183254EBA"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "6B29B31401C7AAA6"
+					item: "minecraft:cod"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "3CF166A8CC4029C6"
+					item: "minecraft:salmon"
+					type: "item"
+				}
+			]
+			title: "&6&lРыба для кухни&r"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["644E80A843B5F246"]
+			description: ["В реках и море есть окунь, щука и крылатка. Собери приготовленные варианты для полного рыбного рациона."]
+			icon: "upgrade_aquatic:cooked_perch"
+			id: "253614BC7E61726E"
+			rewards: [
+				{
+					id: "2E578ADEC5C2317C"
+					type: "xp"
+					xp: 22
+				}
+				{
+					count: 4
+					id: "242FEF6E81D55866"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "7A412A59ABAB714D"
+					item: "upgrade_aquatic:cooked_perch"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0804D8B624C7709D"
+					item: "upgrade_aquatic:cooked_pike"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "58794863A4B7B7B7"
+					item: "upgrade_aquatic:cooked_lionfish"
+					type: "item"
+				}
+			]
+			title: "&6&lРыба Upgrade Aquatic&r"
+			x: 4.72d
+			y: 2.36d
+		}
+		{
+			dependencies: ["253614BC7E61726E"]
+			description: ["Сом и омар дополняют рыбалку. Готовь их мясо отдельно от ванильной рыбы."]
+			icon: "alexsmobs:cooked_catfish"
+			id: "2002D260E9D1DF73"
+			rewards: [
+				{
+					id: "775BD3DEB02F0716"
+					type: "xp"
+					xp: 23
+				}
+				{
+					count: 3
+					id: "54975D2010DD74CE"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "7D6094C4EAD1302F"
+					item: "alexsmobs:cooked_catfish"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2D475801C4A373AA"
+					item: "alexsmobs:cooked_lobster_tail"
+					type: "item"
+				}
+			]
+			title: "&6&lУлов Alex’s Mobs&r"
+			x: 5.9d
+			y: 2.36d
+		}
+		{
+			dependencies: ["1BD391E9DA56C611"]
+			description: ["Сурки и суслики дают мясо. Ознакомься с этим."]
+			icon: "rodentcolonies:cooked_marmot"
+			id: "23D8377BF0F96FE9"
+			rewards: [
+				{
+					id: "13A9EC63DD72FE90"
+					type: "xp"
+					xp: 22
+				}
+				{
+					count: 3
+					id: "4D805DD1AD88B56E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "5F62D1849FA8E9FC"
+					item: "rodentcolonies:cooked_marmot"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1DB1BCA71EC0F1C7"
+					item: "rodentcolonies:cooked_squirrel"
+					type: "item"
+				}
+			]
+			title: "&6&lМясо Rodent Colonies&r"
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"09B24EA1BC5FB37D"
+				"6055394023DE47C9"
+			]
+			description: ["Разделка на доске Farmers Delight даёт ветчину, бекон и мясные кусочки. Храни сырое отдельно от готовой еды."]
+			icon: "farmersdelight:ham"
+			id: "1EE5A36C5A80496F"
+			rewards: [
+				{
+					id: "7009F0D0DF92AB6D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6B1C14BD9DFAC45C"
+					table_id: 21265962559596107L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "446A7C2EBCA03501"
+					item: "farmersdelight:ham"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6704C1D4AE3B119C"
+					item: "farmersdelight:bacon"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62E2D11A7BF2EC45"
+					item: "farmersdelight:chicken_cuts"
+					type: "item"
+				}
+			]
+			title: "&6&lМясной запас&r"
+			x: 3.54d
+			y: 0.0d
+		}
+	]
+	title: "&6&lМясо и животноводство&r"
+}

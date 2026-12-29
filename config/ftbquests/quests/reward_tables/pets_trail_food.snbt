@@ -1,0 +1,15 @@
+{
+	icon: "farmersdelight:chicken_sandwich"
+	id: "7EACA12100000001"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 2, item: "farmersdelight:chicken_sandwich" }
+		{ count: 3, item: "farmersdelight:egg_sandwich" }
+		{ count: 3, item: "farmersdelight:apple_pie_slice" }
+		{ count: 2, item: "farmersdelight:mushroom_rice" }
+		{ count: 3, item: "farmersdelight:mixed_salad" }
+	]
+	title: "Перекус в дорогу"
+	use_title: true
+}

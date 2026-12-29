@@ -1,0 +1,5 @@
+idas:desert_market/desert_market 111 -48
+idas:treetop_tavern 44 -123
+minecraft:village_savanna 105 115
+idas:bazaar 189 -79
+idas:fishermans_lodge -207 -81

@@ -1,0 +1,994 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6l"
+	group: ""
+	icon: "minecraft:grass_block"
+	id: "092FDE398BB5B128"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Из раза в раз приключения начинаются именно со &l&6срубленного дерева&r!"]
+			id: "166DDC28DA522AEB"
+			tasks: [{
+				id: "610EBA3AD512DA9F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "Рубка &6&lдерева!"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["166DDC28DA522AEB"]
+			id: "0C86B900AB8EC9C5"
+			tasks: [{
+				id: "5F44B8FC9AE41312"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0C86B900AB8EC9C5"]
+			id: "26E0D5D17F970FA0"
+			tasks: [{
+				id: "4844EF4BF995DDC8"
+				item: "minecraft:cobblestone"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["26E0D5D17F970FA0"]
+			id: "27F87F04823A6BBA"
+			tasks: [
+				{
+					id: "0AB96B7D5C48668B"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "28136A8A557E9D01"
+					item: {
+						Count: 1
+						id: "minecraft:stone_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42B75DB0CCE1BE9F"
+					item: {
+						Count: 1
+						id: "minecraft:stone_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5DB488F6A1755437"
+					item: {
+						Count: 1
+						id: "minecraft:stone_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "52D7005AEFD274F0"
+					item: {
+						Count: 1
+						id: "minecraft:stone_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"26E0D5D17F970FA0"
+				"3C8DFC1BA327CFD8"
+			]
+			id: "34BA8C3B56A1FB64"
+			tasks: [{
+				id: "40C304FF058EFD89"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["34BA8C3B56A1FB64"]
+			id: "02B3CC59FFB3DE89"
+			tasks: [
+				{
+					id: "61CB893AC4F39C4D"
+					item: "minecraft:blast_furnace"
+					type: "item"
+				}
+				{
+					id: "2EE9C0C0CB04CE37"
+					item: "minecraft:smoker"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"34BA8C3B56A1FB64"
+				"27F87F04823A6BBA"
+			]
+			id: "5244D80AF2EFC6E0"
+			tasks: [
+				{
+					count: 16L
+					id: "50BD49A9E8558CA2"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "603A7B47503131E5"
+					item: { Count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5244D80AF2EFC6E0"]
+			id: "1B4ED34E3DF52D3C"
+			tasks: [{
+				id: "738361714C55FD6E"
+				item: {
+					Count: 1
+					id: "minecraft:iron_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["27F87F04823A6BBA"]
+			id: "715088A845DC6C45"
+			tasks: [
+				{
+					id: "5AF878106E2014F6"
+					item: "mekanism:raw_osmium"
+					type: "item"
+				}
+				{
+					id: "02565EA7FAB9475E"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["26E0D5D17F970FA0"]
+			id: "3C8DFC1BA327CFD8"
+			tasks: [{
+				count: 8L
+				id: "23C133EAA90BAC95"
+				item: { Count: 8, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5244D80AF2EFC6E0"]
+			id: "2212FC74B7694354"
+			tasks: [{
+				id: "71BCBC699F9868EA"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2212FC74B7694354"]
+			id: "4EC978B4B525D2C5"
+			tasks: [{
+				id: "3637FD8AA2238F9C"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2212FC74B7694354"]
+			id: "71E72F36041AA649"
+			tasks: [{
+				id: "036F1F3E95CDAB0F"
+				item: "create:shaft"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71E72F36041AA649"]
+			id: "2D62628C8B70E814"
+			tasks: [{
+				id: "107BB2DAA4FB9078"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4EC978B4B525D2C5"]
+			id: "794789888448AE4A"
+			tasks: [
+				{
+					id: "5B050BB6FED8424E"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "4303BF2FF157114E"
+					item: "create:depot"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["71E72F36041AA649"]
+			id: "13A80587E08B0D70"
+			tasks: [
+				{
+					id: "0434B67E63BBDAC8"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "2F47547DBE32CD16"
+					item: "create:white_sail"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "3A3AADDD03379978"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["71E72F36041AA649"]
+			id: "5C14C4E365A5FE87"
+			tasks: [{
+				id: "026B619D99D45A42"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5C14C4E365A5FE87"]
+			id: "0216BE243D59DABE"
+			tasks: [{
+				id: "46D6A2CCC75A62E5"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6B6F2934B194E198"]
+			id: "177A4C7F4ABF6DB3"
+			tasks: [{
+				id: "3571ADC0830936CE"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1B4ED34E3DF52D3C"]
+			id: "6B6F2934B194E198"
+			tasks: [{
+				id: "4D688AB8F2F704B1"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["177A4C7F4ABF6DB3"]
+			id: "31197570C3F372EB"
+			tasks: [{
+				count: 10L
+				id: "4DD818A7ED714B46"
+				item: { Count: 10, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["31197570C3F372EB"]
+			id: "3D80748818A5874A"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "6CCD21AC810DE7BB"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["794789888448AE4A"]
+			id: "05A8CBF15744E4E7"
+			tasks: [{
+				id: "27A319F230F16B76"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/iron"
+					}
+				}
+				title: "Железная пластина"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["05A8CBF15744E4E7"]
+			id: "26475A36E5194928"
+			tasks: [
+				{
+					id: "785ED481B8233F0A"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "641E832A3D9E44A8"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"26475A36E5194928"
+				"3D80748818A5874A"
+			]
+			id: "3F2693B9762DD915"
+			tasks: [{
+				id: "34313C69D0FB6CEC"
+				item: "create:empty_blaze_burner"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3D80748818A5874A"]
+			id: "511CBC386993F5CB"
+			tasks: [
+				{
+					entity: "minecraft:blaze"
+					id: "4C83E504A6886C55"
+					type: "kill"
+					value: 15L
+				}
+				{
+					count: 7L
+					id: "51C0F64A1348CEC7"
+					item: { Count: 7, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"511CBC386993F5CB"
+				"3F2693B9762DD915"
+			]
+			id: "7A282373C877B9CA"
+			tasks: [{
+				id: "7E85F80748FABA2E"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["05A8CBF15744E4E7"]
+			id: "28E5F90EE19C2FA0"
+			tasks: [
+				{
+					id: "3FEAF6F18A52D90F"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "697267CBC7276A28"
+					item: { Count: 7, id: "create:andesite_casing" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "356AFD3D046321E4"
+					item: { Count: 6, id: "create:mechanical_harvester" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["05A8CBF15744E4E7"]
+			id: "082A7A7C6A799498"
+			tasks: [
+				{
+					id: "5E0DF01FE152BBDF"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "52F5B68872DB9C65"
+					item: { Count: 7, id: "create:andesite_casing" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1BEACE8AA468B091"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7A282373C877B9CA"]
+			id: "3BADD4C7A1405657"
+			tasks: [{
+				id: "49C072887094DDA9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/brass"
+					}
+				}
+				title: "Латунный слиток"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7A282373C877B9CA"
+				"6C015D922DAAA691"
+			]
+			id: "586813D9D6F28CA0"
+			tasks: [{
+				id: "2AD8CEF4E6016937"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/steel"
+					}
+				}
+				title: "Стальной слиток"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3BADD4C7A1405657"
+				"4E46EC972783CF56"
+			]
+			id: "3FE8F395C4C9F7D9"
+			tasks: [{
+				count: 8L
+				id: "18EE81A6E2DA34E1"
+				item: { Count: 8, id: "immersiveengineering:alloybrick" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "4E46EC972783CF56"
+			tasks: [{
+				id: "6F30BA466A511884"
+				item: {
+					Count: 1
+					id: "immersiveengineering:hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E46EC972783CF56"]
+			id: "7BDBEE0FB1EC55BC"
+			tasks: [{
+				count: 27L
+				id: "12338D2171FF1E0F"
+				item: { Count: 27, id: "immersiveengineering:cokebrick" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7BDBEE0FB1EC55BC"]
+			id: "6C015D922DAAA691"
+			tasks: [{
+				id: "375473A6212A36D7"
+				item: "immersiveengineering:coal_coke"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3FE8F395C4C9F7D9"]
+			id: "1852E35002CE7A63"
+			tasks: [{
+				id: "035BF837697827AC"
+				item: "immersiveengineering:ingot_constantan"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3FE8F395C4C9F7D9"]
+			id: "3214DF38A8388D01"
+			tasks: [{
+				id: "472859C3635AEDF7"
+				item: "immersiveengineering:ingot_electrum"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["586813D9D6F28CA0"]
+			id: "27484E0C3FE73A13"
+			tasks: [{
+				id: "0BC9F6C690AB3C19"
+				item: "ad_astra:nasa_workbench"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["586813D9D6F28CA0"]
+			id: "0AF7F41015770ACF"
+			tasks: [{
+				id: "2907AB76517040D1"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["27484E0C3FE73A13"]
+			id: "73B17996E968D8C2"
+			tasks: [
+				{
+					id: "17EE2A7897001886"
+					item: "ad_astra:rocket_nose_cone"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "457ADD3A39E6B0F6"
+					item: { Count: 4, id: "ad_astra:rocket_fin" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "409713B31AB6468C"
+					item: { Count: 2, id: "ad_astra:steel_tank" }
+					type: "item"
+				}
+				{
+					id: "486CC6AF2CA4EB7C"
+					item: "ad_astra:steel_engine"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"73B17996E968D8C2"
+				"266F31C38693CD45"
+			]
+			id: "4656376F568399CA"
+			tasks: [{
+				id: "76B206C45E18A24E"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_1_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"4656376F568399CA"
+				"0AF7F41015770ACF"
+			]
+			id: "65F752E895353423"
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "57F9F129720BDAD1"
+				type: "dimension"
+			}]
+			x: 11.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["65F752E895353423"]
+			id: "6A1AA6A62B65131F"
+			tasks: [{
+				id: "70E8116F1031B6BB"
+				item: "ad_astra:desh_ingot"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7D5838CA28BF1188"]
+			id: "266F31C38693CD45"
+			tasks: [{
+				id: "3505532D13443A6F"
+				item: "ad_astra:fuel_bucket"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"586813D9D6F28CA0"
+				"1065411D95C3495A"
+			]
+			id: "03D6857BE44BF8C5"
+			tasks: [
+				{
+					count: 6L
+					id: "35BEC1520D72B081"
+					item: { Count: 6, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0BD2E8683FC29F34"
+					item: { Count: 2, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "692D0E13A0BC5D36"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "465792098E9C2E86"
+					item: { Count: 2, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0CC491C27304053C"
+					item: { Count: 4, id: "minecraft:cauldron" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7F90D54837AF996F"
+					item: { Count: 4, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "54987A2BF86D07C1"
+					item: "immersiveengineering:ethanol_bucket"
+					type: "item"
+				}
+			]
+			title: "Бродильный аппарат"
+			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"586813D9D6F28CA0"
+				"1065411D95C3495A"
+			]
+			id: "656C93B37C2A4911"
+			tasks: [
+				{
+					count: 6L
+					id: "4417A783FB0CDA6A"
+					item: { Count: 6, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					id: "45795CF1A920E365"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					id: "6CA15F1A33D82980"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "112F3D936C4262A1"
+					item: { Count: 4, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "15D46309A98AE496"
+					item: { Count: 4, id: "immersiveengineering:wooden_barrel" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "566192A547420DEE"
+					item: { Count: 3, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6C3D37494ECA0D5E"
+					item: { Count: 2, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "35D278029C0419A3"
+					item: "immersiveengineering:plantoil_bucket"
+					type: "item"
+				}
+			]
+			title: "Соковыжималка"
+			x: 8.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5D1FF7D96AFAE5FD"]
+			id: "2F611F0D4AA57000"
+			tasks: [{
+				id: "0DF8FD7D54AD1A09"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3BADD4C7A1405657"]
+			id: "5D1FF7D96AFAE5FD"
+			tasks: [{
+				count: 3L
+				id: "03968B67146D8AF6"
+				item: { Count: 3, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F611F0D4AA57000"]
+			id: "1C40CAF7C8A2CBD3"
+			tasks: [{
+				count: 12L
+				id: "600191681296A6AF"
+				item: { Count: 12, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"1C40CAF7C8A2CBD3"
+				"7209E6698F67CBBF"
+			]
+			id: "1065411D95C3495A"
+			tasks: [{
+				id: "0AC9C387F5AFC091"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["71E72F36041AA649"]
+			id: "7209E6698F67CBBF"
+			rewards: [{
+				count: 3
+				id: "639BEC6E9B31F9B2"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "7AD4701305F27064"
+				item: { Count: 3, id: "create:large_cogwheel" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"586813D9D6F28CA0"
+				"3214DF38A8388D01"
+				"1C40CAF7C8A2CBD3"
+			]
+			id: "38EA69C8F1A6523B"
+			tasks: [{
+				id: "3E6F6B29650205B2"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"immersive_armorer:assult_rifle\"})nbt(fuzzy:{GunId:\"immersive_armorer:chemical_thrower\"})nbt(fuzzy:{GunId:\"immersive_armorer:double_shotgun\"})nbt(fuzzy:{GunId:\"immersive_armorer:dual_barrel_cannon\"})nbt(fuzzy:{GunId:\"immersive_armorer:pistol_9mm\"})nbt(fuzzy:{GunId:\"immersive_armorer:plasma_gun\"})nbt(fuzzy:{GunId:\"immersive_armorer:pump_shotgun\"})nbt(fuzzy:{GunId:\"immersive_armorer:railgun\"})nbt(fuzzy:{GunId:\"immersive_armorer:revolver\"})nbt(fuzzy:{GunId:\"immersive_armorer:short_smg\"})nbt(fuzzy:{GunId:\"immersive_armorer:standard_rail_pistol_mk2\"})nbt(fuzzy:{GunId:\"immersive_armorer:standard_rail_pistol_mk3\"})nbt(fuzzy:{GunId:\"immersive_armorer:standard_rail_smg_mk1\"}))"
+					}
+				}
+				title: "Огнестрел"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"03D6857BE44BF8C5"
+				"656C93B37C2A4911"
+			]
+			id: "7D5838CA28BF1188"
+			tasks: [
+				{
+					id: "3A2889A39A250C71"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "719C75BEF15C6210"
+					item: { Count: 2, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "273C1E8F9A37238F"
+					item: { Count: 2, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "49A2F7EFF59AC432"
+					item: { Count: 16, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "2DD1825DD4119C27"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5055B5C59B34DA9A"
+					item: { Count: 8, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "05FD98CD4C8BCDD1"
+					item: { Count: 5, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "69BC7349D9172248"
+					item: "immersiveengineering:biodiesel_bucket"
+					type: "item"
+				}
+			]
+			title: "Очиститель"
+			x: 8.5d
+			y: -8.5d
+		}
+	]
+	title: "&6&lПродвижение"
+}

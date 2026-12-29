@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "crittersandcompanions:stick_bug"
+        }
+      }
+    },
+    "owned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "owned"
+    ]
+  ]
+}

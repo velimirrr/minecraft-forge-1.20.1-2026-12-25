@@ -1,0 +1,17 @@
+sets:gui.xaero_default:Geotagged Screenshots
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:2026-10-08_22.14.58:S:-3:-59:-38:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_22.15.07:S:-3:-59:-38:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_22.15.42:S:-3:-59:-38:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_22.17.51:S:-3:-59:-41:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.13.48:S:-3:-59:-37:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.15.03:S:-3:-59:-36:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.21.20:S:-4:-59:-38:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.22.29:S:-4:-59:-41:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.22.44:S:-4:-59:-41:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.30.22:S:-4:-59:-41:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.34.02:S:-4:-59:-42:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.34.20:S:-4:-59:-42:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-10-08_23.35.33:S:-2:-59:-42:20:false:0:Geotagged Screenshots:false:0:0:false

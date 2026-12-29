@@ -1,0 +1,9 @@
+idas:bazaar 6 98
+idas:beekeepers_house 97 -75
+minecraft:village_plains 0 -91
+idas:desert_market/desert_market -103 55
+idas:beekeepers_house 130 -76
+idas:beekeepers_house 84 -125
+idas:beekeepers_house 171 3
+minecraft:village_plains 109 210
+idas:treetop_tavern -36 -241

@@ -1,0 +1,539 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "pets_rodentcolonies"
+	group: "6EACA12000000001"
+	icon: "rodentcolonies:richardson_ground_squirrel_spawn_egg"
+	id: "6EACA12000000005"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Колонии обычно насчитывают 5–10 сусликов, максимум — 20. У каждого взрослого своя норка, но припасы общие."
+				"Днём суслики ищут еду, иногда выкапывают созревшие посевы; сытые уносят находки в норы. Ночью прячутся."
+				"Дежурные стоят столбиком и пищат при угрозе — колония бежит к норам. Капский укрывается хвостом от солнца, скалистый защищает соседей от змей и хорьков."
+				"Приручи семенами. ПКМ меняет охрану и следование, ошейник можно покрасить. Домик — укрытие, отдых и кладовая; домашний суслик не портит огород и изредка приносит находки."
+				"Надень суслика в Curios на левое плечо: он останется там при угрозе и предупредит о монстре, нацеленном на хозяина."
+			]
+			icon: "rodentcolonies:richardson_ground_squirrel_spawn_egg"
+			id: "6FACA12000000004"
+			rewards: [
+				{
+					id: "6FACA12000000002"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "6FACA12000000003"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6FACA12000000001"
+				title: "Изучить колонии"
+				type: "checkmark"
+			}]
+			title: "&6&lКолонии сусликов"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6FACA12000000004"]
+			description: [
+				"Равнины и подсолнечные равнины; в Biomes O’ Plenty — прерии и пастбища."
+				"Держится колониями по 5–10 особей, до 20. Соседи пользуются запасами из связанных нор."
+				"Подойди и наведи прицел на суслика."
+			]
+			icon: "rodentcolonies:richardson_ground_squirrel_spawn_egg"
+			id: "6FACA12000000007"
+			rewards: [{
+				id: "6FACA12000000006"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "1 · Найти"
+			tasks: [{
+				id: "6FACA12000000005"
+				observe_type: 5
+				timer: 0L
+				to_observe: "rodentcolonies:richardson_ground_squirrel"
+				type: "observation"
+			}]
+			title: "Суслик Ричардсона"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6FACA12000000007"]
+			description: [
+				"Подойдут семена пшеницы, свёклы, тыквы или арбуза, морковь, картофель и ягоды."
+				"Для этого задания принеси 4 семени пшеницы."
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "6FACA1200000000A"
+			rewards: [{
+				id: "6FACA12000000009"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "2 · Припасы"
+			tasks: [{
+				consume_items: false
+				id: "6FACA12000000008"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:seeds)"
+					}
+				}
+				title: "Всё, что можно посадить"
+				type: "item"
+			}]
+			title: "Семена · Ричардсона"
+			x: 0.0d
+			y: -4.2d
+		}
+		{
+			dependencies: ["6FACA1200000000A"]
+			description: [
+				"Корми семенами дикого суслика, пока он не станет вашим питомцем. Затем отметь приручение."
+				"ПКМ: переключение между охраной и следованием. Используй краситель для ошейника."
+			]
+			icon: "rodentcolonies:richardson_ground_squirrel_spawn_egg"
+			id: "6FACA1200000000E"
+			rewards: [
+				{
+					id: "6FACA1200000000C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FACA1200000000D"
+					item: "minecraft:green_dye"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "3 · Приручить"
+			tasks: [{
+				id: "6FACA1200000000B"
+				title: "Приручил суслика"
+				type: "checkmark"
+			}]
+			title: "Приручить · Ричардсона"
+			x: 0.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["6FACA12000000004"]
+			description: [
+				"Саванна, плато саванны и пустоши; в Biomes O’ Plenty — сухие редколесья."
+				"В жару иногда прикрывается от солнца пушистым хвостом."
+				"Подойди и наведи прицел на суслика."
+			]
+			icon: "rodentcolonies:cape_ground_squirrel_spawn_egg"
+			id: "6FACA12000000011"
+			rewards: [{
+				id: "6FACA12000000010"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "1 · Найти"
+			tasks: [{
+				id: "6FACA1200000000F"
+				observe_type: 5
+				timer: 0L
+				to_observe: "rodentcolonies:cape_ground_squirrel"
+				type: "observation"
+			}]
+			title: "Капский суслик"
+			x: 2.8532d
+			y: -0.9271d
+		}
+		{
+			dependencies: ["6FACA12000000011"]
+			description: [
+				"Подойдут семена пшеницы, свёклы, тыквы или арбуза, морковь, картофель и ягоды."
+				"Для этого задания принеси 4 семени пшеницы."
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "6FACA12000000014"
+			rewards: [{
+				id: "6FACA12000000013"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "2 · Припасы"
+			tasks: [{
+				consume_items: false
+				id: "6FACA12000000012"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:seeds"
+					}
+				}
+				title: "Всё, что можно посадить"
+				type: "item"
+			}]
+			title: "Семена · Капский суслик"
+			x: 3.9944d
+			y: -1.2979d
+		}
+		{
+			dependencies: ["6FACA12000000014"]
+			description: [
+				"Корми семенами дикого суслика, пока он не станет вашим питомцем. Затем отметь приручение."
+				"ПКМ: переключение между охраной и следованием. Используй краситель для ошейника."
+			]
+			icon: "rodentcolonies:cape_ground_squirrel_spawn_egg"
+			id: "6FACA12000000018"
+			rewards: [
+				{
+					id: "6FACA12000000016"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FACA12000000017"
+					item: "minecraft:orange_dye"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "3 · Приручить"
+			tasks: [{
+				id: "6FACA12000000015"
+				title: "Приручил суслика"
+				type: "checkmark"
+			}]
+			title: "Приручить · Капский суслик"
+			x: 5.1357d
+			y: -1.6687d
+		}
+		{
+			dependencies: ["6FACA12000000004"]
+			description: [
+				"Снежные равнины, снежные склоны и луга; в Biomes O’ Plenty — тундра."
+				"Как и другие суслики, днём ищет корм, а ночью прячется в норе."
+				"Подойди и наведи прицел на суслика."
+			]
+			icon: "rodentcolonies:arctic_ground_squirrel_spawn_egg"
+			id: "6FACA1200000001B"
+			rewards: [{
+				id: "6FACA1200000001A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "1 · Найти"
+			tasks: [{
+				id: "6FACA12000000019"
+				observe_type: 5
+				timer: 0L
+				to_observe: "rodentcolonies:arctic_ground_squirrel"
+				type: "observation"
+			}]
+			title: "Арктический суслик"
+			x: 1.7634d
+			y: 2.4271d
+		}
+		{
+			dependencies: ["6FACA1200000001B"]
+			description: [
+				"Подойдут семена пшеницы, свёклы, тыквы или арбуза, морковь, картофель и ягоды."
+				"Для этого задания принеси 4 семени пшеницы."
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "6FACA1200000001E"
+			rewards: [{
+				id: "6FACA1200000001D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "2 · Припасы"
+			tasks: [{
+				consume_items: false
+				id: "6FACA1200000001C"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:seeds)"
+					}
+				}
+				title: "Всё, что можно посадить"
+				type: "item"
+			}]
+			title: "Семена · Арктический суслик"
+			x: 2.4687d
+			y: 3.3979d
+		}
+		{
+			dependencies: ["6FACA1200000001E"]
+			description: [
+				"Корми семенами дикого суслика, пока он не станет вашим питомцем. Затем отметь приручение."
+				"ПКМ: переключение между охраной и следованием. Используй краситель для ошейника."
+			]
+			icon: "rodentcolonies:arctic_ground_squirrel_spawn_egg"
+			id: "6FACA12000000022"
+			rewards: [
+				{
+					id: "6FACA12000000020"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FACA12000000021"
+					item: "minecraft:light_blue_dye"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "3 · Приручить"
+			tasks: [{
+				id: "6FACA1200000001F"
+				title: "Приручил суслика"
+				type: "checkmark"
+			}]
+			title: "Приручить · Арктический суслик"
+			x: 3.174d
+			y: 4.3687d
+		}
+		{
+			dependencies: ["6FACA12000000004"]
+			description: [
+				"Пустоши, ветреные холмы и ветреная саванна; в Biomes O’ Plenty — скалистые редколесья."
+				"Дежурный может дать отпор змее или хорьку, пока колония укрывается."
+				"Подойди и наведи прицел на суслика."
+			]
+			icon: "rodentcolonies:rock_ground_squirrel_spawn_egg"
+			id: "6FACA12000000025"
+			rewards: [{
+				id: "6FACA12000000024"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "1 · Найти"
+			tasks: [{
+				id: "6FACA12000000023"
+				observe_type: 5
+				timer: 0L
+				to_observe: "rodentcolonies:rock_ground_squirrel"
+				type: "observation"
+			}]
+			title: "Скалистый суслик"
+			x: -1.7634d
+			y: 2.4271d
+		}
+		{
+			dependencies: ["6FACA12000000025"]
+			description: [
+				"Подойдут семена пшеницы, свёклы, тыквы или арбуза, морковь, картофель и ягоды."
+				"Для этого задания принеси 4 семени пшеницы."
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "6FACA12000000028"
+			rewards: [{
+				id: "6FACA12000000027"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "2 · Припасы"
+			tasks: [{
+				consume_items: false
+				id: "6FACA12000000026"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:seeds)"
+					}
+				}
+				title: "Всё, что можно посадить"
+				type: "item"
+			}]
+			title: "Семена · Скалистый суслик"
+			x: -2.4687d
+			y: 3.3979d
+		}
+		{
+			dependencies: ["6FACA12000000028"]
+			description: [
+				"Корми семенами дикого суслика, пока он не станет вашим питомцем. Затем отметь приручение."
+				"ПКМ: переключение между охраной и следованием. Используй краситель для ошейника."
+			]
+			icon: "rodentcolonies:rock_ground_squirrel_spawn_egg"
+			id: "6FACA1200000002C"
+			rewards: [
+				{
+					id: "6FACA1200000002A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FACA1200000002B"
+					item: "minecraft:gray_dye"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "3 · Приручить"
+			tasks: [{
+				id: "6FACA12000000029"
+				title: "Приручил суслика"
+				type: "checkmark"
+			}]
+			title: "Приручить · Скалистый суслик"
+			x: -3.174d
+			y: 4.3687d
+		}
+		{
+			dependencies: ["6FACA12000000004"]
+			description: [
+				"Тайга, рощи, луга и ветреные холмы; в Biomes O’ Plenty — хвойный лес."
+				"Сытые суслики уносят найденную пищу и делают запасы у нор."
+				"Подойди и наведи прицел на суслика."
+			]
+			icon: "rodentcolonies:golden_mantled_ground_squirrel_spawn_egg"
+			id: "6FACA1200000002F"
+			rewards: [{
+				id: "6FACA1200000002E"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "1 · Найти"
+			tasks: [{
+				id: "6FACA1200000002D"
+				observe_type: 5
+				timer: 0L
+				to_observe: "rodentcolonies:golden_mantled_ground_squirrel"
+				type: "observation"
+			}]
+			title: "Золотистый суслик"
+			x: -2.8532d
+			y: -0.9271d
+		}
+		{
+			dependencies: ["6FACA1200000002F"]
+			description: [
+				"Подойдут семена пшеницы, свёклы, тыквы или арбуза, морковь, картофель и ягоды."
+				"Для этого задания принеси 4 семени пшеницы."
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "6FACA12000000032"
+			rewards: [{
+				id: "6FACA12000000031"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "2 · Припасы"
+			tasks: [{
+				consume_items: false
+				id: "6FACA12000000030"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:seeds)"
+					}
+				}
+				title: "Всё, что можно посадить"
+				type: "item"
+			}]
+			title: "Семена · Золотистый суслик"
+			x: -3.9944d
+			y: -1.2979d
+		}
+		{
+			dependencies: ["6FACA12000000032"]
+			description: [
+				"Корми семенами дикого суслика, пока он не станет вашим питомцем. Затем отметь приручение."
+				"ПКМ: переключение между охраной и следованием. Используй краситель для ошейника."
+			]
+			icon: "rodentcolonies:golden_mantled_ground_squirrel_spawn_egg"
+			id: "6FACA12000000036"
+			rewards: [
+				{
+					id: "6FACA12000000034"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FACA12000000035"
+					item: "minecraft:yellow_dye"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "3 · Приручить"
+			tasks: [{
+				id: "6FACA12000000033"
+				title: "Приручил суслика"
+				type: "checkmark"
+			}]
+			title: "Приручить · Золотистый суслик"
+			x: -5.1357d
+			y: -1.6687d
+		}
+		{
+			dependencies: [
+				"6FACA1200000000E"
+				"6FACA12000000018"
+				"6FACA12000000022"
+				"6FACA1200000002C"
+				"6FACA12000000036"
+			]
+			description: [
+				"Ты познакомился со всеми пятью видами сусликов."
+				"Поставь домик рядом с безопасным местом: питомец сможет отдыхать и хранить там припасы."
+			]
+			hide_dependency_lines: true
+			icon: "rodentcolonies:squirrel_house"
+			id: "6FACA1200000003B"
+			rewards: [
+				{
+					id: "6FACA12000000038"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6FACA12000000039"
+					item: "rodentcolonies:squirrel_house"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6FACA1200000003A"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6FACA12000000037"
+				title: "Подготовить домик"
+				type: "checkmark"
+			}]
+			title: "&6&lДруг колонии"
+			x: 0.0d
+			y: 6.5d
+		}
+	]
+	title: "&6&lКолонии сусликов"
+}

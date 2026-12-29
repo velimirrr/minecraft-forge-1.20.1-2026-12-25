@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stone_sword",
+    "minecraft:stone_axe",
+    "jaams_weaponry:stone_battle_axe",
+    "jaams_weaponry:stone_broadsword",
+    "jaams_weaponry:stone_buster_sword",
+    "jaams_weaponry:stone_butterfly_sword",
+    "jaams_weaponry:stone_claw",
+    "jaams_weaponry:stone_cleaver",
+    "jaams_weaponry:stone_dagger",
+    "jaams_weaponry:stone_greathammer",
+    "jaams_weaponry:stone_greatsword",
+    "jaams_weaponry:stone_hammer",
+    "jaams_weaponry:stone_hook_sword",
+    "jaams_weaponry:stone_kama",
+    "jaams_weaponry:stone_katana",
+    "jaams_weaponry:stone_katar",
+    "jaams_weaponry:stone_knuckle",
+    "jaams_weaponry:stone_longsword",
+    "jaams_weaponry:stone_machete",
+    "jaams_weaponry:stone_ring",
+    "jaams_weaponry:stone_saw_cleaver",
+    "jaams_weaponry:stone_scythe",
+    "jaams_weaponry:stone_sickle",
+    "jaams_weaponry:stone_slingshot",
+    "jaams_weaponry:stone_spear",
+    "jaams_weaponry:stone_twinblade",
+    "jaams_weaponry:stone_zweihander"
+  ]
+}

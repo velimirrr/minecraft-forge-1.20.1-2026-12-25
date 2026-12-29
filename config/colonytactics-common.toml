@@ -1,0 +1,49 @@
+
+[forestry]
+	enabled = true
+	#Lumberjack actions are evaluated every 20 ticks. Minimum time between axe chops.
+	#Range: 20 ~ 200
+	chopTicks = 20
+	#Additional globally forbidden original log block IDs. Per-hut species selection remains in MineColonies' saplings list.
+	blockedLogs = []
+
+[melee]
+	enabled = true
+
+[tacz]
+	enabled = true
+	#Also control the installed Immersive Engineering revolver adapter, using its player firing cooldown.
+	immersiveEngineeringRevolvers = true
+	#Choose AUTO if this gun's pack supports it. Otherwise keep its selected mode.
+	preferAutomatic = true
+	#Range: 4.0 ~ 32.0
+	keepDistance = 14.0
+	#Legacy path option; backpedalSpeed and sprintSpeed now control actual tactical movement.
+	#Range: 0.5 ~ 2.0
+	retreatPathSpeed = 1.35
+	#Horizontal blocks per tick; 0.065 matches a crouching vanilla player on ordinary ground.
+	#Range: 0.02 ~ 0.15
+	backpedalSpeed = 0.065
+	#Horizontal blocks per tick for approaching, escaping and seeking cover.
+	#Range: 0.15 ~ 0.5
+	sprintSpeed = 0.28
+	#Range: 2.0 ~ 10.0
+	panicDistance = 5.0
+	#Maximum reachable cover search radius for reloading, in blocks.
+	#Range: 4 ~ 32
+	reloadCoverRadius = 16
+	#Target acquisition radius, limited further by native guard orders. TACZ firing distance comes from its projectile data.
+	#Range: 16 ~ 256
+	targetSearchRange = 96
+	#Additional multiplier on TACZ's native spread while a citizen is moving.
+	#Range: 1.0 ~ 4.0
+	movingSpreadMultiplier = 1.65
+	#Entity IDs that armed guards must ignore.
+	ignoredTargets = ["born_in_chaos_v1:spiritof_chaos"]
+	#Fast enemies at this horizontal speed (blocks/tick) are engaged without futile kiting.
+	#Range: 0.1 ~ 1.0
+	fastEnemySpeed = 0.32
+	#Fallback range for the IE adapter; TACZ uses its own projectile lifetime, speed and friction.
+	#Range: 8.0 ~ 128.0
+	maxEngagementRange = 32.0
+

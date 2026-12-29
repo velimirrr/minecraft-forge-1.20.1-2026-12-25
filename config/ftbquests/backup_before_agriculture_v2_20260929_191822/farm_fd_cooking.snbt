@@ -1,0 +1,269 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_fd_cooking"
+	group: ""
+	icon: "farmersdelight:cooking_pot"
+	id: "68B0A5F7AD2DC441"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Построй устойчивую ферму и используй урожай с умом."
+				"Начни с простых культур, затем расширяй хозяйство."
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "43EB045806E832F4"
+			rewards: [{
+				id: "0200DC88379DB443"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "068897F8803EAD5C"
+				title: "Открыть главу"
+				type: "checkmark"
+			}]
+			title: "С чего начать"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Собери доску и нож."]
+			id: "7D1D881BBF94EAA5"
+			rewards: [
+				{
+					id: "4C88D3712F25E0E3"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "78294C7B1DDD0C94"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "30BECCAE49CCD951"
+					item: "farmersdelight:cutting_board"
+					title: "Разделочная доска"
+					type: "item"
+				}
+				{
+					id: "214160551D312D84"
+					item: {
+						Count: 1
+						id: "farmersdelight:flint_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Кремнёвый нож"
+					type: "item"
+				}
+			]
+			title: "Кухонный набор"
+			x: 0.0d
+			y: -1.55d
+		}
+		{
+			description: ["Скрафти кастрюлю и поставь источник жара."]
+			id: "0805624ABBE3DB6C"
+			rewards: [
+				{
+					id: "71D16359C6738C41"
+					type: "xp"
+					xp: 6
+				}
+				{
+					count: 2
+					id: "75B5DFE6CC5594EA"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3EC1B5067845F245"
+				item: "farmersdelight:cooking_pot"
+				title: "Кастрюля"
+				type: "item"
+			}]
+			title: "Кастрюля"
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			description: ["Приготовь сытный суп."]
+			id: "0CDF0AAC77B65299"
+			rewards: [
+				{
+					id: "267A1DE073ADBC3A"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 2
+					id: "355241A56A67006C"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6AD471D372AF6D0E"
+				item: "farmersdelight:beef_stew"
+				title: "Говяжье рагу"
+				type: "item"
+			}]
+			title: "Суп"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Приготовь блюдо из урожая."]
+			id: "574735AF6AF9B609"
+			rewards: [
+				{
+					id: "739BC6343C612DE7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "06F9528FA42D5689"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "015358DDBDFDFC49"
+				item: "farmersdelight:vegetable_soup"
+				title: "Овощной суп"
+				type: "item"
+			}]
+			title: "Обед с овощами"
+			x: 1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Приготовь блюдо из риса."]
+			id: "0B79E2AC8877F0E5"
+			rewards: [
+				{
+					id: "5319DD94FDB13A01"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 2
+					id: "51AF917CC8EB674C"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "32B71C4E5A6FC7C2"
+				item: "farmersdelight:fried_rice"
+				title: "Жареный рис"
+				type: "item"
+			}]
+			title: "Рисовые блюда"
+			x: 0.0d
+			y: 1.55d
+		}
+		{
+			description: ["Сделай тесто из пшеницы."]
+			id: "24143538D0E7358F"
+			rewards: [
+				{
+					id: "5A084450BCA4D8F0"
+					type: "xp"
+					xp: 14
+				}
+				{
+					count: 2
+					id: "756E85CFE407286C"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "4D688B476D296076"
+				item: "farmersdelight:wheat_dough"
+				title: "Пшеничное тесто"
+				type: "item"
+			}]
+			title: "Хлеб и тесто"
+			x: -1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Используй сковороду для простого блюда."]
+			id: "4B7676A92C1E5D67"
+			rewards: [
+				{
+					id: "1E575D6ED1DF3C37"
+					type: "xp"
+					xp: 16
+				}
+				{
+					id: "1FE9CB77D1AF4F05"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "474A89423D6D9F33"
+				item: {
+					Count: 1
+					id: "farmersdelight:skillet"
+					tag: {
+						Damage: 0
+					}
+				}
+				title: "Сковорода"
+				type: "item"
+			}]
+			title: "Жарка на сковороде"
+			x: -1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Приготовь блюдо посложнее."]
+			id: "388A72154E1E0E73"
+			rewards: [
+				{
+					id: "7CEEF824E5D9A234"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 2
+					id: "148304E2DC05EBC2"
+					item: "minecraft:cooked_chicken"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "568EE43BB72789D0"
+				item: "farmersdelight:roast_chicken"
+				title: "Жареная курица"
+				type: "item"
+			}]
+			title: "Пир для фермы"
+			x: -1.1d
+			y: -1.1d
+		}
+	]
+	title: "Готовка Farmers Delight"
+}

@@ -1,0 +1,261 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_neapolitan"
+	group: "0912297E69851A74"
+	icon: "neapolitan:strawberries"
+	id: "4E268DA3A728FF07"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["У Neapolitan есть несколько самостоятельных культур: клубника, бананы, мята и бобы адзуки. Разведи каждую отдельно."]
+			icon: "neapolitan:strawberries"
+			id: "03EE255CD0757A8F"
+			rewards: [
+				{
+					id: "38E707893D0DDE74"
+					type: "xp"
+					xp: 4
+				}
+				{
+					count: 2
+					id: "00ABB662C8D1E7F1"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4F6461544C9B4402"
+				title: "Осмотреть растения Neapolitan"
+				type: "checkmark"
+			}]
+			title: "&d&lСладкая ферма&r"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03EE255CD0757A8F"]
+			description: ["Клубнику можно размножить косточками: один плод превращается в семена. Собирай спелые ягоды и расширяй ряд кустов."]
+			icon: "neapolitan:strawberries"
+			id: "1243ADA59C20E67C"
+			rewards: [
+				{
+					id: "0F4A4927AD29FB87"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 3
+					id: "65979E4C84F88D53"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 12L
+					id: "7BAAEAEB65017B83"
+					item: "neapolitan:strawberries"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4D32369A7720DE2E"
+					item: "neapolitan:strawberry_pips"
+					type: "item"
+				}
+			]
+			title: "&d&lКлубника&r"
+			x: -1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1243ADA59C20E67C"]
+			description: ["Это редкий вариант клубники. Сохрани первые белые ягоды для коллекции и сладких рецептов."]
+			icon: "neapolitan:white_strawberries"
+			id: "5EA4739CB37FBD4F"
+			rewards: [
+				{
+					id: "05BC1C01F9694A1F"
+					type: "xp"
+					xp: 17
+				}
+				{
+					count: 4
+					id: "63C097D07FBA828F"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "3F65EAFDEEF66447"
+				item: "neapolitan:white_strawberries"
+				type: "item"
+			}]
+			title: "&d&lБелая клубника&r"
+			x: -2.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03EE255CD0757A8F"]
+			description: ["Ищи банановые растения в тёплых краях. Собирай плоды и оставляй часть посадочного материала для своей плантации."]
+			icon: "neapolitan:banana"
+			id: "001501E8EDF083B4"
+			rewards: [
+				{
+					id: "7DADD84959EEB4CA"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 3
+					id: "395C2F63A13F280B"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "75991C6AF0CB2151"
+				item: "neapolitan:banana"
+				type: "item"
+			}]
+			title: "&d&lБананы&r"
+			x: 1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03EE255CD0757A8F"]
+			description: ["Собери листья мяты и сделай из них ростки для посадки. Мята нужна для десертов и напитков."]
+			icon: "neapolitan:mint_leaves"
+			id: "0623A04DF833E6E2"
+			rewards: [
+				{
+					id: "7575FB11F1ABBC93"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 3
+					id: "57DD0AE303E7B105"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 10L
+					id: "0048BD59A0F32971"
+					item: "neapolitan:mint_leaves"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5002ABD68FC075EC"
+					item: "neapolitan:mint_sprout"
+					type: "item"
+				}
+			]
+			title: "&d&lМята&r"
+			x: 0.0d
+			y: -1.18d
+		}
+		{
+			dependencies: ["03EE255CD0757A8F"]
+			description: ["Адзуки растут на своей почве. Собирай бобы для еды и оставляй часть посевного материала."]
+			icon: "neapolitan:adzuki_beans"
+			id: "598FEB50B3C828ED"
+			rewards: [
+				{
+					id: "6F31E7B5831F59E0"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "2F7CA0EA0996AC96"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "1B08613C778CAA55"
+				item: "neapolitan:adzuki_beans"
+				type: "item"
+			}]
+			title: "&d&lБобы адзуки&r"
+			x: 0.0d
+			y: 1.18d
+		}
+		{
+			dependencies: ["598FEB50B3C828ED"]
+			description: ["Три боба адзуки и ферментированный паучий глаз дают волшебные бобы. Попробуй вырастить бобовый стебель."]
+			icon: "neapolitan:magic_beans"
+			id: "518DB051006264B2"
+			rewards: [
+				{
+					id: "24846BBDAAC7C839"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 8
+					id: "67DBF180FE4A9218"
+					item: "minecraft:ladder"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 3L
+				id: "75EBC789F4833494"
+				item: "neapolitan:magic_beans"
+				type: "item"
+			}]
+			title: "&d&lВолшебные бобы&r"
+			x: 0.0d
+			y: 2.36d
+		}
+		{
+			dependencies: [
+				"1243ADA59C20E67C"
+				"001501E8EDF083B4"
+			]
+			description: ["Соедини свежую клубнику и бананы в смузи. Это простой способ увидеть, как культуры работают вместе."]
+			icon: "neapolitan:strawberry_banana_smoothie"
+			id: "7101FA178B5CFC88"
+			rewards: [
+				{
+					id: "13184F5F7E0F5DBC"
+					type: "xp"
+					xp: 18
+				}
+				{
+					id: "3A739C9225360B8E"
+					table_id: 6910502863123095725L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "016445A7F1050906"
+				item: "neapolitan:strawberry_banana_smoothie"
+				type: "item"
+			}]
+			title: "&d&lУрожай на десерт&r"
+			x: 2.36d
+			y: 0.0d
+		}
+	]
+	title: "&d&lКультуры Neapolitan&r"
+}

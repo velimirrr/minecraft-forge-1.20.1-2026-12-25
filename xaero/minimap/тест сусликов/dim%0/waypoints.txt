@@ -1,0 +1,14 @@
+sets:gui.xaero_default:Geotagged Screenshots
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:2026-09-27_08.10.28:S:111:128:72:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.12.21:S:109:128:72:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.12.22:S:109:128:72:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.12.23:S:109:128:72:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.13.48:S:131:124:107:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.13.58:S:134:124:104:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.14.00:S:134:124:104:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.15.59:S:132:133:31:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.16.00:S:132:133:31:20:false:0:Geotagged Screenshots:false:0:0:false
+waypoint:2026-09-27_08.18.13:S:136:133:19:20:false:0:Geotagged Screenshots:false:0:0:false

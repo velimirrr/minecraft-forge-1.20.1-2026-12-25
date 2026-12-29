@@ -1,0 +1,439 @@
+{
+  "general": {
+    "generateOverrideConfigs": {
+      "value": false,
+      "comment": "If true, then crafting and damage override config files, as well as language template files, will be dumped into the config folder at boot.  WARNING: this will overwrite your existing override config files!  Language files must be put into packs to function and will NOT overwrite anything."
+    },
+    "opSignEditingOnly": {
+      "value": false,
+      "comment": "If true, only OPs will be able to edit signs on servers.  Does not affect client worlds."
+    },
+    "opPickupVehiclesOnly": {
+      "value": false,
+      "comment": "If true, only OPs will be able to pick up vehicles with wrenches.  Does not affect client worlds."
+    },
+    "creativePickupVehiclesOnly": {
+      "value": false,
+      "comment": "If true, vehicles can only be picked up in creative mode."
+    },
+    "preventBlockBreakingWhileRiding": {
+      "value": false,
+      "comment": "If true, players seated in vehicles or mounted parts cannot break blocks by hand or with held tools."
+    },
+    "keyRequiredToStartVehicles": {
+      "value": false,
+      "comment": "If true, vehicles can only be started if the player has the key in their hand."
+    },
+    "noclipVehicles": {
+      "value": false,
+      "comment": "If true, vehicles will not be able to collide with blocks.  This also prevents them from moving if they do not have wheels on them, as otherwise they would phase through the ground into the void."
+    },
+    "chunkloadVehicles": {
+      "value": true,
+      "comment": "If true, vehicles will be chunkloaded when on roads/tracks.  This allows them to travel into unloaded chunks."
+    },
+    "doLegacyLightCompats": {
+      "value": true,
+      "comment": "If true, legacy compatibility code will be performed on all models to make their lights work with newer versions.  This code will significantly slow down boot times due to needing to parse all models on boot, however, packs may not have functional lights without it.  Choose wisely if you want speed or features."
+    },
+    "useHSV": {
+      "value": false,
+      "comment": "If enabled, the MTS dev mode will export color values as HSV instead of hex."
+    },
+    "allPlanesWithNav": {
+      "value": false,
+      "comment": "If true, all planes will have the ability to use beacons for navigation.  This is false to allow pack authors to define new/old planes that have this capability, but can be turned on if you don't care about realism."
+    },
+    "giveManualsOnJoin": {
+      "value": true,
+      "comment": "If true, then whenever a new player joins a world, they will be given a copy of the mod manuals, including a part scanner."
+    },
+    "performModCompatFunctions": {
+      "value": true,
+      "comment": "If true, mod compatibility functions will be executed.  Should be true unless you're configuring a modpack and know and have addressed the various incompatibilities."
+    },
+    "forceRenderLastSolid": {
+      "value": false,
+      "comment": "If enabled, MTS will do rendering on the world-last Forge event.  This is not normally something you want, but can be used if some mods make things invisible.  Replaymod being one such example."
+    },
+    "devMode": {
+      "value": false,
+      "comment": "If enabled, MTS will allow access to the dev mode GUI while sitting in vehicles.  The GUI allows editing JSONs in-game without the need to restart."
+    },
+    "roadMaxLength": {
+      "value": 32,
+      "comment": "How long a single segment of road can be, in blocks.  While you can have longer segements, be aware they have more collision boxes and will generate more lag when broken or interacted with, and may not render if outside the chunk they are in.  Must be a whole number."
+    },
+    "aircraftSpeedFactor": {
+      "value": 0.35,
+      "comment": "Factor to apply to aircraft movement.  1 is the realistic value, but this makes vehicles move too fast for Minecraft. Adjust with caution."
+    },
+    "carSpeedFactor": {
+      "value": 0.35,
+      "comment": "Factor to apply to car movement.  1 is the realistic value, but this makes vehicles move too fast for Minecraft. Adjust with caution."
+    },
+    "fuelUsageFactor": {
+      "value": 1.0,
+      "comment": "Factor times which engines use fuel.  Change this if you think engines use fuel too fast or slow.  Setting it to 0 will disable fuel and allow engines to run without it."
+    },
+    "engineHoursFactor": {
+      "value": 1.0,
+      "comment": "Factor times which engines hours accumulate.  Change this if you want to adjust how fast engines wear out."
+    },
+    "climbSpeed": {
+      "value": 0.125,
+      "comment": "How far a vehicle will 'climb' blocks every tick when the wheels go into the ground.  Higher values make vehicles climb blocks quicker at the cost of smooth movement."
+    },
+    "gravityFactor": {
+      "value": 1.0,
+      "comment": "Factor for gravitational forces applied to vehicles.  Can be adjusted if you think cars are too 'floaty'.  Does not affect aircraft."
+    },
+    "maxFlightHeight": {
+      "value": 0.0,
+      "comment": "How high planes can fly.  Setting this to 0 (default) will allow planes to fly as high as their natural physics allows.  Useful if you want to cap vertical height for some reason."
+    },
+    "engineSpeedTempFactor": {
+      "value": 1.0,
+      "comment": "Factor for how RPM affects engine temp.  Higher values will make engines heat up quicker at higher RPMs."
+    },
+    "engineBiomeTempFactor": {
+      "value": 1.0,
+      "comment": "Factor for how biome temp affects engine temp.  Higher values will make engines heat up quicker in hotter biomes."
+    },
+    "rfToElectricityFactor": {
+      "value": 0.02,
+      "comment": "Factor for converting RF to internal electicity for vehicles.  Default value is 1/100, but can be adjusted."
+    },
+    "vehicleDeathDespawnTime": {
+      "value": 0.0,
+      "comment": "Time (in seconds) between when vehicles reach 0 health and they de-spawn.  Normally 0, which means they never de-spawn."
+    },
+    "seaLevel": {
+      "value": 63,
+      "comment": "The Y-Level that will be used to base altitude off of. Will also be factored in for engine performance calculations. Change only if you know what you're doing/ why this matters to engines/flying."
+    },
+    "defaultVehicleRepairMaterials": {
+      "value": [],
+      "comment": "List of items that can be used to repair vehicles by default, if no repair recipe is set in the vehicle's JSON."
+    },
+    "defaultPartRepairMaterials": {
+      "value": [],
+      "comment": "List of items that can be used to repair part by default, if no repair recipe is set in the part's JSON."
+    },
+    "engineDimensionBlacklist": {
+      "value": [],
+      "comment": "Dimensions where engines cannot start. Use namespaced IDs such as minecraft:overworld, or legacy dimension names."
+    },
+    "engineDimensionWhitelist": {
+      "value": [],
+      "comment": "Dimensions where engines can start. Use namespaced IDs such as minecraft:overworld, or legacy dimension names. A non-empty whitelist overrides the blacklist."
+    },
+    "packVehicleScales": {
+      "value": {
+        "mtsofficialpack": 1.0,
+        "mts": 1.0,
+        "samara": 1.0
+      },
+      "comment": "Scale of all vehicles for this pack.  You probably won't want to change this, but if you do want the vehicles to be smaller for some reason, you can."
+    },
+    "packSpeedFactors": {
+      "value": {
+        "mtsofficialpack": 1.0,
+        "mts": 1.0,
+        "samara": 1.0
+      },
+      "comment": "A mapping of pack-speciifc speed factors.  These values will only apply to the vehicles in the pack modified.  This allows for speeding up packs with slower vehicles, or slowing down packs with fast vehicles for a more even play experience.  Note that this applies on top of the global speed factor.  So if that is set to 0.30, and a pack is set to 0.5, then the total speed factor will be 0.15"
+    },
+    "itemWeights": {
+      "comment1": "The following section is used for calculating item weights.  Any item that contains the text bits will have its weight multiplied by the following factor.",
+      "comment2": "This mass factors into vehicle performance, with particular emphasis on vehicle payloads.  Some defaults are presented here, but you can add/remove to your liking.",
+      "comment3": "Note that the part of the name searched is the item's registry name, NOT the in-game display name.  This is similar to what is in the /give command.",
+      "weights": {
+        "gold": 4.0,
+        "diamond": 4.0,
+        "ore": 2.5,
+        "cardboard_package": 5.0,
+        "iron": 4.0,
+        "coal": 2.0,
+        "stone": 1.5
+      }
+    },
+    "joinedPlayers": {
+      "value": [
+        "f05c5e6b-c5a3-46e6-86c5-05f98981f985"
+      ],
+      "comment": "Listing of players that have joined this world.  Players will be given the manual on their first join."
+    }
+  },
+  "damage": {
+    "bulletBlockBreaking": {
+      "value": true,
+      "comment": "Whether or not bullets/bombs can break blocks when they hit them.  This will also disable explosive block breakage (though not explosions themselves) and prevent incendiary bullets from setting blocks on fire."
+    },
+    "bulletExplosions": {
+      "value": true,
+      "comment": "Whether or not bullets/bombs will blow up.  This does not disable block breakage, but it will pretty much nerf all block mass-destruction weapons."
+    },
+    "vehicleBlockBreaking": {
+      "value": true,
+      "comment": "Whether or not vehicles can break blocks when they run into them or blow up.  If false, vehicles will simply stop when they hit blocks."
+    },
+    "vehicleDestruction": {
+      "value": true,
+      "comment": "Whether or not vehicles can be destroyed by ramming into blocks at high speeds.  Set this to false if you don't like loosing vehicles to badly-placed walls."
+    },
+    "vehicleExplosions": {
+      "value": true,
+      "comment": "Whether or not vehicles explode when crashed or shot down.  If this is false, vehicles will simply poof when they crash."
+    },
+    "creativePlayerDamage": {
+      "value": false,
+      "comment": "If true, damage from vehicles and guns will be applied to creative players.  Not sure why you'd want this, but it's here."
+    },
+    "wheelBreakage": {
+      "value": true,
+      "comment": "Whether or not wheels can be broken (go flat)."
+    },
+    "wheelDamageIgnoreVelocity": {
+      "value": false,
+      "comment": "Whether or not velocity is ignored when calculating wheel damage."
+    },
+    "allowExternalDamage": {
+      "value": true,
+      "comment": "Whether or not non-IV things can damage vehicles, such as other mod's guns / tanks etc. Extends to any damage type, so it can be disabled if other mods weapons kill vehicles too quickly."
+    },
+    "propellerDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by a propeller."
+    },
+    "jetDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by a jet engine."
+    },
+    "wheelDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by wheels on vehicles."
+    },
+    "blockCrashDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage received by vehicles when they crash into blocks and use crash speed thresholds."
+    },
+    "crashDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage received by players when their vehicle explodes in a crash."
+    },
+    "bulletDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by bullets on vehicles."
+    },
+    "cameraShakeFactor": {
+      "value": 1.0,
+      "comment": "Factor applied to camera shake from nearby bullet explosions.  Set this to 0 to disable explosion camera shake."
+    },
+    "gunCameraShakeFactor": {
+      "value": 0.25,
+      "comment": "Factor applied to camera shake from nearby gunshots.  Set this to 0 to disable gunshot camera shake."
+    },
+    "wheelDamageMinimumVelocity": {
+      "value": 0.2,
+      "comment": "Minimum velocity (blocks/second) which vehicles must be going to damage entities with their wheels."
+    },
+    "packBulletDamageFactors": {
+      "value": {
+        "mtsofficialpack": 1.0,
+        "mts": 1.0,
+        "samara": 1.0
+      },
+      "comment": "A mapping of pack-speciifc bullet damage factors.  These values will apply to all bullets in a pack when they hit something, be it a vehicle or entity."
+    }
+  },
+  "fuel": {
+    "_comment": [
+      "The following section is used for fuel configs for engines.",
+      "Each entry here is a single fuel type / fuel category for engines.",
+      "",
+      "Example: Avgas is not a real fluid. It is a category. An engine can use the avgas category for fuel.",
+      "In the avgas category, there is lava and gasoline. This means an avgas-type engine can use lava and gasoline fluids.",
+      "",
+      "You can make engines take different types of fluids for their fuels by editing these values.",
+      "For example, you can add 'creosote' to 'avgas', and now any avgas engine can also use creosote oil for fuel.",
+      "",
+      "The number is the potency of the fuel.",
+      "Higher potency reduces consumption, but does not affect engine power.",
+      "This means a fluid with potency 2.0 lasts twice as long / the engine consumes only half its fuel rate for the same performance.",
+      "",
+      "If you want to add a fluid as fuel but do not know the correct name, run the game with the mods you want and check the 'lastLoadedFluids' list.",
+      "This contains all the fluids that were present during the last run of the game.",
+      "The first entry in the list is the registered fluid name, while the second entry will be the displayed name.",
+      "Only use the first name, as the second name changes based on game language settings!"
+    ],
+    "fuels": {
+      "diesel": {
+        "creosote": 0.7,
+        "fuel_oil": 0.75,
+        "diesel": 1.0,
+        "lava": 1.0,
+        "oil": 0.5,
+        "high_power_biodiesel": 1.1,
+        "naphtha": 0.75,
+        "kerosene": 0.9,
+        "diesel_sulfur": 0.85,
+        "refined_fuel": 1.05,
+        "biodiesel": 0.8
+      },
+      "furnace": {
+        "lava": 1.0
+      },
+      "brewing_stand": {
+        "lava": 1.0
+      },
+      "avgas": {
+        "lava": 1.0,
+        "gasoline": 1.0,
+        "kerosene": 0.95
+      },
+      "gasoline": {
+        "lava": 1.0,
+        "gasoline": 1.0,
+        "bioethanol": 0.85,
+        "ethanol": 0.85
+      }
+    },
+    "lastLoadedFluids": {
+      "seed_oil": "fluid.createaddition.seed_oil",
+      "nitropowder_fluid": "fluid_type.createimmersivetacz.nitropowder_fluid",
+      "raw_ore_meat": "fluid_type.industrialforegoing.raw_ore_meat",
+      "flowing_tritium": "block.mekanismgenerators.tritium",
+      "flowing_hydrofluoric_acid": "block.mekanism.hydrofluoric_acid",
+      "brine": "block.mekanism.brine",
+      "hydrogen": "fluid_type.ad_astra.hydrogen",
+      "flowing_hydrogen": "fluid_type.ad_astra.hydrogen",
+      "uranium_hexafluoride": "block.mekanism.uranium_hexafluoride",
+      "tea": "fluid.create.tea",
+      "ethanol_flowing": "fluid_type.immersiveengineering.ethanol",
+      "flowing_brine": "block.mekanism.brine",
+      "acetaldehyde": "fluid_type.immersiveengineering.acetaldehyde",
+      "meat_flowing": "fluid_type.industrialforegoing.meat",
+      "flowing_nutritional_paste": "block.mekanism.nutritional_paste",
+      "nutritional_paste": "block.mekanism.nutritional_paste",
+      "biodiesel": "fluid_type.immersiveengineering.biodiesel",
+      "tritium": "block.mekanismgenerators.tritium",
+      "biofuel": "fluid_type.industrialforegoing.biofuel",
+      "flowing_bioethanol": "fluid.createaddition.bioethanol",
+      "flowing_caviar": "fluid_type.delightful.caviar_type",
+      "poison_flowing": "block.evilcraft.poison",
+      "milk": "Milk",
+      "hydrofluoric_acid": "block.mekanism.hydrofluoric_acid",
+      "sewage_flowing": "fluid_type.industrialforegoing.sewage",
+      "flowing_tea": "fluid.create.tea",
+      "flowing_nitropowder_fluid": "fluid_type.createimmersivetacz.nitropowder_fluid",
+      "flowing_lava": "Lava",
+      "superheated_sodium": "block.mekanism.superheated_sodium",
+      "concrete_flowing": "fluid_type.immersiveengineering.concrete",
+      "aged_roe": "fluid_type.delightful.aged_roe_type",
+      "flowing_seed_oil": "fluid.createaddition.seed_oil",
+      "flowing_ethene": "block.mekanism.ethene",
+      "herbicide_flowing": "fluid_type.immersiveengineering.herbicide",
+      "flowing_long_prickly_pear_juice": "fluid_type.delightful.long_prickly_pear_juice_type",
+      "essence_flowing": "fluid_type.industrialforegoing.essence",
+      "chocolate": "fluid.create.chocolate",
+      "flowing_fuel": "fluid_type.ad_astra.fuel",
+      "flowing_prickly_pear_juice": "fluid_type.delightful.prickly_pear_juice_type",
+      "essence": "fluid_type.industrialforegoing.essence",
+      "flowing_cryo_fuel": "fluid_type.ad_astra.cryo_fuel",
+      "flowing_stream": "Water",
+      "ethanol": "fluid_type.immersiveengineering.ethanol",
+      "ethene": "block.mekanism.ethene",
+      "ether_gas_flowing": "fluid_type.industrialforegoing.ether_gas",
+      "stream": "Water",
+      "flowing_azalea_tea": "fluid_type.delightful.azalea_tea_type",
+      "bioethanol": "fluid.createaddition.bioethanol",
+      "flowing_superheated_sodium": "block.mekanism.superheated_sodium",
+      "biodiesel_flowing": "fluid_type.immersiveengineering.biodiesel",
+      "poison": "block.evilcraft.poison",
+      "latex_flowing": "fluid_type.industrialforegoing.latex",
+      "lavender_tea": "fluid_type.delightful.lavender_tea_type",
+      "flowing_oil": "fluid_type.ad_astra.oil",
+      "flowing_aged_roe": "fluid_type.delightful.aged_roe_type",
+      "flowing_sulfuric_acid": "block.mekanism.sulfuric_acid",
+      "phenolic_resin_flowing": "fluid_type.immersiveengineering.phenolic_resin",
+      "blood": "block.evilcraft.blood",
+      "pink_slime": "fluid_type.industrialforegoing.pink_slime",
+      "blood_flowing": "block.evilcraft.blood",
+      "redstone_acid_flowing": "fluid_type.immersiveengineering.redstone_acid",
+      "matcha_latte": "fluid_type.delightful.matcha_latte_type",
+      "fermented_ore_meat_flowing": "fluid_type.industrialforegoing.fermented_ore_meat",
+      "plantoil_flowing": "fluid_type.immersiveengineering.plantoil",
+      "sulfur_trioxide": "block.mekanism.sulfur_trioxide",
+      "flowing_gunpowder_fluid": "fluid_type.createimmersivetacz.gunpowder_fluid",
+      "flowing_lavender_tea": "fluid_type.delightful.lavender_tea_type",
+      "ether_gas": "fluid_type.industrialforegoing.ether_gas",
+      "long_prickly_pear_juice": "fluid_type.delightful.long_prickly_pear_juice_type",
+      "sewage": "fluid_type.industrialforegoing.sewage",
+      "uranium_oxide": "block.mekanism.uranium_oxide",
+      "flowing_chocolate": "fluid.create.chocolate",
+      "flowing_matcha_latte": "fluid_type.delightful.matcha_latte_type",
+      "hydrogen_chloride": "block.mekanism.hydrogen_chloride",
+      "acetaldehyde_flowing": "fluid_type.immersiveengineering.acetaldehyde",
+      "flowing_oxygen": "fluid_type.ad_astra.oxygen",
+      "fermented_ore_meat": "fluid_type.industrialforegoing.fermented_ore_meat",
+      "fuel": "fluid_type.ad_astra.fuel",
+      "flowing_eggnog": "fluid_type.delightful.eggnog_type",
+      "latex": "fluid_type.industrialforegoing.latex",
+      "pink_slime_flowing": "fluid_type.industrialforegoing.pink_slime",
+      "empty": "Air",
+      "lithium": "block.mekanism.lithium",
+      "flowing_lithium": "block.mekanism.lithium",
+      "cryo_fuel": "fluid_type.ad_astra.cryo_fuel",
+      "eggnog": "fluid_type.delightful.eggnog_type",
+      "deuterium": "block.mekanismgenerators.deuterium",
+      "flowing_sulfur_dioxide": "block.mekanism.sulfur_dioxide",
+      "oxygen": "fluid_type.ad_astra.oxygen",
+      "biofuel_flowing": "fluid_type.industrialforegoing.biofuel",
+      "water": "Water",
+      "fusion_fuel": "block.mekanismgenerators.fusion_fuel",
+      "flowing_uranium_oxide": "block.mekanism.uranium_oxide",
+      "sodium": "block.mekanism.sodium",
+      "flowing_water": "Water",
+      "flowing_hydrogen_chloride": "block.mekanism.hydrogen_chloride",
+      "sulfuric_acid": "block.mekanism.sulfuric_acid",
+      "flowing_uranium_hexafluoride": "block.mekanism.uranium_hexafluoride",
+      "redstone_acid": "fluid_type.immersiveengineering.redstone_acid",
+      "concrete": "fluid_type.immersiveengineering.concrete",
+      "flowing_potion": "Uncraftable Potion",
+      "flowing_honey": "fluid.create.honey",
+      "flowing_heavy_water": "block.mekanism.heavy_water",
+      "flowing_deuterium": "block.mekanismgenerators.deuterium",
+      "ender_nectar": "fluid_type.delightful.ender_nectar_type",
+      "flowing_fusion_fuel": "block.mekanismgenerators.fusion_fuel",
+      "flowing_steam": "block.mekanism.steam",
+      "creosote_flowing": "fluid_type.immersiveengineering.creosote",
+      "flowing_chlorine": "block.mekanism.chlorine",
+      "azalea_tea": "fluid_type.delightful.azalea_tea_type",
+      "lava": "Lava",
+      "oil": "fluid_type.ad_astra.oil",
+      "phenolic_resin": "fluid_type.immersiveengineering.phenolic_resin",
+      "honey": "fluid.create.honey",
+      "herbicide": "fluid_type.immersiveengineering.herbicide",
+      "raw_ore_meat_flowing": "fluid_type.industrialforegoing.raw_ore_meat",
+      "steam": "block.mekanism.steam",
+      "heavy_water": "block.mekanism.heavy_water",
+      "lumisene": "block.supplementaries.lumisene",
+      "prickly_pear_juice": "fluid_type.delightful.prickly_pear_juice_type",
+      "sludge_flowing": "fluid_type.industrialforegoing.sludge",
+      "flowing_sulfur_trioxide": "block.mekanism.sulfur_trioxide",
+      "creosote": "fluid_type.immersiveengineering.creosote",
+      "flowing_milk": "Milk",
+      "potion": "Uncraftable Potion",
+      "sludge": "fluid_type.industrialforegoing.sludge",
+      "flowing_ender_nectar": "fluid_type.delightful.ender_nectar_type",
+      "sulfur_dioxide": "block.mekanism.sulfur_dioxide",
+      "plantoil": "fluid_type.immersiveengineering.plantoil",
+      "chlorine": "block.mekanism.chlorine",
+      "flowing_sodium": "block.mekanism.sodium",
+      "meat": "fluid_type.industrialforegoing.meat",
+      "gunpowder_fluid": "fluid_type.createimmersivetacz.gunpowder_fluid",
+      "caviar": "fluid_type.delightful.caviar_type"
+    }
+  }
+}

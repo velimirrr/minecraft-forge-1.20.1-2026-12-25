@@ -1,0 +1,1957 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "pets_alexsmobs"
+	group: "6EACA12000000001"
+	icon: "alexsmobs:animal_dictionary"
+	id: "6EACA12000000004"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Найди питомца, подготовь нужные припасы и приручи его."
+				"Места обитания указаны в описаниях существ."
+			]
+			icon: "alexsmobs:animal_dictionary"
+			id: "6DACA120000001DF"
+			rewards: [{
+				count: 4
+				id: "6DACA120000001DE"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "6DACA120000001E0"
+				title: "Открыть раздел"
+				type: "checkmark"
+			}]
+			title: "&d&lAlex’s Mobs"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Лес, Тайга, Вишнёвая роща."
+				"Гризли защищает тебя и может возить верхом. Угощай его мёдом или сырым лососем для лечения."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_grizzly_bear"
+			id: "6DACA120000001EB"
+			rewards: [{
+				id: "6DACA120000001EA"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000001EC"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:grizzly_bear"
+				type: "observation"
+			}]
+			title: "Гризли"
+			x: 1.0633d
+			y: -6.3719d
+		}
+		{
+			dependencies: ["6DACA120000001EB"]
+			description: ["Срежь соты ножницами с полного улья; костёр под ним успокоит пчёл. Сырого лосося вылови или добудь в реке: сначала нужны соты, затем рыба."]
+			icon: "minecraft:honeycomb"
+			id: "6DACA120000001EE"
+			rewards: [{
+				id: "6DACA120000001ED"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "6DACA120000001EF"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "6DACA120000001F0"
+					item: "minecraft:salmon"
+					type: "item"
+				}
+			]
+			title: "Подготовка"
+			x: 1.2608d
+			y: -7.5555d
+		}
+		{
+			dependencies: ["6DACA120000001EE"]
+			description: ["Выброси соты и дай медведю их съесть. Когда морда пожелтеет, осторожно подойди и предложи сырого лосося."]
+			icon: "alexsmobs:spawn_egg_grizzly_bear"
+			id: "6DACA120000001F3"
+			rewards: [
+				{
+					id: "6DACA120000001F1"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "6DACA120000001F2"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA1210000002B"
+					item: "farmersdelight:salmon_roll"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000002C"
+					table_id: 9127847703584178179L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/grizzly_bear"
+				criterion: ""
+				id: "6DACA120000001F4"
+				title: "Приручить: Гризли"
+				type: "advancement"
+			}]
+			title: "Гризли: приручение"
+			x: 1.4583d
+			y: -8.7392d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Джунгли, Редкие джунгли, Мангровое болото."
+				"Капуцин бросает камни во врагов и сидит на плече. Древний дротик из храма джунглей усиливает атаку, а яйца восстанавливают здоровье."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_capuchin_monkey"
+			id: "6DACA120000001FF"
+			rewards: [{
+				id: "6DACA120000001FE"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000200"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:capuchin_monkey"
+				type: "observation"
+			}]
+			title: "Капуцин"
+			x: 3.0746d
+			y: -5.6814d
+		}
+		{
+			dependencies: ["6DACA120000001FF"]
+			description: ["Бананы иногда выпадают из листвы джунглей. Разрушай листву и собери запас плодов."]
+			icon: "alexsmobs:banana"
+			id: "6DACA12000000202"
+			rewards: [{
+				id: "6DACA12000000201"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000203"
+				item: "alexsmobs:banana"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 3.6458d
+			y: -6.7368d
+		}
+		{
+			dependencies: ["6DACA12000000202"]
+			description: ["Предлагай капуцину бананы через ПКМ до приручения."]
+			icon: "alexsmobs:spawn_egg_capuchin_monkey"
+			id: "6DACA12000000206"
+			rewards: [
+				{
+					id: "6DACA12000000204"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6DACA12000000205"
+					item: {
+						Count: 1
+						id: "jaams_weaponry:stone_slingshot"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA1210000002D"
+					item: "minecraft:egg"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000002E"
+					table_id: 9127847707879145473L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/capuchin_monkey"
+				criterion: ""
+				id: "6DACA12000000207"
+				title: "Приручить: Капуцин"
+				type: "advancement"
+			}]
+			title: "Капуцин: приручение"
+			x: 4.2169d
+			y: -7.7921d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Джунгли, Редкие джунгли."
+				"Горилла становится сильным защитником после дружбы за бананы. Взаимодействием переключай команды: сидеть или свободно бродить."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_gorilla"
+			id: "6DACA1200000020F"
+			rewards: [{
+				id: "6DACA1200000020E"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000210"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:gorilla"
+				type: "observation"
+			}]
+			title: "Горилла"
+			x: 4.7528d
+			y: -4.3752d
+		}
+		{
+			dependencies: ["6DACA1200000020F"]
+			description: ["Бананы иногда выпадают из листвы джунглей. Разрушай листву и собери запас плодов."]
+			icon: "alexsmobs:banana"
+			id: "6DACA12000000212"
+			rewards: [{
+				id: "6DACA12000000211"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000213"
+				item: "alexsmobs:banana"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 5.6356d
+			y: -5.188d
+		}
+		{
+			dependencies: ["6DACA12000000212"]
+			description: ["Угощай гориллу бананами через ПКМ. Когда она начнёт принимать команды, дружба состоялась."]
+			icon: "alexsmobs:spawn_egg_gorilla"
+			id: "6DACA12000000216"
+			rewards: [
+				{
+					id: "6DACA12000000214"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 8
+					id: "6DACA12000000215"
+					item: "alexsmobs:banana"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA1210000002F"
+					item: "farmersdelight:fruit_salad"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000030"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/gorilla"
+				criterion: ""
+				id: "6DACA12000000217"
+				title: "Приручить: Горилла"
+				type: "advancement"
+			}]
+			title: "Горилла: приручение"
+			x: 6.5185d
+			y: -6.0007d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Равнины, Лес, Тайга."
+				"Ворона раскладывает вещи в сундуки с рамками-образцами. Переключи её на сбор; усади на тюк сена для лечения и выбора места сбора."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_crow"
+			id: "6DACA12000000222"
+			rewards: [{
+				id: "6DACA12000000221"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000223"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:crow"
+				type: "observation"
+			}]
+			title: "Ворона"
+			x: 5.9159d
+			y: -2.595d
+		}
+		{
+			dependencies: ["6DACA12000000222"]
+			description: ["Положи тыкву в сетку крафта для получения семян. При приручении вороны их выбрасывают на землю."]
+			icon: "minecraft:pumpkin_seeds"
+			id: "6DACA12000000225"
+			rewards: [{
+				id: "6DACA12000000224"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6DACA12000000226"
+				item: "minecraft:pumpkin_seeds"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 7.0148d
+			y: -3.077d
+		}
+		{
+			dependencies: ["6DACA12000000225"]
+			description: ["Выбрасывай семена тыквы на землю рядом с вороной и давай ей их съесть до приручения."]
+			icon: "alexsmobs:spawn_egg_crow"
+			id: "6DACA12000000229"
+			rewards: [
+				{
+					id: "6DACA12000000227"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6DACA12000000228"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000031"
+					item: "minecraft:item_frame"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EACA12100000032"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/crow"
+				criterion: ""
+				id: "6DACA1200000022A"
+				title: "Приручить: Ворона"
+				type: "advancement"
+			}]
+			title: "Ворона: приручение"
+			x: 8.1138d
+			y: -3.559d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Саванна, Плато саванны."
+				"Слон возит тебя и большой сундук. Дай сундук и ковёр; дикий взрослый слон с бивнями не приручается."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_elephant"
+			id: "6DACA12000000232"
+			rewards: [{
+				id: "6DACA12000000231"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000233"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:elephant"
+				type: "observation"
+			}]
+			title: "Слон"
+			x: 6.4379d
+			y: -0.5335d
+		}
+		{
+			dependencies: ["6DACA12000000232"]
+			description: ["Цветы акации иногда выпадают из её листвы в саванне. Собери запас для слона."]
+			icon: "alexsmobs:acacia_blossom"
+			id: "6DACA12000000235"
+			rewards: [{
+				id: "6DACA12000000234"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000236"
+				item: "alexsmobs:acacia_blossom"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 7.6338d
+			y: -0.6326d
+		}
+		{
+			dependencies: ["6DACA12000000235"]
+			description: ["Предлагай цветы акации детёнышу или взрослому слону без бивней до приручения."]
+			icon: "alexsmobs:spawn_egg_elephant"
+			id: "6DACA12000000239"
+			rewards: [
+				{
+					id: "6DACA12000000237"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 2
+					id: "6DACA12000000238"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6EACA12100000033"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000034"
+					item: "minecraft:white_carpet"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/elephant"
+				criterion: ""
+				id: "6DACA1200000023A"
+				title: "Приручить: Слон"
+				type: "advancement"
+			}]
+			title: "Слон: приручение"
+			x: 8.8297d
+			y: -0.7317d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Равнины, Лес, Тайга."
+				"Енот сопровождает тебя и моет еду у воды. Дай ковёр как бандану, а хлеб используй для разведения."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_raccoon"
+			id: "6DACA12000000245"
+			rewards: [{
+				id: "6DACA12000000244"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000246"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:raccoon"
+				type: "observation"
+			}]
+			title: "Енот"
+			x: 6.2623d
+			y: 1.5858d
+		}
+		{
+			dependencies: ["6DACA12000000245"]
+			description: ["Куры периодически несут яйца. Для енота выброси яйцо рядом с водой."]
+			icon: "minecraft:egg"
+			id: "6DACA12000000248"
+			rewards: [{
+				id: "6DACA12000000247"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000249"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 7.4256d
+			y: 1.8804d
+		}
+		{
+			dependencies: ["6DACA12000000248"]
+			description: ["Выброси яйцо рядом с енотом и водой. Он должен вымыть и съесть его; при необходимости повтори."]
+			icon: "alexsmobs:spawn_egg_raccoon"
+			id: "6DACA1200000024C"
+			rewards: [
+				{
+					id: "6DACA1200000024A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "6DACA1200000024B"
+					item: "minecraft:barrel"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6EACA12100000035"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000036"
+					item: "minecraft:red_carpet"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/raccoon"
+				criterion: ""
+				id: "6DACA1200000024D"
+				title: "Приручить: Енот"
+				type: "advancement"
+			}]
+			title: "Енот: приручение"
+			x: 8.5889d
+			y: 2.175d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Саванна, Пустоши."
+				"Кенгуру хранит вещи в сумке и использует оружие и броню из неё. ПКМ с приседом открывает сумку; растительная еда лечит питомца."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_kangaroo"
+			id: "6DACA12000000255"
+			rewards: [{
+				id: "6DACA12000000254"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000256"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:kangaroo"
+				type: "observation"
+			}]
+			title: "Кенгуру"
+			x: 5.4081d
+			y: 3.5333d
+		}
+		{
+			dependencies: ["6DACA12000000255"]
+			description: ["Морковь найдётся на деревенских грядках; затем её можно выращивать самому. Для кенгуру приготовь 10–15 штук."]
+			icon: "minecraft:carrot"
+			id: "6DACA12000000258"
+			rewards: [{
+				id: "6DACA12000000257"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 15L
+				id: "6DACA12000000259"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 6.4127d
+			y: 4.1896d
+		}
+		{
+			dependencies: ["6DACA12000000258"]
+			description: ["Корми кенгуру морковью через ПКМ до приручения. Обычно требуется 10–15 штук."]
+			icon: "alexsmobs:spawn_egg_kangaroo"
+			id: "6DACA1200000025C"
+			rewards: [
+				{
+					id: "6DACA1200000025A"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "6DACA1200000025B"
+					table_id: 9127847703584178179L
+					type: "random"
+				}
+				{
+					id: "6EACA12100000037"
+					item: {
+						Count: 1
+						id: "minecraft:leather_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EACA12100000038"
+					item: "farmersdelight:hamburger"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/kangaroo"
+				criterion: ""
+				id: "6DACA1200000025D"
+				title: "Приручить: Кенгуру"
+				type: "advancement"
+			}]
+			title: "Кенгуру: приручение"
+			x: 7.4173d
+			y: 4.846d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Продуваемый лес, Роща."
+				"Посади орлана на соколиную перчатку и нажми ЛКМ, глядя на цель. Колпак позволяет управлять полётом; присед завершает управление."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_bald_eagle"
+			id: "6DACA12000000265"
+			rewards: [{
+				id: "6DACA12000000264"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000266"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:bald_eagle"
+				type: "observation"
+			}]
+			title: "Белоголовый орлан"
+			x: 3.9678d
+			y: 5.0978d
+		}
+		{
+			dependencies: ["6DACA12000000265"]
+			description: ["Соедини стеклянную бутылочку и четыре рыбы-капли на верстаке. Рыб-капель ищи глубоко в океане."]
+			icon: "alexsmobs:fish_oil"
+			id: "6DACA12000000268"
+			rewards: [{
+				id: "6DACA12000000267"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000269"
+				item: "alexsmobs:fish_oil"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 4.7049d
+			y: 6.0448d
+		}
+		{
+			dependencies: ["6DACA12000000268"]
+			description: ["Предлагай орлану рыбий жир Alex’s Mobs через ПКМ до приручения."]
+			icon: "alexsmobs:spawn_egg_bald_eagle"
+			id: "6DACA1200000026C"
+			rewards: [
+				{
+					id: "6DACA1200000026A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6DACA1200000026B"
+					item: "alexsmobs:falconry_glove"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6EACA12100000039"
+					item: "minecraft:feather"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/bald_eagle"
+				criterion: ""
+				id: "6DACA1200000026D"
+				title: "Приручить: Белоголовый орлан"
+				type: "advancement"
+			}]
+			title: "Белоголовый орлан: приручение"
+			x: 5.4419d
+			y: 6.9918d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Редкие джунгли."
+				"Варан защищает тебя ядовитыми укусами. После приручения надень седло, чтобы ездить верхом."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_komodo_dragon"
+			id: "6DACA12000000272"
+			rewards: [{
+				id: "6DACA12000000271"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000273"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:komodo_dragon"
+				type: "observation"
+			}]
+			title: "Комодский варан"
+			x: 2.0976d
+			y: 6.11d
+		}
+		{
+			dependencies: ["6DACA12000000272"]
+			description: ["Гнилая плоть выпадает из зомби. Она нужна варану для приручения и крокодилам для разведения."]
+			icon: "minecraft:rotten_flesh"
+			id: "6DACA12000000275"
+			rewards: [{
+				id: "6DACA12000000274"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 128L
+				id: "6DACA12000000276"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 2.4872d
+			y: 7.245d
+		}
+		{
+			dependencies: ["6DACA12000000275"]
+			description: ["Предлагай варану гнилую плоть полными стопками по 64 штуки. Может потребоваться несколько стопок."]
+			icon: "alexsmobs:spawn_egg_komodo_dragon"
+			id: "6DACA12000000279"
+			rewards: [
+				{
+					id: "6DACA12000000277"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6DACA12000000278"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA1210000003A"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/komodo_dragon"
+				criterion: ""
+				id: "6DACA1200000027A"
+				title: "Приручить: Комодский варан"
+				type: "advancement"
+			}]
+			title: "Комодский варан: приручение"
+			x: 2.8768d
+			y: 8.3799d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Берёзовый лес, Старый берёзовый лес."
+				"Поссум на голове замедляет падение и умеет искать добычу в листве. Посади его на голову через ПКМ с приседом."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_sugar_glider"
+			id: "6DACA12000000282"
+			rewards: [{
+				id: "6DACA12000000281"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000283"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:sugar_glider"
+				type: "observation"
+			}]
+			title: "Сахарный поссум"
+			x: 0.0d
+			y: 6.46d
+		}
+		{
+			dependencies: ["6DACA12000000282"]
+			description: ["Сладкие ягоды растут на кустах в тайге. Собирай их через ПКМ; часть можно посадить возле дома."]
+			icon: "minecraft:sweet_berries"
+			id: "6DACA12000000285"
+			rewards: [{
+				id: "6DACA12000000284"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6DACA12000000286"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 0.0d
+			y: 7.66d
+		}
+		{
+			dependencies: ["6DACA12000000285"]
+			description: ["Угощай поссума сладкими ягодами через ПКМ до приручения."]
+			icon: "alexsmobs:spawn_egg_sugar_glider"
+			id: "6DACA12000000289"
+			rewards: [
+				{
+					id: "6DACA12000000287"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 4
+					id: "6DACA12000000288"
+					item: "farmersdelight:sweet_berry_cheesecake_slice"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6EACA1210000003B"
+					item: "minecraft:oak_leaves"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/sugar_glider"
+				criterion: ""
+				id: "6DACA1200000028A"
+				title: "Приручить: Сахарный поссум"
+				type: "advancement"
+			}]
+			title: "Сахарный поссум: приручение"
+			x: 0.0d
+			y: 8.86d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Пустыня."
+				"Оса защищает тебя в воздухе и парализует членистоногих жалом. Паучьи глаза нужны для приручения, а цветы лечат питомца."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_tarantula_hawk"
+			id: "6DACA1200000028F"
+			rewards: [{
+				id: "6DACA1200000028E"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000290"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:tarantula_hawk"
+				type: "observation"
+			}]
+			title: "Оса-помпил"
+			x: -2.0976d
+			y: 6.11d
+		}
+		{
+			dependencies: ["6DACA1200000028F"]
+			description: ["Паучьи глаза выпадают из пауков, убитых игроком. Собери запас для приручения."]
+			icon: "minecraft:spider_eye"
+			id: "6DACA12000000292"
+			rewards: [{
+				id: "6DACA12000000291"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 25L
+				id: "6DACA12000000293"
+				item: "minecraft:spider_eye"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -2.4872d
+			y: 7.245d
+		}
+		{
+			dependencies: ["6DACA12000000292"]
+			description: ["Давай осе паучьи глаза через ПКМ до приручения. Обычно нужно 15–25 глаз."]
+			icon: "alexsmobs:spawn_egg_tarantula_hawk"
+			id: "6DACA12000000296"
+			rewards: [
+				{
+					id: "6DACA12000000294"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "6DACA12000000295"
+					item: "minecraft:fermented_spider_eye"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6EACA1210000003C"
+					item: "minecraft:poppy"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000003D"
+					table_id: 9127847707879145473L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/tarantula_hawk"
+				criterion: ""
+				id: "6DACA12000000297"
+				title: "Приручить: Оса-помпил"
+				type: "advancement"
+			}]
+			title: "Оса-помпил: приручение"
+			x: -2.8768d
+			y: 8.3799d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Тёплый океан, Мангровое болото."
+				"Рак сильно бьёт и добывает блоки по команде. Дай образец блока через ПКМ с приседом; на суше так же увлажняй ведром воды."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_mantis_shrimp"
+			id: "6DACA1200000029F"
+			rewards: [{
+				id: "6DACA1200000029E"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002A0"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:mantis_shrimp"
+				type: "observation"
+			}]
+			title: "Рак-богомол"
+			x: -3.9678d
+			y: 5.0978d
+		}
+		{
+			dependencies: ["6DACA1200000029F"]
+			description: ["Тропическую рыбу ищи в тёплых океанах. Нужна рыба как предмет, а не ведро с живой рыбой."]
+			icon: "minecraft:tropical_fish"
+			id: "6DACA120000002A2"
+			rewards: [{
+				id: "6DACA120000002A1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 30L
+				id: "6DACA120000002A3"
+				item: "minecraft:tropical_fish"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -4.7049d
+			y: 6.0448d
+		}
+		{
+			dependencies: ["6DACA120000002A2"]
+			description: ["Предлагай тропическую рыбу как предмет через ПКМ. Обычно нужно 10–30 штук; ведро с рыбой не подходит."]
+			icon: "alexsmobs:spawn_egg_mantis_shrimp"
+			id: "6DACA120000002A6"
+			rewards: [
+				{
+					id: "6DACA120000002A4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6DACA120000002A5"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EACA1210000003E"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EACA1210000003F"
+					item: "alexsmobs:lobster_tail"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/mantis_shrimp"
+				criterion: ""
+				id: "6DACA120000002A7"
+				title: "Приручить: Рак-богомол"
+				type: "advancement"
+			}]
+			title: "Рак-богомол: приручение"
+			x: -5.4419d
+			y: 6.9918d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Тёплый океан."
+				"Осьминог отпугивает врагов, а мимикрем открывает боевые способности. Чернильный мешок переключает смену форм; слизь увлажняет на суше."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_mimic_octopus"
+			id: "6DACA120000002AC"
+			rewards: [{
+				id: "6DACA120000002AB"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002AD"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:mimic_octopus"
+				type: "observation"
+			}]
+			title: "Осьминог-мимик"
+			x: -5.4081d
+			y: 3.5333d
+		}
+		{
+			dependencies: ["6DACA120000002AC"]
+			description: ["Хвосты выпадают из омаров на пляжах и каменистых берегах. Для приручения подходят и сырые, и приготовленные хвосты."]
+			icon: "alexsmobs:lobster_tail"
+			id: "6DACA120000002AF"
+			rewards: [{
+				id: "6DACA120000002AE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6DACA120000002B0"
+				item: "alexsmobs:lobster_tail"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -6.4127d
+			y: 4.1896d
+		}
+		{
+			dependencies: ["6DACA120000002AF"]
+			description: ["Дождись, пока осьминог перестанет маскироваться, и предлагай хвосты омара. Обычно нужно 5–8 хвостов."]
+			icon: "alexsmobs:spawn_egg_mimic_octopus"
+			id: "6DACA120000002B3"
+			rewards: [
+				{
+					id: "6DACA120000002B1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 8
+					id: "6DACA120000002B2"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000040"
+					item: "minecraft:ink_sac"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000041"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/mimic_octopus"
+				criterion: ""
+				id: "6DACA120000002B4"
+				title: "Приручить: Осьминог-мимик"
+				type: "advancement"
+			}]
+			title: "Осьминог-мимик: приручение"
+			x: -7.4173d
+			y: 4.846d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Мангровое болото."
+				"Прыгун защищает тебя плевками грязи, замедляющими врагов. Он живёт и на суше, и в воде; угощай хвостами омара."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_mudskipper"
+			id: "6DACA120000002B9"
+			rewards: [{
+				id: "6DACA120000002B8"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002BA"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:mudskipper"
+				type: "observation"
+			}]
+			title: "Илистый прыгун"
+			x: -6.2623d
+			y: 1.5858d
+		}
+		{
+			dependencies: ["6DACA120000002B9"]
+			description: ["Хвосты выпадают из омаров на пляжах и каменистых берегах. Для приручения подходят и сырые, и приготовленные хвосты."]
+			icon: "alexsmobs:lobster_tail"
+			id: "6DACA120000002BC"
+			rewards: [{
+				id: "6DACA120000002BB"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA120000002BD"
+				item: "alexsmobs:lobster_tail"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -7.4256d
+			y: 1.8804d
+		}
+		{
+			dependencies: ["6DACA120000002BC"]
+			description: ["Угощай илистого прыгуна хвостами омара через ПКМ до приручения."]
+			icon: "alexsmobs:spawn_egg_mudskipper"
+			id: "6DACA120000002C0"
+			rewards: [
+				{
+					id: "6DACA120000002BE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 16
+					id: "6DACA120000002BF"
+					item: "minecraft:mud"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000042"
+					item: "farmersdelight:cod_roll"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000043"
+					item: "minecraft:lead"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/mudskipper"
+				criterion: ""
+				id: "6DACA120000002C1"
+				title: "Приручить: Илистый прыгун"
+				type: "advancement"
+			}]
+			title: "Илистый прыгун: приручение"
+			x: -8.5889d
+			y: 2.175d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Пышные пещеры."
+				"Флаттер атакует пыльцой. Горшок добавляет защиту: присед с ПКМ подбирает питомца с горшком, а ножницы снимают горшок. Цветы лечат его."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_flutter"
+			id: "6DACA120000002C6"
+			rewards: [{
+				id: "6DACA120000002C5"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002C7"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:flutter"
+				type: "observation"
+			}]
+			title: "Флаттер"
+			x: -6.4379d
+			y: -0.5335d
+		}
+		{
+			dependencies: ["6DACA120000002C6"]
+			description: ["Собери разные цветы: большинство растёт на лугах, синяя орхидея — в болотах. Запас одного вида не поможет."]
+			icon: "minecraft:dandelion"
+			id: "6DACA120000002C9"
+			rewards: [{
+				id: "6DACA120000002C8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [
+				{
+					consume_items: false
+					id: "6DACA120000002CA"
+					item: "minecraft:dandelion"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6DACA120000002CB"
+					item: "minecraft:poppy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6DACA120000002CC"
+					item: "minecraft:blue_orchid"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6DACA120000002CD"
+					item: "minecraft:allium"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6DACA120000002CE"
+					item: "minecraft:azure_bluet"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6DACA120000002CF"
+					item: "minecraft:oxeye_daisy"
+					type: "item"
+				}
+			]
+			title: "Подготовка"
+			x: -7.6338d
+			y: -0.6326d
+		}
+		{
+			dependencies: ["6DACA120000002C9"]
+			description: ["Предлагай флаттеру разные цветы через ПКМ. Обычно нужно 4–6 видов; повтор одного вида не засчитывается."]
+			icon: "alexsmobs:spawn_egg_flutter"
+			id: "6DACA120000002D2"
+			rewards: [
+				{
+					id: "6DACA120000002D0"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "6DACA120000002D1"
+					item: "minecraft:flower_pot"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "6EACA12100000044"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA12100000045"
+					item: "farmersdelight:mixed_salad"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/flutter"
+				criterion: ""
+				id: "6DACA120000002D3"
+				title: "Приручить: Флаттер"
+				type: "advancement"
+			}]
+			title: "Флаттер: приручение"
+			x: -8.8297d
+			y: -0.7317d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Река, Болото, Мангровое болото."
+				"Приручённый детёныш охраняет место рождения. Взаимодействием можно оставить его неподвижно греться."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_crocodile"
+			id: "6DACA120000002DE"
+			rewards: [{
+				id: "6DACA120000002DD"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002DF"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:crocodile"
+				type: "observation"
+			}]
+			title: "Крокодил"
+			x: -5.9159d
+			y: -2.595d
+		}
+		{
+			dependencies: ["6DACA120000002DE"]
+			description: ["Гнилая плоть выпадает из зомби. Она нужна варану для приручения и крокодилам для разведения."]
+			icon: "minecraft:rotten_flesh"
+			id: "6DACA120000002E1"
+			rewards: [{
+				id: "6DACA120000002E0"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA120000002E2"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -7.0148d
+			y: -3.077d
+		}
+		{
+			dependencies: ["6DACA120000002E1"]
+			description: ["Разведи взрослых крокодилов гнилой плотью. При вылуплении яиц будь ближайшим игроком, чтобы детёныш признал тебя хозяином."]
+			icon: "alexsmobs:spawn_egg_crocodile"
+			id: "6DACA120000002E5"
+			rewards: [
+				{
+					id: "6DACA120000002E3"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "6DACA120000002E4"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EACA12100000046"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/crocodile"
+				criterion: ""
+				id: "6DACA120000002E6"
+				title: "Приручить: Крокодил"
+				type: "advancement"
+			}]
+			title: "Крокодил: приручение"
+			x: -8.1138d
+			y: -3.559d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Мангровое болото."
+				"Кайман защищает тебя, хватая и удерживая врагов. Получи своего детёныша из яиц после разведения пары."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_caiman"
+			id: "6DACA120000002EB"
+			rewards: [{
+				id: "6DACA120000002EA"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002EC"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:caiman"
+				type: "observation"
+			}]
+			title: "Кайман"
+			x: -4.7528d
+			y: -4.3752d
+		}
+		{
+			dependencies: ["6DACA120000002EB"]
+			description: ["Мясо сома выпадает из сомов в реках и болотах. Кайманам подходит и сырой, и приготовленный сом."]
+			icon: "alexsmobs:raw_catfish"
+			id: "6DACA120000002EE"
+			rewards: [{
+				id: "6DACA120000002ED"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "6DACA120000002EF"
+				item: "alexsmobs:raw_catfish"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -5.6356d
+			y: -5.188d
+		}
+		{
+			dependencies: ["6DACA120000002EE"]
+			description: ["Разведи взрослых кайманов мясом сома. При вылуплении яиц будь ближайшим игроком к детёнышу."]
+			icon: "alexsmobs:spawn_egg_caiman"
+			id: "6DACA120000002F2"
+			rewards: [
+				{
+					id: "6DACA120000002F0"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "6DACA120000002F1"
+					item: {
+						Count: 1
+						id: "minecraft:iron_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000047"
+					item: "farmersdelight:salmon_roll"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/caiman"
+				criterion: ""
+				id: "6DACA120000002F3"
+				title: "Приручить: Кайман"
+				type: "advancement"
+			}]
+			title: "Кайман: приручение"
+			x: -6.5185d
+			y: -6.0007d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Искажённый лес."
+				"Жаба хватает врагов длинным языком и плавает даже в лаве. Личинки комара нужны для приручения, а опарыши восстанавливают здоровье."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_warped_toad"
+			id: "6DACA120000002F8"
+			rewards: [{
+				id: "6DACA120000002F7"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000002F9"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:warped_toad"
+				type: "observation"
+			}]
+			title: "Искажённая жаба"
+			x: -3.0746d
+			y: -5.6814d
+		}
+		{
+			dependencies: ["6DACA120000002F8"]
+			description: ["Соедини опарыша с хоботком багрового комара. Хоботок выпадает из комаров в багровом лесу, а опарыши — из мух Alex’s Mobs."]
+			icon: "alexsmobs:mosquito_larva"
+			id: "6DACA120000002FB"
+			rewards: [{
+				id: "6DACA120000002FA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA120000002FC"
+				item: "alexsmobs:mosquito_larva"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -3.6458d
+			y: -6.7368d
+		}
+		{
+			dependencies: ["6DACA120000002FB"]
+			description: ["Предлагай жабе личинки багрового комара через ПКМ до приручения."]
+			icon: "alexsmobs:spawn_egg_warped_toad"
+			id: "6DACA120000002FF"
+			rewards: [
+				{
+					id: "6DACA120000002FD"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "6DACA120000002FE"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:fire_resistance"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EACA12100000048"
+					item: "minecraft:lead"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA12100000049"
+					item: "farmersdelight:nether_salad"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/warped_toad"
+				criterion: ""
+				id: "6DACA12000000300"
+				title: "Приручить: Искажённая жаба"
+				type: "advancement"
+			}]
+			title: "Искажённая жаба: приручение"
+			x: -4.2169d
+			y: -7.7921d
+		}
+		{
+			dependencies: ["6DACA120000001DF"]
+			description: [
+				"Места обитания: Нагорья Края, Средние острова Края, Окраины Края."
+				"Космопасть подхватывает тебя при падении с островов Края, но не сражается. Держи её рядом над пустотой; плод хоруса лечит питомца."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:spawn_egg_cosmaw"
+			id: "6DACA1200000030B"
+			rewards: [{
+				id: "6DACA1200000030A"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA1200000030C"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:cosmaw"
+				type: "observation"
+			}]
+			title: "Космопасть"
+			x: -1.0633d
+			y: -6.3719d
+		}
+		{
+			dependencies: ["6DACA1200000030B"]
+			description: ["Космическая треска летает между островами Края. Ещё её получают из обычной сырой трески в капсиде Alex’s Mobs."]
+			icon: "alexsmobs:cosmic_cod"
+			id: "6DACA1200000030E"
+			rewards: [{
+				id: "6DACA1200000030D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA1200000030F"
+				item: "alexsmobs:cosmic_cod"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -1.2608d
+			y: -7.5555d
+		}
+		{
+			dependencies: ["6DACA1200000030E"]
+			description: ["Предлагай космопасти космическую треску через ПКМ до приручения."]
+			icon: "alexsmobs:spawn_egg_cosmaw"
+			id: "6DACA12000000312"
+			rewards: [
+				{
+					id: "6DACA12000000310"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 2
+					id: "6DACA12000000311"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "6EACA1210000004A"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA1210000004B"
+					item: "farmersdelight:glow_berry_custard"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/alexsmobs/cosmaw"
+				criterion: ""
+				id: "6DACA12000000313"
+				title: "Приручить: Космопасть"
+				type: "advancement"
+			}]
+			title: "Космопасть: приручение"
+			x: -1.4583d
+			y: -8.7392d
+		}
+		{
+			dependencies: [
+				"6DACA120000001F3"
+				"6DACA12000000206"
+				"6DACA12000000216"
+				"6DACA12000000229"
+				"6DACA12000000239"
+				"6DACA1200000024C"
+				"6DACA1200000025C"
+				"6DACA1200000026C"
+				"6DACA12000000279"
+				"6DACA12000000289"
+				"6DACA12000000296"
+				"6DACA120000002A6"
+				"6DACA120000002B3"
+				"6DACA120000002C0"
+				"6DACA120000002D2"
+				"6DACA120000002E5"
+				"6DACA120000002F2"
+				"6DACA120000002FF"
+				"6DACA12000000312"
+			]
+			description: [
+				"Все 19 приручаемых видов найдены."
+				"Построй им безопасный дом и отметь готовность."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:lead"
+			id: "6DACA12000000316"
+			rewards: [
+				{
+					id: "6DACA12000000314"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "6DACA12000000315"
+					item: "minecraft:golden_horse_armor"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA1210000004C"
+					item: "minecraft:name_tag"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000004D"
+					table_id: 9127847707879145473L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6DACA12000000317"
+				title: "Подготовить безопасное жильё"
+				type: "checkmark"
+			}]
+			title: "&6Друзья Alex’s Mobs"
+			x: 0.0d
+			y: 10.06d
+		}
+		{
+			dependencies: [
+				"6DACA120000000C7"
+				"6DACA120000001DC"
+				"6DACA12000000316"
+			]
+			description: [
+				"Все три раздела пройдены."
+				"Выбери любимого питомца и дай ему имя."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:name_tag"
+			id: "6DACA1200000031A"
+			rewards: [
+				{
+					id: "6DACA12000000318"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "6DACA12000000319"
+					item: "minecraft:name_tag"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000004E"
+					table_id: 9127847707879145473L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6DACA1200000031B"
+				title: "Выбрать любимого питомца"
+				type: "checkmark"
+			}]
+			title: "&6&lХранитель питомцев"
+			x: 0.0d
+			y: 11.26d
+		}
+	]
+	title: "&d&lAlex’s Mobs"
+}

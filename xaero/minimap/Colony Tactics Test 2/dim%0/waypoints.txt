@@ -1,0 +1,5 @@
+sets:gui.xaero_default:Geotagged Screenshots
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:2026-10-11_09.29.51:S:79:5:-76:20:false:0:Geotagged Screenshots:false:0:0:false

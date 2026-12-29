@@ -1,0 +1,359 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-07-27 02:36:42 +0300"
+    },
+    "done": true
+  },
+  "mekanism:root": {
+    "criteria": {
+      "automatic": "2026-07-27 02:36:42 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:river": "2026-07-27 02:54:37 +0300",
+      "minecraft:desert": "2026-07-27 02:36:49 +0300",
+      "minecraft:savanna": "2026-07-27 02:54:36 +0300"
+    },
+    "done": false
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-07-27 02:53:15 +0300"
+    },
+    "done": true
+  },
+  "mekanismtools:alternate_armor": {
+    "criteria": {
+      "armor": "2026-07-27 02:53:15 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_helmet_from_blasting": {
+    "criteria": {
+      "has_armor_steel_helmet": "2026-07-27 02:53:21 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_helmet": {
+    "criteria": {
+      "has_armor_steel_helmet": "2026-07-27 02:53:21 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_chestplate": {
+    "criteria": {
+      "has_armor_steel_chestplate": "2026-07-27 02:53:23 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_chestplate_from_blasting": {
+    "criteria": {
+      "has_armor_steel_chestplate": "2026-07-27 02:53:23 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_leggings_from_blasting": {
+    "criteria": {
+      "has_armor_steel_leggings": "2026-07-27 02:53:24 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_leggings": {
+    "criteria": {
+      "has_armor_steel_leggings": "2026-07-27 02:53:24 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_boots_from_blasting": {
+    "criteria": {
+      "has_armor_steel_boots": "2026-07-27 02:53:25 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/nugget_steel_recycle_steel_boots": {
+    "criteria": {
+      "has_armor_steel_boots": "2026-07-27 02:53:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-07-27 02:53:33 +0300"
+    },
+    "done": true
+  },
+  "mekanismtools:paxel": {
+    "criteria": {
+      "any_paxel": "2026-07-27 02:53:58 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit": {
+    "criteria": {
+      "has_rabbit": "2026-07-27 02:54:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit_from_campfire_cooking": {
+    "criteria": {
+      "has_rabbit": "2026-07-27 02:54:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/leather": {
+    "criteria": {
+      "has_rabbit_hide": "2026-07-27 02:54:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-07-27 02:54:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit_from_smoking": {
+    "criteria": {
+      "has_rabbit": "2026-07-27 02:54:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-07-27 02:54:33 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/turret_gun": {
+    "criteria": {
+      "has_revolver": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:tools/craft_revolver": {
+    "criteria": {
+      "has_item": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/toolupgrade_revolver_electro": {
+    "criteria": {
+      "has_revolver": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/toolupgrade_revolver_bayonet": {
+    "criteria": {
+      "has_revolver": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/toolupgrade_revolver_magazine": {
+    "criteria": {
+      "has_revolver": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/toolupgrade_railgun_scope": {
+    "criteria": {
+      "has_revolver": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/speedloader": {
+    "criteria": {
+      "has_revolver": "2026-07-27 02:55:10 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/toolupgrade_railgun_capacitors": {
+    "criteria": {
+      "has_railgun": "2026-07-27 02:55:27 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:tools/craft_railgun": {
+    "criteria": {
+      "has_item": "2026-07-27 02:55:27 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bone_meal": {
+    "criteria": {
+      "has_bone": "2026-07-27 02:55:40 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/appliances/crafting_blueprint": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:42 +0300"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-07-27 04:34:42 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_bricks": {
+    "criteria": {
+      "has_nether_brick": "2026-07-27 04:34:48 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_bars_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/elevator_pulley": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_ladder_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/placard": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/brass_tunnel": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/brass_funnel": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/attribute_filter": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/brass_block_from_compacting": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/brass_hand": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_scaffolding_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/brass_nugget_from_decompacting": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/flywheel": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_table_cloth_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/curiosities/peculiar_bell": {
+    "criteria": {
+      "has_item": "2026-07-27 04:34:52 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/alloybrick_from_slab": {
+    "criteria": {
+      "has_alloybrick": "2026-07-27 04:35:05 +0300"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/alloybrick_to_slab": {
+    "criteria": {
+      "has_alloybrick": "2026-07-27 04:35:05 +0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

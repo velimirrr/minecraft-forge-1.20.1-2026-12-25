@@ -1,0 +1,753 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_other_crops"
+	group: "0912297E69851A74"
+	icon: "supplementaries:flax"
+	id: "3061B5C899BF624C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Здесь собраны культуры модов, которым не нужна отдельная глава. Некоторые растут в обычном мире, другие требуют нового измерения."]
+			icon: "supplementaries:flax"
+			id: "37D292A61F46C6C4"
+			rewards: [
+				{
+					id: "7B5670DFDF7A52E2"
+					type: "xp"
+					xp: 4
+				}
+				{
+					count: 2
+					id: "42500C4AD91788BE"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1BCB1C3E1571F113"
+				title: "Выбрать новое направление посевов"
+				type: "checkmark"
+			}]
+			title: "&e&lРедкие семена&r"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37D292A61F46C6C4"]
+			description: ["Найди дикий лён, получи семена и вырасти собственное поле. Льняное волокно полезно для декоративных и хозяйственных рецептов."]
+			icon: "supplementaries:flax_seeds"
+			id: "68BD9B27B28EF001"
+			rewards: [
+				{
+					id: "16E7735605637C06"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 3
+					id: "21255E197294E1C4"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "394BBF50A2F54952"
+					item: "supplementaries:flax_seeds"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "63199C7A596E2F0C"
+					item: "supplementaries:flax"
+					type: "item"
+				}
+			]
+			title: "&e&lЛён Supplementaries&r"
+			x: -1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68BD9B27B28EF001"]
+			description: ["Техническая конопля принадлежит &lImmersive Engineering&r. Найди семена и выдели ей отдельную грядку."]
+			icon: "immersiveengineering:seed"
+			id: "0B69DBDD791E108D"
+			rewards: [
+				{
+					id: "5362A58298900349"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 3
+					id: "06B7793B6AD1C763"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "1CD6FC9DE6E3B45D"
+				item: "immersiveengineering:seed"
+				type: "item"
+			}]
+			title: "&e&lСемена конопли IE&r"
+			x: -2.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B69DBDD791E108D"]
+			description: ["Собирай зрелую коноплю; из волокна делают ткань и детали машин IE. Посев расширяй запасными семенами."]
+			icon: "immersiveengineering:hemp"
+			id: "78CED793ECD08F7F"
+			rewards: [
+				{
+					id: "3516802E77A59A97"
+					type: "xp"
+					xp: 16
+				}
+				{
+					count: 4
+					id: "19CFCD5699E99EF3"
+					item: "minecraft:string"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "4BBCDC565290B6BA"
+				item: "immersiveengineering:hemp_fiber"
+				type: "item"
+			}]
+			title: "&e&lКонопля и волокно&r"
+			x: -3.54d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37D292A61F46C6C4"]
+			description: ["Огурцы растут из семян на пашне. Ищи дикие кусты и собирай урожай для салатов и закусок."]
+			icon: "slavic_delight:cucumber_seeds"
+			id: "6D8813EFFC8FF63A"
+			rewards: [
+				{
+					id: "11F32E3A4DDCB2C7"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 3
+					id: "7312EAA8ED38B4BF"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "3A155752A29841E5"
+					item: "slavic_delight:cucumber_seeds"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "0ACCD2D804C0F854"
+					item: "slavic_delight:cucumber"
+					type: "item"
+				}
+			]
+			title: "&e&lОгурцы Slavic Delight&r"
+			x: -1.18d
+			y: -1.18d
+		}
+		{
+			dependencies: ["6D8813EFFC8FF63A"]
+			description: ["Редис тоже начинается с диких растений и семян. Выращивай его рядом с огурцами, чтобы собрать овощной набор."]
+			icon: "slavic_delight:radish_seeds"
+			id: "418E28CD6CCCED97"
+			rewards: [
+				{
+					id: "60D4B55EFE34F7F0"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "3F09947AFB67604B"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "489E797C58718CB5"
+					item: "slavic_delight:radish_seeds"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "58F863B020A3AFE2"
+					item: "slavic_delight:radish"
+					type: "item"
+				}
+			]
+			title: "&e&lРедис Slavic Delight&r"
+			x: -2.36d
+			y: -1.18d
+		}
+		{
+			dependencies: ["37D292A61F46C6C4"]
+			description: ["Кусты лососевых ягод можно размножать косточками. Собирай урожай для пирогов и перекусов."]
+			icon: "delightful:salmonberry_pips"
+			id: "2158D3638004B21A"
+			rewards: [
+				{
+					id: "64E76EA3674B747C"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "6994EB60C94E6D8F"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "6B668C508D5269B1"
+					item: "delightful:salmonberry_pips"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "43C50B4C8241C4EE"
+					item: "delightful:salmonberries"
+					type: "item"
+				}
+			]
+			title: "&e&lЛососевые ягоды Delightful&r"
+			x: 0.0d
+			y: -1.18d
+		}
+		{
+			dependencies: ["2158D3638004B21A"]
+			description: ["Канталупа растёт из семян, а плод режут на дольки. Оставляй часть долек для новых семян."]
+			icon: "delightful:cantaloupe_seeds"
+			id: "062E1E97FA1924A4"
+			rewards: [
+				{
+					id: "2CDE7D60C7D3E887"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 3
+					id: "0EF0C5F1F18491BF"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "382129725234F477"
+					item: "delightful:cantaloupe_seeds"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "7550C9F809577A9D"
+					item: "delightful:cantaloupe_slice"
+					type: "item"
+				}
+			]
+			title: "&e&lКанталупа Delightful&r"
+			x: 0.0d
+			y: -2.36d
+		}
+		{
+			dependencies: ["062E1E97FA1924A4"]
+			description: ["Это отдельный небольшой плод Delightful. Собери его и сравни использование с обычным арбузом."]
+			icon: "delightful:mini_melon"
+			id: "5DD94AC3552A0A24"
+			rewards: [
+				{
+					id: "57F4441A4E4AF8C6"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 4
+					id: "13890622D4C9D7B1"
+					item: "minecraft:melon_seeds"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "6C7A6987E99E6385"
+				item: "delightful:mini_melon"
+				type: "item"
+			}]
+			title: "&e&lМини-арбуз Delightful&r"
+			x: 0.0d
+			y: -3.54d
+		}
+		{
+			dependencies: ["37D292A61F46C6C4"]
+			description: ["Подбирай жёлуди с деревьев. Их можно жарить и хранить как небольшой запас еды."]
+			icon: "delightful:acorn"
+			id: "74B8F4A397354BCE"
+			rewards: [
+				{
+					id: "6274ED2BFD857856"
+					type: "xp"
+					xp: 9
+				}
+				{
+					count: 2
+					id: "3259969155DF0193"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "661004850617AE29"
+				item: "delightful:acorn"
+				type: "item"
+			}]
+			title: "&e&lЖёлуди Delightful&r"
+			x: 1.18d
+			y: -1.18d
+		}
+		{
+			dependencies: ["37D292A61F46C6C4"]
+			description: ["Собирай вишни в вишнёвых рощах и оставь плодоносящие деревья возле базы."]
+			icon: "environmental:cherries"
+			id: "2FD5A2C34F3E50B3"
+			rewards: [
+				{
+					id: "63A3F754A5DE375D"
+					type: "xp"
+					xp: 11
+				}
+				{
+					count: 2
+					id: "04970D81646E6E36"
+					item: "minecraft:cherry_sapling"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "33B08CDDE23132D3"
+				item: "environmental:cherries"
+				type: "item"
+			}]
+			title: "&e&lВишни Environmental&r"
+			x: 1.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FD5A2C34F3E50B3"]
+			description: ["Ищи сливовые деревья и посади саженцы рядом с фермой. Плоды удобно хранить в ящиках."]
+			icon: "environmental:plum"
+			id: "2C6979831F6216A4"
+			rewards: [
+				{
+					id: "210AB3B28EDAEAC0"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "5FCF9A426B3BAD84"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 12L
+					id: "7A30D7E082A531F4"
+					item: "environmental:plum"
+					type: "item"
+				}
+				{
+					id: "34514A9FCD93B825"
+					item: "environmental:plum_sapling"
+					type: "item"
+				}
+			]
+			title: "&e&lСлива Environmental&r"
+			x: 2.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C6979831F6216A4"]
+			description: ["Шелковица растёт на лозах. Собери ягоды и перенеси лозы в свой сад."]
+			icon: "upgrade_aquatic:mulberry"
+			id: "5074A6673768BECA"
+			rewards: [
+				{
+					id: "23BA2DF374A4125C"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "3CA8607614882E25"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "7FDF7B8C6A7F2DCF"
+				item: "upgrade_aquatic:mulberry"
+				type: "item"
+			}]
+			title: "&e&lШелковица Upgrade Aquatic&r"
+			x: 3.54d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37D292A61F46C6C4"]
+			description: ["Ряску ищи на воде. Это возобновляемый корм для уток и полезный материал для болотной фермы."]
+			icon: "environmental:duckweed"
+			id: "4A6EA681ACEF7EE2"
+			rewards: [
+				{
+					id: "06155558AA200099"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3347E776D092C5B6"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "35DA4005F5930AE0"
+				item: "environmental:duckweed"
+				type: "item"
+			}]
+			title: "&e&lРяска Environmental&r"
+			x: 0.0d
+			y: 1.18d
+		}
+		{
+			dependencies: ["4A6EA681ACEF7EE2"]
+			description: ["Рогоз растёт у воды. Собирай стебли и пух для хозяйственных и декоративных рецептов."]
+			icon: "environmental:cattail"
+			id: "14B1767C1BD47266"
+			rewards: [
+				{
+					id: "636760FED2CFD0FF"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 3
+					id: "5B3038234394C29E"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "3848D67A619B51B4"
+					item: "environmental:cattail"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "39371ED2AD00517C"
+					item: "environmental:cattail_fluff"
+					type: "item"
+				}
+			]
+			title: "&e&lРогоз Environmental&r"
+			x: 1.18d
+			y: 1.18d
+		}
+		{
+			dependencies: ["14B1767C1BD47266"]
+			description: ["Речная мята встречается возле воды. Собери растение как отдельный ингредиент мода."]
+			icon: "born_in_chaos_v1:river_mint"
+			id: "304E5583254A7EDA"
+			rewards: [
+				{
+					id: "1A89EC20EF484E7A"
+					type: "xp"
+					xp: 13
+				}
+				{
+					count: 2
+					id: "5915CF1DBBE8441D"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "6B030E2D205A586E"
+				item: "born_in_chaos_v1:river_mint"
+				type: "item"
+			}]
+			title: "&e&lРечная мята Born in Chaos&r"
+			x: 2.36d
+			y: 1.18d
+		}
+		{
+			dependencies: ["2FD5A2C34F3E50B3"]
+			description: ["Это отдельный банан из Alex’s Mobs. Собери плод и отличай его от банана Neapolitan при поиске рецептов."]
+			icon: "alexsmobs:banana"
+			id: "5BFA33EB182D8EB5"
+			rewards: [
+				{
+					id: "33F2DCBB778993FB"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 2
+					id: "1CD91D2585D1FB98"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "127BC7EF2905F787"
+				item: "alexsmobs:banana"
+				type: "item"
+			}]
+			title: "&e&lБанан Alex’s Mobs&r"
+			x: 2.36d
+			y: -1.18d
+		}
+		{
+			dependencies: ["5BFA33EB182D8EB5"]
+			description: ["Древний плод Quark можно найти в мире отдельно от обычных фруктов. Сохрани образец и проверь его применение в JEI."]
+			icon: "quark:ancient_fruit"
+			id: "5F38A8D69978F27C"
+			rewards: [
+				{
+					id: "3FD8920669F2660B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "66F5F1663F05A6F3"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "799459894CFA6D26"
+				item: "quark:ancient_fruit"
+				type: "item"
+			}]
+			title: "&e&lДревний плод Quark&r"
+			x: 3.54d
+			y: -1.18d
+		}
+		{
+			dependencies: ["5074A6673768BECA"]
+			description: ["Собери бутон и плод боллума в Крае. Это самостоятельная плодовая ветка, требующая экспедиции."]
+			icon: "endergetic:bolloom_bud"
+			id: "23FBF992B55B0DF7"
+			rewards: [
+				{
+					id: "74E7AB16AA684818"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1D1D006BA678D182"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "5CFE6CB7A92CA700"
+					item: "endergetic:bolloom_bud"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3D1C6DACD92B413D"
+					item: "endergetic:bolloom_fruit"
+					type: "item"
+				}
+			]
+			title: "&e&lПлод боллума Endergetic&r"
+			x: 3.54d
+			y: 1.18d
+		}
+		{
+			dependencies: ["4A6EA681ACEF7EE2"]
+			description: ["Найди пропелплант в Незере и собери его урожай. Для переноса плантации сохраняй стебли и подходящую почву."]
+			icon: "nethersdelight:propelpearl"
+			id: "538C7BEF08A7DFCD"
+			rewards: [
+				{
+					id: "7A9C1F24AB4C3FEC"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 4
+					id: "4F64A20643F209BD"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "2521AA935DB45C82"
+					item: "nethersdelight:propelpearl"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5F25A98B18375C98"
+					item: "nethersdelight:propelplant_cane"
+					type: "item"
+				}
+			]
+			title: "&e&lПропелплант Nether’s Delight&r"
+			x: 0.0d
+			y: 2.36d
+		}
+		{
+			dependencies: ["538C7BEF08A7DFCD"]
+			description: ["Nether’s Delight добавляет багровые и искажённые колонии. Зрелый блок снимай &eножницами&r, чтобы унести его целиком."]
+			icon: "nethersdelight:crimson_fungus_colony"
+			id: "39BD22B5B5146082"
+			rewards: [
+				{
+					id: "20BD020C605EC0AA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "25169C5F7C84BA7B"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "18BBEE1B9C75990A"
+					item: "nethersdelight:crimson_fungus_colony"
+					type: "item"
+				}
+				{
+					id: "1E27B08103E6541C"
+					item: "nethersdelight:warped_fungus_colony"
+					type: "item"
+				}
+			]
+			title: "&e&lКолонии грибов Незера&r"
+			x: 1.18d
+			y: 2.36d
+		}
+		{
+			dependencies: ["538C7BEF08A7DFCD"]
+			description: ["На планетах Ad Astra встречаются необычные грибы. Сначала обеспечь безопасный путь домой, затем возьми образец."]
+			icon: "ad_astra:aeronos_mushroom"
+			id: "18676E84D39507BB"
+			rewards: [
+				{
+					id: "51B73C94CAFB6DAA"
+					type: "xp"
+					xp: 22
+				}
+				{
+					count: 8
+					id: "68793E633B20EC6D"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "68286048FF8A9950"
+				item: "ad_astra:aeronos_mushroom"
+				type: "item"
+			}]
+			title: "&e&lГрибы Aeronos&r"
+			x: -1.18d
+			y: 2.36d
+		}
+		{
+			dependencies: ["18676E84D39507BB"]
+			description: ["Собери второй вид космических грибов и проверь его применимость в рецептах через JEI."]
+			icon: "ad_astra:strophar_mushroom"
+			id: "5607FDC82C34CCAE"
+			rewards: [
+				{
+					id: "4E5AB1F64C5CE25A"
+					type: "xp"
+					xp: 22
+				}
+				{
+					count: 4
+					id: "0375CD816FC7CDC4"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "1D6FF9F275547F7F"
+				item: "ad_astra:strophar_mushroom"
+				type: "item"
+			}]
+			title: "&e&lГрибы Strophar&r"
+			x: -1.18d
+			y: 3.54d
+		}
+	]
+	title: "&e&lПрочие культуры&r"
+}

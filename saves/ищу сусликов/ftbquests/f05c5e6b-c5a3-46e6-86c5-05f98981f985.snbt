@@ -1,0 +1,14 @@
+{
+	version: 1
+	uuid: "f05c5e6bc5a346e686c505f98981f985"
+	name: "lncstr366#f05c5e6b"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

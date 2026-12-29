@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "alexsmobs:cosmaw"
+        }
+      }
+    },
+    "owned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "owned"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+
+#Все основные игровые настройки
+[gameplay]
+	#Игнорировать стандартные схемы из JAR? [По умолчанию: false]
+	ignoreSchematicsFromJar = false
+	#Разрешить схемы, созданные игроками? [По умолчанию: false]
+	allowPlayerSchematics = false
+	#Максимум размещений, удалений и замен блоков за тик. [По умолчанию: 1000; мин.: 0; макс.: 100000]
+	#Range: 0 ~ 100000
+	maxOperationsPerTick = 1000
+	#Максимум сохранённых отмен. Большие значения требуют больше памяти. [По умолчанию: 50; мин.: 0; макс.: 250]
+	#Range: 0 ~ 250
+	maxCachedChanges = 50
+	#Максимум схем в кэше сервера. [По умолчанию: 100; мин.: 0; макс.: 100000]
+	#Range: 0 ~ 100000
+	maxCachedSchematics = 100
+	#Максимум блоков, проверяемых работником. [По умолчанию: 1000; мин.: 0; макс.: 100000]
+	#Range: 0 ~ 100000
+	maxBlocksChecked = 1000
+	#structurize.config.schematicblocklimit.comment [По умолчанию: 100000; мин.: 1000; макс.: 1000000]
+	#Range: 1000 ~ 1000000
+	schematicBlockLimit = 100000
+	#Доступно: default, inwardcircle, hilbert, random и inwardcircleheight1–4 [По умолчанию: default]
+	iteratorType = "default"
+
+#Настройки телепортации инструмента сканирования
+[teleport]
+	#Могут ли игроки в творческом режиме телепортироваться инструментом сканирования. [По умолчанию: true]
+	teleportAllowed = true
+	#С какой стороны постройки появляться после телепортации. [По умолчанию: south; варианты: DOWN, UP, NORTH, SOUTH, WEST, EAST]
+	#Allowed Values: DOWN, UP, NORTH, SOUTH, WEST, EAST
+	teleportBuildDirection = "SOUTH"
+	#На каком расстоянии от постройки появляться после телепортации. [По умолчанию: 3; мин.: 1; макс.: 16]
+	#Range: 1 ~ 16
+	teleportBuildDistance = 3
+	#Если точка занята, приземляться немного в стороне. Выключите для точной телепортации. [По умолчанию: true]
+	teleportSafety = true
+
+#structurize.config.update.comment
+[update]
+	start = [-10, -10]
+	end = [10, 10]
+

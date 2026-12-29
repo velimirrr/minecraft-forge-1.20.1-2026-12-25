@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "crittersandcompanions:shima_enaga"
+        }
+      }
+    },
+    "owned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "owned"
+    ]
+  ]
+}

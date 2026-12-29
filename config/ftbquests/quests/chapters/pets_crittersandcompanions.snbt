@@ -1,0 +1,1530 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "pets_crittersandcompanions"
+	group: "6EACA12000000001"
+	icon: "crittersandcompanions:ferret_spawn_egg"
+	id: "6EACA12000000003"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Найди питомца, подготовь нужные припасы и приручи его."
+				"Места обитания указаны в описаниях существ."
+			]
+			icon: "crittersandcompanions:ferret_spawn_egg"
+			id: "6DACA120000000CA"
+			rewards: [{
+				count: 4
+				id: "6DACA120000000C9"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "6DACA120000000CB"
+				title: "Открыть раздел"
+				type: "checkmark"
+			}]
+			title: "&a&lCritters and Companions"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Равнины, Лес."
+				"Хорёк охотится на кроликов и кур. Для раскопок дай взрослому стоящему хорьку сырого кролика на земле, песке или гравии; перерыв — пять минут."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:ferret_spawn_egg"
+			id: "6DACA120000000D5"
+			rewards: [{
+				id: "6DACA120000000D4"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000000D6"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:ferret"
+				type: "observation"
+			}]
+			title: "Хорёк"
+			x: 1.0613d
+			y: -5.3355d
+		}
+		{
+			dependencies: ["6DACA120000000D5"]
+			description: ["Сырой кролик выпадает из кроликов, например в пустынях. Он нужен хорьку для приручения и раскопок."]
+			icon: "minecraft:rabbit"
+			id: "6DACA120000000D8"
+			rewards: [{
+				id: "6DACA120000000D7"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA120000000D9"
+				item: "minecraft:rabbit"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 1.2954d
+			y: -6.5124d
+		}
+		{
+			dependencies: ["6DACA120000000D8"]
+			description: ["Угощай хорька сырым кроликом через ПКМ до приручения. Сырой кролик нужен и для раскопок."]
+			icon: "crittersandcompanions:ferret_spawn_egg"
+			id: "6DACA120000000DC"
+			rewards: [
+				{
+					id: "6DACA120000000DA"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 4
+					id: "6DACA120000000DB"
+					item: "minecraft:rabbit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000014"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000015"
+					table_id: 9127847707879145475L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/ferret"
+				criterion: ""
+				id: "6DACA120000000DD"
+				title: "Приручить: Хорёк"
+				type: "advancement"
+			}]
+			title: "Хорёк: приручение"
+			x: 1.5295d
+			y: -7.6894d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Река, Болото, Пышные пещеры."
+				"Стрекоза летает рядом и защищает тебя. Специальная броня стрекозы повышает её здоровье; надевай её через ПКМ."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:dragonfly_spawn_egg"
+			id: "6DACA120000000E8"
+			rewards: [{
+				id: "6DACA120000000E7"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000000E9"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:dragonfly"
+				type: "observation"
+			}]
+			title: "Стрекоза"
+			x: 3.0223d
+			y: -4.5232d
+		}
+		{
+			dependencies: ["6DACA120000000E8"]
+			description: ["Паучьи глаза выпадают из пауков, убитых игроком. Собери запас для приручения."]
+			icon: "minecraft:spider_eye"
+			id: "6DACA120000000EB"
+			rewards: [{
+				id: "6DACA120000000EA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA120000000EC"
+				item: "minecraft:spider_eye"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 3.689d
+			y: -5.521d
+		}
+		{
+			dependencies: ["6DACA120000000EB"]
+			description: ["Предлагай стрекозе паучьи глаза через ПКМ до приручения."]
+			icon: "crittersandcompanions:dragonfly_spawn_egg"
+			id: "6DACA120000000EF"
+			rewards: [
+				{
+					id: "6DACA120000000ED"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6DACA120000000EE"
+					item: "crittersandcompanions:iron_dragonfly_armor"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000016"
+					table_id: 9127847707879145473L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/dragonfly"
+				criterion: ""
+				id: "6DACA120000000F0"
+				title: "Приручить: Стрекоза"
+				type: "advancement"
+			}]
+			title: "Стрекоза: приручение"
+			x: 4.3557d
+			y: -6.5187d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Джунгли."
+				"Красная панда отпугивает некоторых разозлённых нейтральных мобов. Сладкие ягоды нужны для приручения, а бамбук — для кормления и разведения."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:red_panda_spawn_egg"
+			id: "6DACA120000000F5"
+			rewards: [{
+				id: "6DACA120000000F4"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000000F6"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:red_panda"
+				type: "observation"
+			}]
+			title: "Красная панда"
+			x: 4.5232d
+			y: -3.0223d
+		}
+		{
+			dependencies: ["6DACA120000000F5"]
+			description: ["Сладкие ягоды растут на кустах в тайге. Собирай их через ПКМ; часть можно посадить возле дома."]
+			icon: "minecraft:sweet_berries"
+			id: "6DACA120000000F8"
+			rewards: [{
+				id: "6DACA120000000F7"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6DACA120000000F9"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 5.521d
+			y: -3.689d
+		}
+		{
+			dependencies: ["6DACA120000000F8"]
+			description: ["Угощай красную панду сладкими ягодами через ПКМ до приручения."]
+			icon: "crittersandcompanions:red_panda_spawn_egg"
+			id: "6DACA120000000FC"
+			rewards: [
+				{
+					id: "6DACA120000000FA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 16
+					id: "6DACA120000000FB"
+					item: "minecraft:bamboo"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA12100000017"
+					item: "farmersdelight:fruit_salad"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000018"
+					table_id: 9127847707879145474L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/red_panda"
+				criterion: ""
+				id: "6DACA120000000FD"
+				title: "Приручить: Красная панда"
+				type: "advancement"
+			}]
+			title: "Красная панда: приручение"
+			x: 6.5187d
+			y: -4.3557d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Снежная тайга, Роща."
+				"Эта маленькая птица станет летающим спутником и оживит дом. Предлагай ей семена и устрой безопасное место вдали от хищников."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:shima_enaga_spawn_egg"
+			id: "6DACA12000000105"
+			rewards: [{
+				id: "6DACA12000000104"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000106"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:shima_enaga"
+				type: "observation"
+			}]
+			title: "Сима-энага"
+			x: 5.3355d
+			y: -1.0613d
+		}
+		{
+			dependencies: ["6DACA12000000105"]
+			description: ["Семена пшеницы выпадают при разрушении травы. Собери запас для нескольких угощений."]
+			icon: "minecraft:wheat_seeds"
+			id: "6DACA12000000108"
+			rewards: [{
+				id: "6DACA12000000107"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6DACA12000000109"
+				item: "minecraft:wheat_seeds"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 6.5124d
+			y: -1.2954d
+		}
+		{
+			dependencies: ["6DACA12000000108"]
+			description: ["Угощай птицу семенами через ПКМ до приручения."]
+			icon: "crittersandcompanions:shima_enaga_spawn_egg"
+			id: "6DACA1200000010C"
+			rewards: [
+				{
+					id: "6DACA1200000010A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 8
+					id: "6DACA1200000010B"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA12100000019"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000001A"
+					table_id: 9127847707879145473L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/shima_enaga"
+				criterion: ""
+				id: "6DACA1200000010D"
+				title: "Приручить: Сима-энага"
+				type: "advancement"
+			}]
+			title: "Сима-энага: приручение"
+			x: 7.6894d
+			y: -1.5295d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Джунгли, Пышные пещеры."
+				"Приручённый паук атакует твою цель. Угощай его крыльями стрекозы; дикие пауки охотятся на чешуйниц и эндермитов."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:jumping_spider_spawn_egg"
+			id: "6DACA12000000118"
+			rewards: [{
+				id: "6DACA12000000117"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000119"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:jumping_spider"
+				type: "observation"
+			}]
+			title: "Паук-скакунчик"
+			x: 5.3355d
+			y: 1.0613d
+		}
+		{
+			dependencies: ["6DACA12000000118"]
+			description: ["Крылья выпадают из стрекоз Critters and Companions. Крылья насекомых из других модов не подходят."]
+			icon: "crittersandcompanions:dragonfly_wing"
+			id: "6DACA1200000011B"
+			rewards: [{
+				id: "6DACA1200000011A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "6DACA1200000011C"
+				item: "crittersandcompanions:dragonfly_wing"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 6.5124d
+			y: 1.2954d
+		}
+		{
+			dependencies: ["6DACA1200000011B"]
+			description: ["Предлагай пауку крылья стрекозы Critters and Companions через ПКМ до приручения."]
+			icon: "crittersandcompanions:jumping_spider_spawn_egg"
+			id: "6DACA1200000011F"
+			rewards: [
+				{
+					id: "6DACA1200000011D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6DACA1200000011E"
+					item: "crittersandcompanions:silk_lead"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EACA1210000001B"
+					item: "crittersandcompanions:silk"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/jumping_spider"
+				criterion: ""
+				id: "6DACA12000000120"
+				title: "Приручить: Паук-скакунчик"
+				type: "advancement"
+			}]
+			title: "Паук-скакунчик: приручение"
+			x: 7.6894d
+			y: 1.5295d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Пышные пещеры."
+				"Долгоносик бросает комки земли в твоих противников. Угощай его желудями и бери с собой как помощника в бою."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:weevil_spawn_egg"
+			id: "6DACA12000000128"
+			rewards: [{
+				id: "6DACA12000000127"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000129"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:weevil"
+				type: "observation"
+			}]
+			title: "Долгоносик"
+			x: 4.5232d
+			y: 3.0223d
+		}
+		{
+			dependencies: ["6DACA12000000128"]
+			description: ["Жёлуди иногда выпадают из дубовой листвы. «Удача» повышает шанс получить их."]
+			icon: "crittersandcompanions:acorn"
+			id: "6DACA1200000012B"
+			rewards: [{
+				id: "6DACA1200000012A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA1200000012C"
+				item: "crittersandcompanions:acorn"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 5.521d
+			y: 3.689d
+		}
+		{
+			dependencies: ["6DACA1200000012B"]
+			description: ["Предлагай долгоносику жёлуди через ПКМ до приручения."]
+			icon: "crittersandcompanions:weevil_spawn_egg"
+			id: "6DACA1200000012F"
+			rewards: [
+				{
+					id: "6DACA1200000012D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6DACA1200000012E"
+					item: {
+						Count: 1
+						id: "crittersandcompanions:acorn_hat"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6EACA1210000001C"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/weevil"
+				criterion: ""
+				id: "6DACA12000000130"
+				title: "Приручить: Долгоносик"
+				type: "advancement"
+			}]
+			title: "Долгоносик: приручение"
+			x: 6.5187d
+			y: 4.3557d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Пышные пещеры."
+				"Жук-олень сильно бьёт и отбрасывает врагов. Угощай его сладкими или светящимися ягодами."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:stag_beetle_spawn_egg"
+			id: "6DACA12000000138"
+			rewards: [{
+				id: "6DACA12000000137"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000139"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:stag_beetle"
+				type: "observation"
+			}]
+			title: "Жук-олень"
+			x: 3.0223d
+			y: 4.5232d
+		}
+		{
+			dependencies: ["6DACA12000000138"]
+			description: ["Сладкие ягоды растут на кустах в тайге. Собирай их через ПКМ; часть можно посадить возле дома."]
+			icon: "minecraft:sweet_berries"
+			id: "6DACA1200000013B"
+			rewards: [{
+				id: "6DACA1200000013A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6DACA1200000013C"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 3.689d
+			y: 5.521d
+		}
+		{
+			dependencies: ["6DACA1200000013B"]
+			description: ["Корми жука сладкими или светящимися ягодами через ПКМ до приручения."]
+			icon: "crittersandcompanions:stag_beetle_spawn_egg"
+			id: "6DACA1200000013F"
+			rewards: [
+				{
+					id: "6DACA1200000013D"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "6DACA1200000013E"
+					table_id: 9127847703584178178L
+					type: "random"
+				}
+				{
+					count: 6
+					id: "6EACA1210000001D"
+					item: "minecraft:apple"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/stag_beetle"
+				criterion: ""
+				id: "6DACA12000000140"
+				title: "Приручить: Жук-олень"
+				type: "advancement"
+			}]
+			title: "Жук-олень: приручение"
+			x: 4.3557d
+			y: 6.5187d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Пышные пещеры, Болото."
+				"Мокрица носит твои вещи: надень на неё сундук. Грибы нужны для приручения, а сухой куст служит кормом."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:roly_poly_spawn_egg"
+			id: "6DACA1200000014B"
+			rewards: [{
+				id: "6DACA1200000014A"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA1200000014C"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:roly_poly"
+				type: "observation"
+			}]
+			title: "Мокрица"
+			x: 1.0613d
+			y: 5.3355d
+		}
+		{
+			dependencies: ["6DACA1200000014B"]
+			description: ["Коричневые грибы ищи в тёмных местах, болотах и Нижнем мире. Красные грибы тоже подходят для приручения."]
+			icon: "minecraft:brown_mushroom"
+			id: "6DACA1200000014E"
+			rewards: [{
+				id: "6DACA1200000014D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA1200000014F"
+				item: "minecraft:brown_mushroom"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: 1.2954d
+			y: 6.5124d
+		}
+		{
+			dependencies: ["6DACA1200000014E"]
+			description: ["Предлагай мокрице красные или коричневые грибы через ПКМ до приручения."]
+			icon: "crittersandcompanions:roly_poly_spawn_egg"
+			id: "6DACA12000000152"
+			rewards: [
+				{
+					id: "6DACA12000000150"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6DACA12000000151"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					id: "6EACA1210000001E"
+					item: "minecraft:barrel"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA1210000001F"
+					item: "farmersdelight:cooked_rice"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/roly_poly"
+				criterion: ""
+				id: "6DACA12000000153"
+				title: "Приручить: Мокрица"
+				type: "advancement"
+			}]
+			title: "Мокрица: приручение"
+			x: 1.5295d
+			y: 7.6894d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Пышные пещеры, Болото."
+				"Собирай слизь улитки стеклянной бутылочкой для зелий сопротивления. Приручай её листвой, а затем угощай морковью."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:snail_spawn_egg"
+			id: "6DACA1200000015E"
+			rewards: [{
+				id: "6DACA1200000015D"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA1200000015F"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:snail"
+				type: "observation"
+			}]
+			title: "Улитка"
+			x: -1.0613d
+			y: 5.3355d
+		}
+		{
+			dependencies: ["6DACA1200000015E"]
+			description: ["Срежь листву ножницами из двух железных слитков. Нужны целые блоки листвы."]
+			icon: "minecraft:oak_leaves"
+			id: "6DACA12000000161"
+			rewards: [{
+				id: "6DACA12000000160"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000162"
+				item: "minecraft:oak_leaves"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -1.2954d
+			y: 6.5124d
+		}
+		{
+			dependencies: ["6DACA12000000161"]
+			description: ["Предлагай улитке блоки листвы через ПКМ до приручения."]
+			icon: "crittersandcompanions:snail_spawn_egg"
+			id: "6DACA12000000165"
+			rewards: [
+				{
+					id: "6DACA12000000163"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "6DACA12000000164"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EACA12100000020"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6EACA12100000021"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/snail"
+				criterion: ""
+				id: "6DACA12000000166"
+				title: "Приручить: Улитка"
+				type: "advancement"
+			}]
+			title: "Улитка: приручение"
+			x: -1.5295d
+			y: 7.6894d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Пышные пещеры, Луг."
+				"Божья коровка лечит раненых приручённых питомцев поблизости. Корми её грибами и держи рядом с животными после боя."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:ladybug_spawn_egg"
+			id: "6DACA12000000171"
+			rewards: [{
+				id: "6DACA12000000170"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000172"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:ladybug"
+				type: "observation"
+			}]
+			title: "Божья коровка"
+			x: -3.0223d
+			y: 4.5232d
+		}
+		{
+			dependencies: ["6DACA12000000171"]
+			description: ["Коричневые грибы ищи в тёмных местах, болотах и Нижнем мире. Красные грибы тоже подходят для приручения."]
+			icon: "minecraft:brown_mushroom"
+			id: "6DACA12000000174"
+			rewards: [{
+				id: "6DACA12000000173"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000175"
+				item: "minecraft:brown_mushroom"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -3.689d
+			y: 5.521d
+		}
+		{
+			dependencies: ["6DACA12000000174"]
+			description: ["Угощай божью коровку красными или коричневыми грибами через ПКМ до приручения."]
+			icon: "crittersandcompanions:ladybug_spawn_egg"
+			id: "6DACA12000000178"
+			rewards: [
+				{
+					id: "6DACA12000000176"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6DACA12000000177"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EACA12100000022"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/ladybug"
+				criterion: ""
+				id: "6DACA12000000179"
+				title: "Приручить: Божья коровка"
+				type: "advancement"
+			}]
+			title: "Божья коровка: приручение"
+			x: -4.3557d
+			y: 6.5187d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Пышные пещеры."
+				"Палочник — декоративный спутник. Угощай его листвой и включи пластинку в проигрывателе, чтобы посмотреть на танец."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:stick_bug_spawn_egg"
+			id: "6DACA12000000181"
+			rewards: [{
+				id: "6DACA12000000180"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA12000000182"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:stick_bug"
+				type: "observation"
+			}]
+			title: "Палочник"
+			x: -4.5232d
+			y: 3.0223d
+		}
+		{
+			dependencies: ["6DACA12000000181"]
+			description: ["Срежь листву ножницами из двух железных слитков. Нужны целые блоки листвы."]
+			icon: "minecraft:oak_leaves"
+			id: "6DACA12000000184"
+			rewards: [{
+				id: "6DACA12000000183"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA12000000185"
+				item: "minecraft:oak_leaves"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -5.521d
+			y: 3.689d
+		}
+		{
+			dependencies: ["6DACA12000000184"]
+			description: ["Предлагай палочнику блоки листвы через ПКМ до приручения."]
+			icon: "crittersandcompanions:stick_bug_spawn_egg"
+			id: "6DACA12000000188"
+			rewards: [
+				{
+					id: "6DACA12000000186"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6DACA12000000187"
+					item: "minecraft:music_disc_blocks"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6EACA12100000023"
+					item: "minecraft:bamboo"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Приручить"
+			tasks: [{
+				advancement: "petquests:tame/crittersandcompanions/stick_bug"
+				criterion: ""
+				id: "6DACA12000000189"
+				title: "Приручить: Палочник"
+				type: "advancement"
+			}]
+			title: "Палочник: приручение"
+			x: -6.5187d
+			y: 4.3557d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Река."
+				"Несколько кои поблизости дают тебе удачу. Перенеси рыбок вёдрами воды в домашний пруд."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:koi_fish_spawn_egg"
+			id: "6DACA1200000018E"
+			optional: true
+			rewards: [{
+				id: "6DACA1200000018D"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA1200000018F"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:koi_fish"
+				type: "observation"
+			}]
+			title: "Карп кои"
+			x: -5.3355d
+			y: 1.0613d
+		}
+		{
+			dependencies: ["6DACA1200000018E"]
+			description: ["Сделай ведро из трёх железных слитков и набери воду из источника. С ним нажми ПКМ по существу, чтобы перенести его."]
+			icon: "minecraft:water_bucket"
+			id: "6DACA12000000191"
+			optional: true
+			rewards: [{
+				id: "6DACA12000000190"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				id: "6DACA12000000192"
+				item: "minecraft:water_bucket"
+				type: "item"
+			}]
+			title: "Подготовка"
+			x: -6.5124d
+			y: 1.2954d
+		}
+		{
+			dependencies: ["6DACA12000000191"]
+			description: ["Зачерпни кои ведром воды. После награды выпусти его в пруд и пересели ещё несколько рыбок."]
+			icon: "crittersandcompanions:koi_fish_spawn_egg"
+			id: "6DACA12000000195"
+			optional: true
+			rewards: [
+				{
+					id: "6DACA12000000193"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "6DACA12000000194"
+					item: "minecraft:lily_pad"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000024"
+					table_id: 9127847707879145476L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Компаньон"
+			tasks: [{
+				consume_items: false
+				id: "6DACA12000000196"
+				item: "crittersandcompanions:koi_fish_bucket"
+				type: "item"
+			}]
+			title: "Карп кои: компаньон"
+			x: -7.6894d
+			y: 1.5295d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Океан, Глубокий океан, Тёплый океан."
+				"Осьминог Дамбо помогает тонущему игроку пузырьковым шлемом. Пересели его ведром воды в водоём рядом с домом."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:dumbo_octopus_spawn_egg"
+			id: "6DACA120000001A1"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001A0"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000001A2"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:dumbo_octopus"
+				type: "observation"
+			}]
+			title: "Осьминог Дамбо"
+			x: -5.3355d
+			y: -1.0613d
+		}
+		{
+			dependencies: ["6DACA120000001A1"]
+			description: ["Сделай ведро из трёх железных слитков и набери воду из источника. С ним нажми ПКМ по существу, чтобы перенести его."]
+			icon: "minecraft:water_bucket"
+			id: "6DACA120000001A4"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001A3"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				id: "6DACA120000001A5"
+				item: "minecraft:water_bucket"
+				type: "item"
+			}]
+			title: "Подготовка"
+			x: -6.5124d
+			y: -1.2954d
+		}
+		{
+			dependencies: ["6DACA120000001A4"]
+			description: ["Зачерпни осьминога ведром воды. После награды выпусти его в безопасный водоём."]
+			icon: "crittersandcompanions:dumbo_octopus_spawn_egg"
+			id: "6DACA120000001A8"
+			optional: true
+			rewards: [
+				{
+					id: "6DACA120000001A6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6DACA120000001A7"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6EACA12100000025"
+					item: "minecraft:kelp"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Компаньон"
+			tasks: [{
+				consume_items: false
+				id: "6DACA120000001A9"
+				item: "crittersandcompanions:dumbo_octopus_bucket"
+				type: "item"
+			}]
+			title: "Осьминог Дамбо: компаньон"
+			x: -7.6894d
+			y: -1.5295d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Океан, Тёплый океан, Тепловатый океан."
+				"Морской зайчик даёт слизь для особых блоков. Переноси его ведром воды, а слизь собирай стеклянной бутылочкой."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:sea_bunny_spawn_egg"
+			id: "6DACA120000001B4"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001B3"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000001B5"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:sea_bunny"
+				type: "observation"
+			}]
+			title: "Морской зайчик"
+			x: -4.5232d
+			y: -3.0223d
+		}
+		{
+			dependencies: ["6DACA120000001B4"]
+			description: ["Сделай ведро из трёх железных слитков и набери воду из источника. С ним нажми ПКМ по существу, чтобы перенести его."]
+			icon: "minecraft:water_bucket"
+			id: "6DACA120000001B7"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001B6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				id: "6DACA120000001B8"
+				item: "minecraft:water_bucket"
+				type: "item"
+			}]
+			title: "Подготовка"
+			x: -5.521d
+			y: -3.689d
+		}
+		{
+			dependencies: ["6DACA120000001B7"]
+			description: ["Зачерпни морского зайчика ведром воды. После награды выпусти его в домашний водоём."]
+			icon: "crittersandcompanions:sea_bunny_spawn_egg"
+			id: "6DACA120000001BB"
+			optional: true
+			rewards: [
+				{
+					id: "6DACA120000001B9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "6DACA120000001BA"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000026"
+					table_id: 9127847707879145476L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Компаньон"
+			tasks: [{
+				consume_items: false
+				id: "6DACA120000001BC"
+				item: "crittersandcompanions:sea_bunny_bucket"
+				type: "item"
+			}]
+			title: "Морской зайчик: компаньон"
+			x: -6.5187d
+			y: -4.3557d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Река."
+				"Выдра открывает моллюсков и может добыть жемчужину. Дай ей моллюска через ПКМ и дождись результата; она не приручается."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:otter_spawn_egg"
+			id: "6DACA120000001C1"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001C0"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000001C2"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:otter"
+				type: "observation"
+			}]
+			title: "Выдра"
+			x: -3.0223d
+			y: -4.5232d
+		}
+		{
+			dependencies: ["6DACA120000001C1"]
+			description: ["Моллюска можно выловить удочкой или найти в морских сундуках. Выдра умеет его открыть."]
+			icon: "crittersandcompanions:clam"
+			id: "6DACA120000001C4"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001C3"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				id: "6DACA120000001C5"
+				item: "crittersandcompanions:clam"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -3.689d
+			y: -5.521d
+		}
+		{
+			dependencies: ["6DACA120000001C4"]
+			description: ["Дай выдре моллюска через ПКМ, дождись его открытия и подбери жемчужину."]
+			icon: "crittersandcompanions:otter_spawn_egg"
+			id: "6DACA120000001C8"
+			optional: true
+			rewards: [
+				{
+					id: "6DACA120000001C6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 8
+					id: "6DACA120000001C7"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6EACA12100000027"
+					item: "farmersdelight:salmon_roll"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Компаньон"
+			tasks: [{
+				consume_items: false
+				id: "6DACA120000001C9"
+				item: "crittersandcompanions:pearl"
+				type: "item"
+			}]
+			title: "Выдра: компаньон"
+			x: -4.3557d
+			y: -6.5187d
+		}
+		{
+			dependencies: ["6DACA120000000CA"]
+			description: [
+				"Места обитания: Лес, Джунгли."
+				"Листотел поедает выброшенную листву и оставляет добычу. Обустрой безопасный уголок и включи проигрыватель: он умеет танцевать."
+				"Наведи прицел на существо вблизи."
+			]
+			hide_dependency_lines: true
+			icon: "crittersandcompanions:leaf_insect_spawn_egg"
+			id: "6DACA120000001D1"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001D0"
+				type: "xp"
+				xp: 8
+			}]
+			size: 1.0d
+			subtitle: "2 · Найти"
+			tasks: [{
+				id: "6DACA120000001D2"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:leaf_insect"
+				type: "observation"
+			}]
+			title: "Листотел"
+			x: -1.0613d
+			y: -5.3355d
+		}
+		{
+			dependencies: ["6DACA120000001D1"]
+			description: ["Срежь листву ножницами из двух железных слитков. Нужны целые блоки листвы."]
+			icon: "minecraft:oak_leaves"
+			id: "6DACA120000001D4"
+			optional: true
+			rewards: [{
+				id: "6DACA120000001D3"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			subtitle: "3 · Приготовить"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6DACA120000001D5"
+				item: "minecraft:oak_leaves"
+				type: "item"
+			}]
+			title: "Лакомство"
+			x: -1.2954d
+			y: -6.5124d
+		}
+		{
+			dependencies: ["6DACA120000001D4"]
+			description: ["Выброси блоки листвы рядом с листотелом и дай ему поесть. Обычного приручения у него нет."]
+			icon: "crittersandcompanions:leaf_insect_spawn_egg"
+			id: "6DACA120000001D8"
+			optional: true
+			rewards: [
+				{
+					id: "6DACA120000001D6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "6DACA120000001D7"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "6EACA12100000028"
+					table_id: 9127847707879145474L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			subtitle: "4 · Компаньон"
+			tasks: [{
+				id: "6DACA120000001D9"
+				title: "Выполнить инструкцию и подтвердить"
+				type: "checkmark"
+			}]
+			title: "Листотел: дружба"
+			x: -1.5295d
+			y: -7.6894d
+		}
+		{
+			dependencies: [
+				"6DACA120000000DC"
+				"6DACA120000000EF"
+				"6DACA120000000FC"
+				"6DACA1200000010C"
+				"6DACA1200000011F"
+				"6DACA1200000012F"
+				"6DACA1200000013F"
+				"6DACA12000000152"
+				"6DACA12000000165"
+				"6DACA12000000178"
+				"6DACA12000000188"
+			]
+			description: [
+				"Все 11 приручаемых видов найдены."
+				"Построй им безопасный дом и отметь готовность."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:lead"
+			id: "6DACA120000001DC"
+			rewards: [
+				{
+					id: "6DACA120000001DA"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "6DACA120000001DB"
+					item: "crittersandcompanions:pearl_necklace_1"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EACA12100000029"
+					item: "minecraft:name_tag"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6EACA1210000002A"
+					item: "farmersdelight:cooked_rice"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6DACA120000001DD"
+				title: "Подготовить безопасное жильё"
+				type: "checkmark"
+			}]
+			title: "&6Друзья Critters and Companions"
+			x: 0.0d
+			y: 9.04d
+		}
+	]
+	title: "&a&lCritters and Companions"
+}

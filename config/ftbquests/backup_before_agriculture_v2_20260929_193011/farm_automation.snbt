@@ -1,0 +1,394 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_automation"
+	group: "0912297E69851A74"
+	icon: "create:mechanical_harvester"
+	id: "76F176025B8AFA2F"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [
+				"Раздели поля по культурам и оставь место для воды, энергии и вывода предметов. Автоматизацию расширяй после ручной фермы."
+			]
+			icon: "create:mechanical_harvester"
+			id: "61386255AF60523E"
+			rewards: [
+				{
+					id: "1BCB4775624373A0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "0D0ADF4922CD5C1E"
+					item: "minecraft:bread"
+					type: "item"
+					count: 3
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "73849F2C18135631"
+					type: "checkmark"
+					title: "Спланировать сектора фермы"
+				}
+			]
+			title: "&b&lПлан мощной фермы&r"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"61386255AF60523E"
+			]
+			description: [
+				"Вспаши богатую почву Farmers Delight и сделай постоянные грядки. Сам блок пашни не переносится: возьми обычную богатую почву и обработай её мотыгой."
+			]
+			icon: "farmersdelight:rich_soil"
+			id: "3AC9A0CE05173CF4"
+			rewards: [
+				{
+					id: "7060ED8EFC030BFD"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "59D3D1ABB96F1868"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "3DEA6FC006D09B32"
+					type: "item"
+					count: 4L
+					item: "farmersdelight:rich_soil"
+				}
+				{
+					id: "3FCAAAE001BA04C9"
+					type: "checkmark"
+					title: "Вспахать богатую почву"
+				}
+			]
+			title: "&b&lБогатая пашня&r"
+			x: -1.18d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"61386255AF60523E"
+			]
+			description: [
+				"Механический сборщик снимает урожай при движении конструкции. Сделай безопасный маршрут вдоль рядов."
+			]
+			icon: "create:mechanical_harvester"
+			id: "106582263D01C2DB"
+			rewards: [
+				{
+					id: "269C8A1F116B5AD3"
+					type: "xp"
+					xp: 18
+				}
+				{
+					id: "1005FFF5742D9150"
+					item: "minecraft:iron_ingot"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "256CAFECF5784D86"
+					type: "item"
+					count: 2L
+					item: "create:mechanical_harvester"
+				}
+			]
+			title: "&b&lСборщик Create&r"
+			x: 1.18d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"106582263D01C2DB"
+			]
+			description: [
+				"Прикрепи сборщики к механическому подшипнику и подай вращение. Проверь, что конструкция не ломает проходы."
+			]
+			icon: "create:mechanical_bearing"
+			id: "32DA7E6B8AEB5EA9"
+			rewards: [
+				{
+					id: "7A7B5A82799804B7"
+					type: "xp"
+					xp: 21
+				}
+				{
+					id: "25DDF0C3F3B7DD1F"
+					item: "minecraft:bread"
+					type: "item"
+					count: 4
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "679B0E00B7B3F64C"
+					type: "item"
+					item: "create:mechanical_bearing"
+				}
+			]
+			title: "&b&lДвижение жатки&r"
+			x: 2.36d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"32DA7E6B8AEB5EA9"
+			]
+			description: [
+				"Передай предметы с движущейся конструкции через переносной интерфейс. Отдельное хранилище разгрузит жатку."
+			]
+			icon: "create:portable_storage_interface"
+			id: "5D145E1911EE9540"
+			rewards: [
+				{
+					id: "23E2EB016F53EB9B"
+					type: "xp"
+					xp: 24
+				}
+				{
+					id: "1B501A611779654A"
+					item: "minecraft:chest"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "52D541693C520746"
+					type: "item"
+					count: 2L
+					item: "create:portable_storage_interface"
+				}
+			]
+			title: "&b&lВыгрузка урожая&r"
+			x: 3.54d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"61386255AF60523E"
+			]
+			description: [
+				"Садовый клош Immersive Engineering выращивает культуры при подаче энергии, воды и подходящего субстрата. Проверь рецепт нужной культуры в JEI."
+			]
+			icon: "immersiveengineering:cloche"
+			id: "64B93874AA450CF1"
+			rewards: [
+				{
+					id: "70CBC12807E2A925"
+					type: "xp"
+					xp: 27
+				}
+				{
+					id: "5B71BBDD2FC22CAA"
+					item: "minecraft:bone_meal"
+					type: "item"
+					count: 6
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "6175379466AC67B6"
+					type: "item"
+					item: "immersiveengineering:cloche"
+				}
+			]
+			title: "&b&lОранжерея IE&r"
+			x: 0d
+			y: -1.18d
+		}
+		{
+			dependencies: [
+				"61386255AF60523E"
+			]
+			description: [
+				"Plant Sower автоматически высаживает семена в рабочей области. Подведи энергию и держи запас посадочного материала."
+			]
+			icon: "industrialforegoing:plant_sower"
+			id: "0919D9880967F4D1"
+			rewards: [
+				{
+					id: "7F9118F3117681F3"
+					type: "xp"
+					xp: 27
+				}
+				{
+					id: "0F3EC1F51E7B6400"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+					count: 12
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "2ECEFFB1ECF7E30C"
+					type: "item"
+					item: "industrialforegoing:plant_sower"
+				}
+			]
+			title: "&b&lПосев Industrial Foregoing&r"
+			x: 0d
+			y: 1.18d
+		}
+		{
+			dependencies: [
+				"0919D9880967F4D1"
+			]
+			description: [
+				"Plant Gatherer снимает созревшие растения. Настрой область и вывод предметов, чтобы ферма не забивалась."
+			]
+			icon: "industrialforegoing:plant_gatherer"
+			id: "52F5202432E94770"
+			rewards: [
+				{
+					id: "421D225D0C072C26"
+					type: "xp"
+					xp: 28
+				}
+				{
+					id: "4D596CB7B6E66696"
+					item: "minecraft:chest"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "6E43FE3C96337359"
+					type: "item"
+					item: "industrialforegoing:plant_gatherer"
+				}
+			]
+			title: "&b&lСбор Industrial Foregoing&r"
+			x: 0d
+			y: 2.36d
+		}
+		{
+			dependencies: [
+				"52F5202432E94770"
+			]
+			description: [
+				"Animal Feeder раздаёт животным корм. Держи производство пищи быстрее расхода и оставь загону свободное место."
+			]
+			icon: "industrialforegoing:animal_feeder"
+			id: "3BBB153550FD7806"
+			rewards: [
+				{
+					id: "24C0C2194B083E84"
+					type: "xp"
+					xp: 26
+				}
+				{
+					id: "0ABCA2DF1CF08FDD"
+					item: "minecraft:wheat"
+					type: "item"
+					count: 12
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "352662AAAE9CD82A"
+					type: "item"
+					item: "industrialforegoing:animal_feeder"
+				}
+			]
+			title: "&b&lАвтокормушка&r"
+			x: 1.18d
+			y: 2.36d
+		}
+		{
+			dependencies: [
+				"3BBB153550FD7806"
+			]
+			description: [
+				"Animal Rancher собирает ресурсы с животных. Размести его там, где стадо уже стабильно восполняется."
+			]
+			icon: "industrialforegoing:animal_rancher"
+			id: "69D71A148773ED43"
+			rewards: [
+				{
+					id: "1672D39CE470EFB7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "23B549479052986E"
+					item: "minecraft:bucket"
+					type: "item"
+					count: 2
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "4D4FD961AB376166"
+					type: "item"
+					item: "industrialforegoing:animal_rancher"
+				}
+			]
+			title: "&b&lАвтоферма побочных продуктов&r"
+			x: 2.36d
+			y: 2.36d
+		}
+		{
+			dependencies: [
+				"5D145E1911EE9540"
+				"64B93874AA450CF1"
+				"69D71A148773ED43"
+			]
+			description: [
+				"Свяжи хотя бы одну автоматическую линию со складом и кухней. Поддерживай отдельные запасы семян, еды и корма."
+			]
+			icon: "create:mechanical_harvester"
+			id: "26AE6D22FC8BB548"
+			rewards: [
+				{
+					id: "7D95AB4E5330BE31"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0ABFAC3151EDB37B"
+					table_id: 8518759339022655646L
+					type: "random"
+				}
+			]
+			size: 1d
+			tasks: [
+				{
+					id: "4DE011F6F52890F7"
+					type: "checkmark"
+					title: "Настроить автономный цикл"
+				}
+			]
+			title: "&b&lСельское хозяйство работает&r"
+			x: 3.54d
+			y: 1.18d
+		}
+	]
+	title: "&b&lАвтоматизация фермы&r"
+}

@@ -1,0 +1,288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farm_fd_crops"
+	group: ""
+	icon: "farmersdelight:cabbage"
+	id: "0AF3F17A4F494DCC"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Построй устойчивую ферму и используй урожай с умом."
+				"Начни с простых культур, затем расширяй хозяйство."
+			]
+			icon: "farmersdelight:cabbage"
+			id: "73ED7A96E82B0CBC"
+			rewards: [{
+				id: "6AAFFA5BCB6AD536"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1236FA9279764DE6"
+				title: "Открыть главу"
+				type: "checkmark"
+			}]
+			title: "С чего начать"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Ищи дикорастущие культуры и семена."]
+			id: "5A9436377BA2CE1F"
+			rewards: [
+				{
+					id: "465B7FACB16EE46A"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "362BFE6F0A0A71D1"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "7442140BBDB35163"
+					item: "farmersdelight:cabbage_seeds"
+					title: "Семена капусты"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6983088E0BA337D1"
+					item: "farmersdelight:tomato_seeds"
+					title: "Семена томата"
+					type: "item"
+				}
+			]
+			title: "Дикие семена"
+			x: 0.0d
+			y: -1.55d
+		}
+		{
+			description: ["Выращивай капусту на грядках."]
+			id: "6A21060C16E0C987"
+			rewards: [
+				{
+					id: "115ADD16B84E8768"
+					type: "xp"
+					xp: 6
+				}
+				{
+					count: 2
+					id: "6909D2D09CFD38B0"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "24A061173C2D876B"
+				item: "farmersdelight:cabbage"
+				title: "Капуста"
+				type: "item"
+			}]
+			title: "Капуста"
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			description: ["Поставь опоры и собери томаты."]
+			id: "22B3AAE869AB2061"
+			rewards: [
+				{
+					id: "4485638721EE2BE4"
+					type: "xp"
+					xp: 8
+				}
+				{
+					count: 2
+					id: "2EF4D39E7A0F2BEE"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "245A208ADC4A8975"
+				item: "farmersdelight:tomato"
+				title: "Томат"
+				type: "item"
+			}]
+			title: "Томаты"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Посади лук и собери урожай."]
+			id: "57DFC8BEBF12FF43"
+			rewards: [
+				{
+					id: "6EAF9D56E0FA4598"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2D54F732169689FC"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "63DDD0A0A257F5D5"
+				item: "farmersdelight:onion"
+				title: "Лук"
+				type: "item"
+			}]
+			title: "Лук"
+			x: 1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Рис растёт на мелководье."]
+			id: "739539D341D09BE2"
+			rewards: [
+				{
+					id: "6D6B0636AE903F3E"
+					type: "xp"
+					xp: 12
+				}
+				{
+					count: 2
+					id: "0AB2DD6C893BBA5A"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "5EFD620262CE4A14"
+				item: "farmersdelight:rice"
+				title: "Рис"
+				type: "item"
+			}]
+			title: "Рис"
+			x: 0.0d
+			y: 1.55d
+		}
+		{
+			description: ["Сложи урожай в ящики."]
+			id: "26F02FDFE7F6494A"
+			rewards: [
+				{
+					id: "19719124A47D4F77"
+					type: "xp"
+					xp: 14
+				}
+				{
+					count: 2
+					id: "422CAE54788866DC"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "568E8C69347D8AB9"
+					item: "farmersdelight:cabbage_crate"
+					title: "Ящик капусты"
+					type: "item"
+				}
+				{
+					id: "31888AEFED219217"
+					item: "farmersdelight:tomato_crate"
+					title: "Ящик томатов"
+					type: "item"
+				}
+			]
+			title: "Большой урожай"
+			x: -1.1d
+			y: 1.1d
+		}
+		{
+			description: ["Сохрани запас семян для новых грядок."]
+			id: "42ADE6F97A9BD6BC"
+			rewards: [
+				{
+					id: "67D3B85F91D424CD"
+					type: "xp"
+					xp: 16
+				}
+				{
+					id: "79F86F01A44A36D3"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "38BFF2A28BDDAD85"
+				item: "farmersdelight:rice_panicle"
+				title: "Рисовые метёлки"
+				type: "item"
+			}]
+			title: "Семена в запас"
+			x: -1.55d
+			y: 0.0d
+		}
+		{
+			description: ["Собери разные культуры FD."]
+			id: "69E4A30C20C7F798"
+			rewards: [
+				{
+					id: "39578BF7847B9336"
+					type: "xp"
+					xp: 18
+				}
+				{
+					count: 2
+					id: "356E0E239BE0BB3E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "48AD9E442855057E"
+					item: "farmersdelight:onion"
+					title: "Лук"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "14014B7B1FEF6DD9"
+					item: "farmersdelight:tomato"
+					title: "Томат"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2F52DBACDD2C9B6D"
+					item: "farmersdelight:cabbage"
+					title: "Капуста"
+					type: "item"
+				}
+			]
+			title: "Смешанное поле"
+			x: -1.1d
+			y: -1.1d
+		}
+	]
+	title: "Культуры из Farmers Delight"
+}

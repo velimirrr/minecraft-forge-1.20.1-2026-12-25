@@ -1,0 +1,63 @@
+{
+  "iceandfire:iceandfire/root": {
+    "criteria": {
+      "tick": "2026-09-28 17:59:37 +0300"
+    },
+    "done": true
+  },
+  "idas:idas_root": {
+    "criteria": {
+      "always": "2026-09-28 17:59:37 +0300"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-09-28 17:59:25 +0300"
+    },
+    "done": true
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-09-28 17:59:25 +0300"
+    },
+    "done": true
+  },
+  "mekanism:root": {
+    "criteria": {
+      "automatic": "2026-09-28 17:59:25 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:wooded_badlands": "2026-09-28 18:03:01 +0300",
+      "minecraft:badlands": "2026-09-28 18:01:29 +0300",
+      "environmental:environmental:blossom_woods": "2026-09-28 18:01:01 +0300",
+      "minecraft:river": "2026-09-28 18:01:03 +0300",
+      "minecraft:desert": "2026-09-28 18:03:26 +0300",
+      "minecraft:jungle": "2026-09-28 17:59:38 +0300",
+      "minecraft:old_growth_birch_forest": "2026-09-28 18:01:04 +0300"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-09-28 18:07:47 +0300"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:bornin_chaos": {
+    "criteria": {
+      "bornin_chaos_0": "2026-09-28 17:59:37 +0300"
+    },
+    "done": true
+  },
+  "cataclysm:root": {
+    "criteria": {
+      "custom_test_name": "2026-09-28 17:59:37 +0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}
