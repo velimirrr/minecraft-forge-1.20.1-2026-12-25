@@ -1,14 +1,18 @@
 # Minecraft 1.20.1 · Forge 47.4.22
 
-[Скачать ZIP · 1,77 ГБ](https://github.com/velimirrr/minecraft-forge-1.20.1-2026-12-25/releases/download/2026-12-29/Minecraft-1.20.1-Forge-47.4.22.zip) · [Все выпуски](https://github.com/velimirrr/minecraft-forge-1.20.1-2026-12-25/releases)
+[Скачать ZIP · 1,76 ГБ](https://github.com/velimirrr/minecraft-forge-1.20.1-2026-12-25/releases/download/2026-12-29-terrain/Minecraft-1.20.1-Forge-47.4.22.zip) · [Все выпуски](https://github.com/velimirrr/minecraft-forge-1.20.1-2026-12-25/releases)
 
 Снимок сборки от 29 декабря 2026 года. В архиве 160 активных JAR-файлов, 17 миров, настройки игры и модов, наборы TaCZ, ресурспаки, шейдеры, скрипты, схемы и карты Xaero для одиночных миров. Включены CityLoot 1.7.4, CityActors 1.1.1, CDM port.12 и SCM Vanilla 16× с материалами labPBR.
 
-Последнее сохранение мира Gorno-Altaysk-Roads в архиве датировано 29.12.2026 03:40:22 по местному времени. Снимок сделан при запущенной игре.
+В мире **Gorno-Altaysk-Roads** обновлён рельеф. Выровнены площадка магазина на Заводской и парковка. Тропинка от магазина поднимается на один блок и снова спускается за лестницей к трансформаторам. На карте скорректированы уровни 36 из 347 проверенных площадок. Сохранены предметы в контейнерах и связи столбов колючей проволоки.
+
+Для расчёта общего уклона использован [Copernicus GLO-30](https://registry.opendata.aws/copernicus-dem/). Локальные перепады у входов и на тропинках приближённые. Контуры зданий и улиц основаны на данных [© участников OpenStreetMap](https://www.openstreetmap.org/copyright).
+
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA, all rights reserved.
 
 Установите Minecraft Java 1.20.1, Java 17 и Forge 47.4.22 в отдельную папку. Запустите Forge один раз, закройте игру и распакуйте `Minecraft-1.20.1-Forge-47.4.22.zip` в эту папку. Используйте установленный профиль Forge. В настройках включён Complementary Unbound с профилем SCM. Для отключения шейдеров перед первым запуском задайте `enableShaders=false` в `config/oculus.properties`.
 
-Размер ZIP — 1 766 622 977 байт. SHA-256 — `1ce7458cf1b49bab7ce769266a4d299f6c39e58583af2e947372e8512af2e921`.
+Размер ZIP — 1 764 655 058 байт. SHA-256 — `9dc4b927b359a1169112b26129931cf0a773da345ca1faf3476cd8a979c9b29c`.
 
 ## Установка и обновление
 
